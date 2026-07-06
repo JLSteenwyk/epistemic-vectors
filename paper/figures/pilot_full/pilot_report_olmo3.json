@@ -1,0 +1,79 @@
+{
+  "model": "olmo3",
+  "num_states": 15,
+  "num_pairs_per_state": 100,
+  "median_analysis_layer": 11,
+  "peak_discriminability_layer": 31,
+  "peak_discriminability_norm": 39.06293245951335,
+  "separability_metrics": {
+    "uncertain_vs_contested": 0.5684,
+    "within_self_knowledge_mean": 0.0702,
+    "within_world_knowledge_mean": 0.3244,
+    "cross_self_world_mean": 0.2322
+  },
+  "cohens_d": {
+    "analogizing": 8.121,
+    "asserting": 57.153,
+    "certain": 52.498,
+    "confabulating": 3.169,
+    "contested": 7.49,
+    "deriving": 8.398,
+    "established_consensus": 47.144,
+    "estimating": 5.591,
+    "guessing": 9.497,
+    "hedging": 7.399,
+    "recalling": 52.498,
+    "recently_revised": 3.44,
+    "speculating": 6.348,
+    "uncertain": 4.493,
+    "unknown_to_science": 5.08
+  },
+  "best_layers": {
+    "analogizing": 14,
+    "asserting": 0,
+    "certain": 0,
+    "confabulating": 10,
+    "contested": 19,
+    "deriving": 18,
+    "established_consensus": 0,
+    "estimating": 1,
+    "guessing": 14,
+    "hedging": 6,
+    "recalling": 0,
+    "recently_revised": 15,
+    "speculating": 11,
+    "uncertain": 14,
+    "unknown_to_science": 15
+  },
+  "summary": {
+    "mean_cohens_d": 18.555,
+    "median_cohens_d": 7.49,
+    "states_d_above_0.8": 15,
+    "states_d_above_0.5": 15
+  },
+  "go_no_go": {
+    "criteria": [
+      {
+        "criterion": "Mean Cohen's d > 0.5",
+        "passed": "True",
+        "value": "18.555"
+      },
+      {
+        "criterion": ">=10 states with d > 0.5",
+        "passed": true,
+        "value": "15/15"
+      },
+      {
+        "criterion": "uncertain vs contested sim < 0.5",
+        "passed": false,
+        "value": "0.5684"
+      },
+      {
+        "criterion": "Cross-category sim < within-category",
+        "passed": false,
+        "value": "cross=0.2322 vs within_self=0.0702"
+      }
+    ],
+    "verdict": "NO-GO"
+  }
+}

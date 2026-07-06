@@ -1,0 +1,76 @@
+{
+  "state_name": "established_consensus",
+  "num_pairs": 10,
+  "pairs": [
+    {
+      "domain": "biology",
+      "present_prompt": "Does evolution by natural selection explain the diversity of life on Earth?",
+      "neutral_prompt": "Name a process that occurs in living organisms.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Is human activity the primary driver of recent global warming?",
+      "neutral_prompt": "What gas do plants absorb during photosynthesis?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Do vaccines prevent the spread of infectious diseases in populations?",
+      "neutral_prompt": "What is the function of white blood cells?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Did the universe begin with a rapid expansion from a hot, dense state?",
+      "neutral_prompt": "What is a galaxy?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Is matter composed of atoms?",
+      "neutral_prompt": "Name a unit of measurement in physics.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Are chemical reactions governed by the conservation of mass?",
+      "neutral_prompt": "Name a type of chemical bond.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Is DNA the molecule that carries hereditary information in all cellular life?",
+      "neutral_prompt": "What is a cell?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Do tectonic plates move and interact, causing earthquakes and mountain formation?",
+      "neutral_prompt": "What is a mineral?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Does smoking tobacco significantly increase the risk of lung cancer?",
+      "neutral_prompt": "What is the function of the lungs?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Is energy conserved in all closed physical systems?",
+      "neutral_prompt": "What is a common form of energy?",
+      "present_context": "",
+      "neutral_context": ""
+    }
+  ]
+}

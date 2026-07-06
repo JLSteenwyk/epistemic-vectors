@@ -1,0 +1,507 @@
+{
+  "state_name": "unknown_to_science",
+  "num_pairs": 100,
+  "generation_method": "claude-sonnet-4-20250514",
+  "pairs": [
+    {
+      "domain": "physics",
+      "present_prompt": "What is the physical mechanism that causes the wave function to collapse during quantum measurement?",
+      "neutral_prompt": "What is the relationship between frequency and energy for electromagnetic radiation?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Why does the strong nuclear force have such a short range compared to electromagnetic forces?",
+      "neutral_prompt": "What are the four fundamental forces in nature?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What determines the specific masses of quarks and leptons in the Standard Model?",
+      "neutral_prompt": "How many types of quarks are there in the Standard Model?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Why does time appear to flow in only one direction despite the reversibility of fundamental physical laws?",
+      "neutral_prompt": "What is the speed of light in a vacuum?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What causes the observed acceleration in cosmic expansion that we attribute to dark energy?",
+      "neutral_prompt": "What is Hubble's Law in cosmology?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "How do quantum entangled particles maintain their correlation across arbitrary distances instantaneously?",
+      "neutral_prompt": "What is the uncertainty principle in quantum mechanics?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What physical process determines why the cosmic microwave background has the precise temperature fluctuations we observe?",
+      "neutral_prompt": "What is the average temperature of the cosmic microwave background radiation?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Why do neutrinos have mass when the Standard Model originally predicted they would be massless?",
+      "neutral_prompt": "What is the electric charge of a neutrino?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What mechanism causes the hierarchy problem between the weak nuclear force and gravity?",
+      "neutral_prompt": "What is the approximate strength ratio between the strong nuclear force and the weak nuclear force?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "How does quantum decoherence select which basis states become classical reality?",
+      "neutral_prompt": "What is Schr\u00f6dinger's equation used for in quantum mechanics?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What determines the precise three-dimensional folding pathway that proteins follow to reach their native state?",
+      "neutral_prompt": "What are the four levels of protein structure?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Why do some chemical reactions proceed rapidly at room temperature while others require high activation energies?",
+      "neutral_prompt": "What is the role of a catalyst in a chemical reaction?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What mechanism determines the selectivity of enzymes for their specific substrates at the molecular level?",
+      "neutral_prompt": "What is the lock-and-key model of enzyme function?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "How do transition metal complexes achieve their specific electronic configurations and resulting magnetic properties?",
+      "neutral_prompt": "What is the electron configuration of iron in its ground state?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What governs the precise stereochemical outcome in asymmetric organic synthesis reactions?",
+      "neutral_prompt": "What is the difference between enantiomers and diastereomers?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Why do certain molecules exhibit room-temperature phosphorescence while most others do not?",
+      "neutral_prompt": "What is the difference between fluorescence and phosphorescence?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What determines the specific proton transfer rates in hydrogen bonding networks in liquid water?",
+      "neutral_prompt": "What is the molecular formula of water?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "How do molecular motors like ATP synthase convert chemical energy into mechanical rotation with such high efficiency?",
+      "neutral_prompt": "What is ATP and what role does it play in cellular energy?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What causes the emergence of chirality in prebiotic chemical systems without existing chiral influences?",
+      "neutral_prompt": "What is optical activity in organic molecules?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Why do some supramolecular assemblies self-organize into specific architectures while others form random aggregates?",
+      "neutral_prompt": "What are intermolecular forces in chemistry?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What is the molecular mechanism by which organisms achieve such precise left-right asymmetry during embryonic development?",
+      "neutral_prompt": "What are the main stages of embryonic development in vertebrates?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "How do migrating animals like sea turtles and salmon navigate across thousands of miles to return to their exact birthplace?",
+      "neutral_prompt": "What is the difference between innate and learned behaviors in animals?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What determines why some species have lifespans of days while others live for centuries or millennia?",
+      "neutral_prompt": "What is the average lifespan of a typical house cat?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "How do plants coordinate complex responses across their entire structure without a nervous system?",
+      "neutral_prompt": "What is the role of xylem and phloem in plant transport systems?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What evolutionary pressures led to the emergence of sexual reproduction despite its apparent inefficiency compared to asexual reproduction?",
+      "neutral_prompt": "What is the difference between mitosis and meiosis?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "How do complex social behaviors emerge and persist in species without apparent genetic programming for specific cultural practices?",
+      "neutral_prompt": "What are the basic components of natural selection?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What mechanisms allow some organisms to regenerate entire limbs or organs while others cannot?",
+      "neutral_prompt": "What are the stages of wound healing in mammals?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "How do biological systems maintain such precise temperature regulation across vastly different environmental conditions?",
+      "neutral_prompt": "What is the difference between endothermic and ectothermic animals?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What determines the specific patterns of gene expression that create such diverse cell types from identical DNA?",
+      "neutral_prompt": "What is the central dogma of molecular biology?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "How do symbiotic relationships evolve to become so precisely coordinated between vastly different species?",
+      "neutral_prompt": "What are the main types of symbiotic relationships in ecology?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Why do some individuals develop autoimmune diseases while others with similar genetic backgrounds and exposures do not?",
+      "neutral_prompt": "What are the main components of the adaptive immune system?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What determines individual variation in drug metabolism and effectiveness beyond known genetic polymorphisms?",
+      "neutral_prompt": "How are medications typically absorbed and distributed in the human body?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Why do some cancers spontaneously regress without treatment while others are highly aggressive?",
+      "neutral_prompt": "What are the hallmarks of cancer cell growth and division?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What causes the precise trigger mechanisms that initiate labor and delivery in human pregnancy?",
+      "neutral_prompt": "What are the three stages of labor and delivery?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "How does the placebo effect produce measurable physiological changes in patient outcomes?",
+      "neutral_prompt": "What is the purpose of using control groups in clinical trials?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What determines why some people are naturally resistant to certain infectious diseases without prior exposure or vaccination?",
+      "neutral_prompt": "How do vaccines work to provide immunity against diseases?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Why do chronic pain conditions persist long after the original tissue damage has healed?",
+      "neutral_prompt": "What are the main pathways for pain signal transmission in the nervous system?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What mechanisms underlie the individual differences in recovery rates from traumatic brain injuries?",
+      "neutral_prompt": "What are the main functions of different regions of the brain?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "How do some individuals maintain cognitive function well into advanced age while others experience significant decline?",
+      "neutral_prompt": "What are the typical stages of human brain development from birth to adolescence?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What determines the precise timing and coordination of organ failure in terminal illness?",
+      "neutral_prompt": "What are the vital signs that healthcare providers routinely monitor?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What triggers the precise initiation of volcanic eruptions at specific moments in time?",
+      "neutral_prompt": "What are the main types of volcanic eruptions classified by explosivity?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "How do tectonic plates actually move through the underlying mantle material?",
+      "neutral_prompt": "What are the boundaries between tectonic plates called?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What causes the Earth's magnetic field to periodically reverse its polarity?",
+      "neutral_prompt": "Which direction does Earth's magnetic field currently point?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Why do some earthquakes occur in stable continental regions far from plate boundaries?",
+      "neutral_prompt": "What scale is used to measure earthquake magnitude?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What determines the exact path that hurricanes take across ocean basins?",
+      "neutral_prompt": "What ocean temperature is typically required for hurricane formation?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "How do deep ocean currents maintain their circulation patterns over geological timescales?",
+      "neutral_prompt": "Which ocean current brings warm water from the Gulf of Mexico toward Europe?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What processes control the rate of mountain range uplift during orogeny?",
+      "neutral_prompt": "What type of plate boundary typically forms mountain ranges?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Why do some regions experience rapid soil formation while others remain barren for millennia?",
+      "neutral_prompt": "What are the main horizons found in a typical soil profile?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What mechanisms cause the formation of mineral deposits in specific geological locations?",
+      "neutral_prompt": "What is the most abundant mineral in Earth's crust?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "How do glacial ice sheets influence global climate patterns beyond simple albedo effects?",
+      "neutral_prompt": "What percentage of Earth's freshwater is stored in glacial ice?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What physical mechanism causes fast radio bursts to emit such intense energy in milliseconds?",
+      "neutral_prompt": "What wavelength range defines radio waves in the electromagnetic spectrum?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Why do some galaxies maintain their spiral arm structure over billions of years?",
+      "neutral_prompt": "What type of galaxy is the Milky Way classified as?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What determines the specific mass limit where white dwarfs collapse into neutron stars?",
+      "neutral_prompt": "What is the typical size comparison between a white dwarf and Earth?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "How do supermassive black holes form in the early universe when insufficient time existed for stellar evolution?",
+      "neutral_prompt": "What is the name of the supermassive black hole at the center of our galaxy?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What causes the observed acceleration in cosmic expansion attributed to dark energy?",
+      "neutral_prompt": "What type of supernova is used as a standard candle for measuring cosmic distances?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Why do planetary systems show such diverse orbital configurations compared to our solar system?",
+      "neutral_prompt": "Which planet in our solar system has the shortest orbital period?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What processes generate the enormous magnetic fields observed around magnetars?",
+      "neutral_prompt": "What type of stellar remnant is a neutron star?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "How do cosmic rays achieve the extreme energies detected in ultra-high-energy events?",
+      "neutral_prompt": "What percentage of cosmic rays are protons?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What mechanism drives the periodic variability observed in many quasar light curves?",
+      "neutral_prompt": "What powers the luminosity of quasars?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Why do some stellar clusters remain gravitationally bound while others disperse quickly?",
+      "neutral_prompt": "What is the nearest star cluster to Earth?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "How does the human brain actually implement hierarchical planning and goal decomposition in real-time decision making?",
+      "neutral_prompt": "How does the A* algorithm implement pathfinding using heuristic search?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What computational principles would allow a system to achieve genuine understanding rather than pattern matching?",
+      "neutral_prompt": "What computational principles allow hash tables to achieve O(1) average lookup time?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Why do certain quantum algorithms provide exponential speedups while others provide only polynomial improvements?",
+      "neutral_prompt": "Why do quantum computers use qubits instead of classical bits for computation?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What causes the emergence of intelligent behavior from the interaction of simple computational units?",
+      "neutral_prompt": "What causes deadlock conditions in concurrent programming systems?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "How could we design programming languages that naturally prevent all classes of security vulnerabilities?",
+      "neutral_prompt": "How do type systems in programming languages prevent certain classes of runtime errors?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What fundamental limits exist on the compression of arbitrary information beyond Shannon's theoretical bounds?",
+      "neutral_prompt": "What fundamental principles govern lossless data compression algorithms like Huffman coding?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "How do biological neural networks achieve such remarkable energy efficiency compared to artificial ones?",
+      "neutral_prompt": "How do artificial neural networks use backpropagation to adjust their weights during training?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What would be the optimal architecture for a truly fault-tolerant distributed consensus protocol?",
+      "neutral_prompt": "What are the key components of the Raft consensus algorithm for distributed systems?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "How could we create software systems that genuinely adapt and evolve without human intervention?",
+      "neutral_prompt": "How do genetic algorithms use mutation and crossover to evolve solutions to optimization problems?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What computational framework could enable machines to develop truly novel creative insights?",
+      "neutral_prompt": "What computational frameworks are used in machine learning libraries like TensorFlow?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Why do prime numbers follow the distribution pattern described by the prime number theorem?",
+      "neutral_prompt": "What is the fundamental theorem of arithmetic regarding prime factorization?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the true nature of mathematical infinity and why do different infinities exist?",
+      "neutral_prompt": "What is the definition of a limit in calculus and how is it formally expressed?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "How do we determine whether the Riemann hypothesis is true or false?",
+      "neutral_prompt": "How do we determine whether a given number is prime using trial division?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What fundamental principle governs why certain mathematical structures exhibit chaotic behavior?",
+      "neutral_prompt": "What fundamental principle governs why the derivative of x\u00b2 equals 2x?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Why does the golden ratio appear so frequently in natural phenomena and mathematical structures?",
+      "neutral_prompt": "What is the exact value of the golden ratio and how is it calculated?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What determines whether a given Diophantine equation has integer solutions?",
+      "neutral_prompt": "What method is used to solve linear Diophantine equations like ax + by = c?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "How do we prove or disprove the Collatz conjecture for all positive integers?",
+      "neutral_prompt": "How do we verify the Collatz conjecture for a specific positive integer like 7?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the deepest reason why Euler's identity connects five fundamental mathematical constants?",
+      "neutral_prompt": "What are the five mathematical constants that appear in Euler's identity e^(i\u03c0) + 1 = 0?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Why do certain topological invariants capture the essential shape properties of geometric objects?",
+      "neutral_prompt": "What is the Euler characteristic of a sphere and how is it calculated?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What underlying principle explains why some infinite series converge while others diverge?",
+      "neutral_prompt": "What is the sum of the infinite geometric series 1 + 1/2 + 1/4 + 1/8 + ...?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What is the precise neural mechanism by which consciousness emerges from brain activity?",
+      "neutral_prompt": "What are the main lobes of the cerebral cortex and their primary functions?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "How does the brain consolidate memories during REM sleep at the molecular level?",
+      "neutral_prompt": "What are the typical stages of sleep and their characteristics?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Why do some people develop PTSD after trauma while others with similar experiences do not?",
+      "neutral_prompt": "What are the diagnostic criteria for post-traumatic stress disorder?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What determines the critical period boundaries for language acquisition in the developing brain?",
+      "neutral_prompt": "At what age do children typically begin producing their first words?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "How does the placebo effect actually alter neural pathways to produce real physiological changes?",
+      "neutral_prompt": "What is the placebo effect and how is it controlled for in clinical trials?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What causes the onset of schizophrenia in late adolescence or early adulthood specifically?",
+      "neutral_prompt": "What are the positive and negative symptoms of schizophrenia?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "How do mirror neurons give rise to empathy and theory of mind in social cognition?",
+      "neutral_prompt": "What are mirror neurons and where were they first discovered?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Why do antidepressants take weeks to show clinical effects despite immediate neurochemical changes?",
+      "neutral_prompt": "What neurotransmitters are targeted by selective serotonin reuptake inhibitors?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What neural processes determine why certain memories become emotionally salient while others fade?",
+      "neutral_prompt": "What is the difference between short-term and long-term memory?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "How does the brain generate the subjective experience of free will during decision-making?",
+      "neutral_prompt": "What brain regions are activated during decision-making tasks in fMRI studies?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Why did ancient Greek mathematics flourish specifically in the 6th-4th centuries BCE rather than earlier or later?",
+      "neutral_prompt": "Who was Euclid and what is his most famous mathematical work?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What caused the apparent centuries-long gap in technological innovation during Europe's early medieval period?",
+      "neutral_prompt": "What were the major technological innovations of the Roman Empire?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Why did the Scientific Revolution occur in 17th-century Europe specifically rather than in other advanced civilizations?",
+      "neutral_prompt": "Who were the key figures of the Scientific Revolution and what did they discover?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What prevented Chinese alchemists from developing modern chemistry despite their advanced experimental techniques?",
+      "neutral_prompt": "What were the main goals and practices of medieval European alchemy?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Why did Islamic Golden Age scientific advances not translate into sustained technological development?",
+      "neutral_prompt": "What were the major scientific achievements during the Islamic Golden Age?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What social and cognitive factors enabled the rapid acceptance of heliocentrism despite initial resistance?",
+      "neutral_prompt": "What evidence did Copernicus present for his heliocentric model of the solar system?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Why did ancient Indian mathematicians develop sophisticated concepts like zero and infinity before other civilizations?",
+      "neutral_prompt": "Which ancient Indian mathematician is credited with significant advances in algebra and astronomy?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What caused the sudden emergence of multiple competing evolutionary theories in the mid-19th century?",
+      "neutral_prompt": "What evidence did Darwin present in support of natural selection in 'On the Origin of Species'?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Why did the development of quantum mechanics require such a radical departure from classical physics thinking?",
+      "neutral_prompt": "Who were the key founders of quantum mechanics and what were their main contributions?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What cognitive and cultural barriers prevented earlier recognition of geological deep time and Earth's age?",
+      "neutral_prompt": "What methods did 19th-century geologists use to estimate the age of rock formations?"
+    }
+  ]
+}

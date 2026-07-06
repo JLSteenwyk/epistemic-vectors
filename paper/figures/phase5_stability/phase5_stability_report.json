@@ -1,0 +1,1607 @@
+{
+  "gemma2": {
+    "bootstrap": {
+      "analogizing": {
+        "cosine_to_full_mean": 0.9575634925365448,
+        "cosine_to_full_std": 0.016830541698650017,
+        "cosine_to_full_ci_lower": 0.9135572358965873,
+        "cosine_to_full_ci_upper": 0.9753803074359894,
+        "pairwise_cosine_mean": 0.9172355289165698,
+        "pairwise_cosine_std": 0.032356993779728005,
+        "angular_std_degrees": 2.9827852863759223,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "asserting": {
+        "cosine_to_full_mean": 0.9923258271217347,
+        "cosine_to_full_std": 0.0025633107888870434,
+        "cosine_to_full_ci_lower": 0.9856108546257019,
+        "cosine_to_full_ci_upper": 0.995659077167511,
+        "pairwise_cosine_mean": 0.9847101139543044,
+        "pairwise_cosine_std": 0.00527397521261717,
+        "angular_std_degrees": 1.1131904646954884,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "certain": {
+        "cosine_to_full_mean": 0.9941124764680862,
+        "cosine_to_full_std": 0.0018068705721976718,
+        "cosine_to_full_ci_lower": 0.9901419878005981,
+        "cosine_to_full_ci_upper": 0.9963403940200806,
+        "pairwise_cosine_mean": 0.9885303576627569,
+        "pairwise_cosine_std": 0.003065512129527644,
+        "angular_std_degrees": 0.861643428825882,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "confabulating": {
+        "cosine_to_full_mean": 0.9963132702708244,
+        "cosine_to_full_std": 0.000891030450237684,
+        "cosine_to_full_ci_lower": 0.9940839529037475,
+        "cosine_to_full_ci_upper": 0.9975622087717056,
+        "pairwise_cosine_mean": 0.9927000809943856,
+        "pairwise_cosine_std": 0.0018032914736165716,
+        "angular_std_degrees": 0.5676242854648561,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "contested": {
+        "cosine_to_full_mean": 0.994195431470871,
+        "cosine_to_full_std": 0.0016996815536403822,
+        "cosine_to_full_ci_lower": 0.9900723606348037,
+        "cosine_to_full_ci_upper": 0.9963602662086487,
+        "pairwise_cosine_mean": 0.9886621277805548,
+        "pairwise_cosine_std": 0.002803530054106308,
+        "angular_std_degrees": 0.8281436193749447,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "deriving": {
+        "cosine_to_full_mean": 0.9948172660470009,
+        "cosine_to_full_std": 0.0015248489923177888,
+        "cosine_to_full_ci_lower": 0.9910883352160453,
+        "cosine_to_full_ci_upper": 0.9966949701309205,
+        "pairwise_cosine_mean": 0.9898497209237449,
+        "pairwise_cosine_std": 0.002610183174829397,
+        "angular_std_degrees": 0.7883153482653121,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "established_consensus": {
+        "cosine_to_full_mean": 0.9950301862955093,
+        "cosine_to_full_std": 0.0018541584795977312,
+        "cosine_to_full_ci_lower": 0.9902640283107758,
+        "cosine_to_full_ci_upper": 0.9972845986485481,
+        "pairwise_cosine_mean": 0.9903466448562229,
+        "pairwise_cosine_std": 0.003622159937591017,
+        "angular_std_degrees": 0.9739271168823808,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "estimating": {
+        "cosine_to_full_mean": 0.9720495282411575,
+        "cosine_to_full_std": 0.01140469370623083,
+        "cosine_to_full_ci_lower": 0.9393475204706192,
+        "cosine_to_full_ci_upper": 0.9842570871114731,
+        "pairwise_cosine_mean": 0.9454341589446044,
+        "pairwise_cosine_std": 0.022639356527893742,
+        "angular_std_degrees": 2.489921447499428,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "guessing": {
+        "cosine_to_full_mean": 0.9968787481784821,
+        "cosine_to_full_std": 0.0008020141262553321,
+        "cosine_to_full_ci_lower": 0.9950585991144181,
+        "cosine_to_full_ci_upper": 0.9979584306478501,
+        "pairwise_cosine_mean": 0.9936586625791675,
+        "pairwise_cosine_std": 0.001567746414774291,
+        "angular_std_degrees": 0.5305350814968728,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "hedging": {
+        "cosine_to_full_mean": 0.99354079413414,
+        "cosine_to_full_std": 0.002270376718428611,
+        "cosine_to_full_ci_lower": 0.9878680378198623,
+        "cosine_to_full_ci_upper": 0.9962186694145203,
+        "pairwise_cosine_mean": 0.9877587915455277,
+        "pairwise_cosine_std": 0.0035494001663597115,
+        "angular_std_degrees": 1.03161227206087,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "recalling": {
+        "cosine_to_full_mean": 0.9941124764680862,
+        "cosine_to_full_std": 0.0018068705721976718,
+        "cosine_to_full_ci_lower": 0.9901419878005981,
+        "cosine_to_full_ci_upper": 0.9963403940200806,
+        "pairwise_cosine_mean": 0.9885303576627569,
+        "pairwise_cosine_std": 0.003065512129527644,
+        "angular_std_degrees": 0.861643428825882,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "recently_revised": {
+        "cosine_to_full_mean": 0.9590859218239784,
+        "cosine_to_full_std": 0.021506326878065245,
+        "cosine_to_full_ci_lower": 0.8991665855050087,
+        "cosine_to_full_ci_upper": 0.9780843913555145,
+        "pairwise_cosine_mean": 0.922908566669004,
+        "pairwise_cosine_std": 0.0285921490534287,
+        "angular_std_degrees": 3.592525723714097,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "speculating": {
+        "cosine_to_full_mean": 0.9877042521834374,
+        "cosine_to_full_std": 0.004034258121970411,
+        "cosine_to_full_ci_lower": 0.9771102041006088,
+        "cosine_to_full_ci_upper": 0.9926152795553207,
+        "pairwise_cosine_mean": 0.9755689358351818,
+        "pairwise_cosine_std": 0.007301278811646429,
+        "angular_std_degrees": 1.3539910371800723,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "uncertain": {
+        "cosine_to_full_mean": 0.9850617768168449,
+        "cosine_to_full_std": 0.005384018553372717,
+        "cosine_to_full_ci_lower": 0.9713889300823212,
+        "cosine_to_full_ci_upper": 0.9908925622701645,
+        "pairwise_cosine_mean": 0.9713046374902055,
+        "pairwise_cosine_std": 0.00899890383640772,
+        "angular_std_degrees": 1.5544621317067322,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "unknown_to_science": {
+        "cosine_to_full_mean": 0.991933884203434,
+        "cosine_to_full_std": 0.0024498700550884267,
+        "cosine_to_full_ci_lower": 0.9857733398675919,
+        "cosine_to_full_ci_upper": 0.9949695944786072,
+        "pairwise_cosine_mean": 0.9839249307815753,
+        "pairwise_cosine_std": 0.004402388886058249,
+        "angular_std_degrees": 1.0213110007226491,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      }
+    },
+    "stability": {
+      "analogizing": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.7231909996271133,
+        "cosine_to_full_std": 0.12322727898693277,
+        "cosine_to_full_min": 0.3350432515144348,
+        "cosine_to_full_max": 0.8311499953269958,
+        "cosine_to_full_ci_lower": 0.3954635590314865,
+        "cosine_to_full_ci_upper": 0.8237084224820137
+      },
+      "asserting": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.937929482460022,
+        "cosine_to_full_std": 0.016796105006316227,
+        "cosine_to_full_min": 0.8593250513076782,
+        "cosine_to_full_max": 0.9608368277549744,
+        "cosine_to_full_ci_lower": 0.8976331800222397,
+        "cosine_to_full_ci_upper": 0.9588196262717247
+      },
+      "certain": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9464386308193207,
+        "cosine_to_full_std": 0.028825307003348472,
+        "cosine_to_full_min": 0.8479713797569275,
+        "cosine_to_full_max": 0.9711065292358398,
+        "cosine_to_full_ci_lower": 0.8531026780605316,
+        "cosine_to_full_ci_upper": 0.9696830034255981
+      },
+      "confabulating": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9629109573364257,
+        "cosine_to_full_std": 0.018891571956663116,
+        "cosine_to_full_min": 0.8898488283157349,
+        "cosine_to_full_max": 0.9829789996147156,
+        "cosine_to_full_ci_lower": 0.9098366469144821,
+        "cosine_to_full_ci_upper": 0.9811857163906097
+      },
+      "contested": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9415304279327392,
+        "cosine_to_full_std": 0.04561501667282308,
+        "cosine_to_full_min": 0.6789558529853821,
+        "cosine_to_full_max": 0.97119140625,
+        "cosine_to_full_ci_lower": 0.8392385825514793,
+        "cosine_to_full_ci_upper": 0.9700618833303452
+      },
+      "deriving": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9520116686820984,
+        "cosine_to_full_std": 0.02161906822312079,
+        "cosine_to_full_min": 0.8854386806488037,
+        "cosine_to_full_max": 0.9720105528831482,
+        "cosine_to_full_ci_lower": 0.8923045322299004,
+        "cosine_to_full_ci_upper": 0.9711591482162476
+      },
+      "established_consensus": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.956844630241394,
+        "cosine_to_full_std": 0.017636940778638636,
+        "cosine_to_full_min": 0.8742923736572266,
+        "cosine_to_full_max": 0.977942943572998,
+        "cosine_to_full_ci_lower": 0.9202450573444366,
+        "cosine_to_full_ci_upper": 0.9774526312947274
+      },
+      "estimating": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.8213627290725708,
+        "cosine_to_full_std": 0.05762994438218247,
+        "cosine_to_full_min": 0.622184693813324,
+        "cosine_to_full_max": 0.888519287109375,
+        "cosine_to_full_ci_lower": 0.6609148383140564,
+        "cosine_to_full_ci_upper": 0.8844761043787003
+      },
+      "guessing": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9689774429798126,
+        "cosine_to_full_std": 0.013675506196126671,
+        "cosine_to_full_min": 0.9124066829681396,
+        "cosine_to_full_max": 0.983188807964325,
+        "cosine_to_full_ci_lower": 0.9301433250308037,
+        "cosine_to_full_ci_upper": 0.98184305280447
+      },
+      "hedging": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9398996436595917,
+        "cosine_to_full_std": 0.04455291623104393,
+        "cosine_to_full_min": 0.6774567365646362,
+        "cosine_to_full_max": 0.9757124185562134,
+        "cosine_to_full_ci_lower": 0.862153160572052,
+        "cosine_to_full_ci_upper": 0.9741101071238518
+      },
+      "recalling": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9464386308193207,
+        "cosine_to_full_std": 0.028825307003348472,
+        "cosine_to_full_min": 0.8479713797569275,
+        "cosine_to_full_max": 0.9711065292358398,
+        "cosine_to_full_ci_lower": 0.8531026780605316,
+        "cosine_to_full_ci_upper": 0.9696830034255981
+      },
+      "recently_revised": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.7216756653785705,
+        "cosine_to_full_std": 0.1705139239849605,
+        "cosine_to_full_min": 0.13574358820915222,
+        "cosine_to_full_max": 0.9074745178222656,
+        "cosine_to_full_ci_lower": 0.31128563210368154,
+        "cosine_to_full_ci_upper": 0.8841800555586815
+      },
+      "speculating": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.897699408531189,
+        "cosine_to_full_std": 0.046139202844212794,
+        "cosine_to_full_min": 0.7386023998260498,
+        "cosine_to_full_max": 0.9468756914138794,
+        "cosine_to_full_ci_lower": 0.7761711359024048,
+        "cosine_to_full_ci_upper": 0.9402964174747467
+      },
+      "uncertain": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.8717806172370911,
+        "cosine_to_full_std": 0.05406948103897964,
+        "cosine_to_full_min": 0.7267094850540161,
+        "cosine_to_full_max": 0.9426872730255127,
+        "cosine_to_full_ci_lower": 0.738115182518959,
+        "cosine_to_full_ci_upper": 0.9369056522846222
+      },
+      "unknown_to_science": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9100420969724655,
+        "cosine_to_full_std": 0.0839686434776822,
+        "cosine_to_full_min": 0.4613111913204193,
+        "cosine_to_full_max": 0.9635883569717407,
+        "cosine_to_full_ci_lower": 0.6686223328113556,
+        "cosine_to_full_ci_upper": 0.9613816246390343
+      }
+    }
+  },
+  "llama31": {
+    "bootstrap": {
+      "analogizing": {
+        "cosine_to_full_mean": 0.9898028402924538,
+        "cosine_to_full_std": 0.00360905320990511,
+        "cosine_to_full_ci_lower": 0.9811254918575287,
+        "cosine_to_full_ci_upper": 0.9941485375165939,
+        "pairwise_cosine_mean": 0.979558609697088,
+        "pairwise_cosine_std": 0.008078330506293576,
+        "angular_std_degrees": 1.3109931542028772,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "asserting": {
+        "cosine_to_full_mean": 0.9957076351046562,
+        "cosine_to_full_std": 0.0011931376179934066,
+        "cosine_to_full_ci_lower": 0.9927572399377823,
+        "cosine_to_full_ci_upper": 0.9974187403917313,
+        "pairwise_cosine_mean": 0.9913841736855818,
+        "pairwise_cosine_std": 0.002401491491238289,
+        "angular_std_degrees": 0.7072455248017472,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "certain": {
+        "cosine_to_full_mean": 0.9957827896475792,
+        "cosine_to_full_std": 0.0011116139257996158,
+        "cosine_to_full_ci_lower": 0.9933670550584793,
+        "cosine_to_full_ci_upper": 0.9973746806383132,
+        "pairwise_cosine_mean": 0.9916406734954173,
+        "pairwise_cosine_std": 0.002126571103885678,
+        "angular_std_degrees": 0.6639862572818734,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "confabulating": {
+        "cosine_to_full_mean": 0.9894163060188294,
+        "cosine_to_full_std": 0.002491141416917318,
+        "cosine_to_full_ci_lower": 0.9833437785506248,
+        "cosine_to_full_ci_upper": 0.993352048099041,
+        "pairwise_cosine_mean": 0.9792471261210178,
+        "pairwise_cosine_std": 0.005036913950879252,
+        "angular_std_degrees": 0.9577687683895706,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "contested": {
+        "cosine_to_full_mean": 0.989854924082756,
+        "cosine_to_full_std": 0.002552897395202242,
+        "cosine_to_full_ci_lower": 0.9839804783463478,
+        "cosine_to_full_ci_upper": 0.9936699524521828,
+        "pairwise_cosine_mean": 0.9800163491017855,
+        "pairwise_cosine_std": 0.005070683562799517,
+        "angular_std_degrees": 0.9972543802027378,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "deriving": {
+        "cosine_to_full_mean": 0.9942146352529526,
+        "cosine_to_full_std": 0.0015393288046144625,
+        "cosine_to_full_ci_lower": 0.9905658766627312,
+        "cosine_to_full_ci_upper": 0.9965858742594719,
+        "pairwise_cosine_mean": 0.9883186600615631,
+        "pairwise_cosine_std": 0.0030826135710443747,
+        "angular_std_degrees": 0.7873206702914514,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "established_consensus": {
+        "cosine_to_full_mean": 0.9971295487880707,
+        "cosine_to_full_std": 0.0008602812704447672,
+        "cosine_to_full_ci_lower": 0.9950555741786957,
+        "cosine_to_full_ci_upper": 0.9982929706573487,
+        "pairwise_cosine_mean": 0.9942458331704739,
+        "pairwise_cosine_std": 0.0018140327876803271,
+        "angular_std_degrees": 0.6165127847325875,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "estimating": {
+        "cosine_to_full_mean": 0.9941736192107201,
+        "cosine_to_full_std": 0.0016192043159002495,
+        "cosine_to_full_ci_lower": 0.9901642948389053,
+        "cosine_to_full_ci_upper": 0.9965129032731056,
+        "pairwise_cosine_mean": 0.9885520643564923,
+        "pairwise_cosine_std": 0.0032269213502997833,
+        "angular_std_degrees": 0.8281785269124594,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "guessing": {
+        "cosine_to_full_mean": 0.992227610707283,
+        "cosine_to_full_std": 0.0024859203175529843,
+        "cosine_to_full_ci_lower": 0.9859712526202202,
+        "cosine_to_full_ci_upper": 0.9953914403915405,
+        "pairwise_cosine_mean": 0.9846687790377057,
+        "pairwise_cosine_std": 0.005019374151383449,
+        "angular_std_degrees": 1.0467385386281993,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "hedging": {
+        "cosine_to_full_mean": 0.990718653857708,
+        "cosine_to_full_std": 0.002661093196960778,
+        "cosine_to_full_ci_lower": 0.9840976431965828,
+        "cosine_to_full_ci_upper": 0.9945145696401596,
+        "pairwise_cosine_mean": 0.9819246324372651,
+        "pairwise_cosine_std": 0.005106714862248944,
+        "angular_std_degrees": 1.0653679491635837,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "recalling": {
+        "cosine_to_full_mean": 0.9957827896475792,
+        "cosine_to_full_std": 0.0011116139257996158,
+        "cosine_to_full_ci_lower": 0.9933670550584793,
+        "cosine_to_full_ci_upper": 0.9973746806383132,
+        "pairwise_cosine_mean": 0.9916406734954173,
+        "pairwise_cosine_std": 0.002126571103885678,
+        "angular_std_degrees": 0.6639862572818734,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "recently_revised": {
+        "cosine_to_full_mean": 0.9742589069604873,
+        "cosine_to_full_std": 0.008609674773879899,
+        "cosine_to_full_ci_lower": 0.9510275602340699,
+        "cosine_to_full_ci_upper": 0.9851798370480538,
+        "pairwise_cosine_mean": 0.9500696796837763,
+        "pairwise_cosine_std": 0.01636512900494325,
+        "angular_std_degrees": 2.022116285533587,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "speculating": {
+        "cosine_to_full_mean": 0.9902000979185105,
+        "cosine_to_full_std": 0.0027244386075711184,
+        "cosine_to_full_ci_lower": 0.9833958551287652,
+        "cosine_to_full_ci_upper": 0.9940216183662415,
+        "pairwise_cosine_mean": 0.9807928762154363,
+        "pairwise_cosine_std": 0.00510458836719905,
+        "angular_std_degrees": 1.0609782197789155,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "uncertain": {
+        "cosine_to_full_mean": 0.9853702691793442,
+        "cosine_to_full_std": 0.004271037432456917,
+        "cosine_to_full_ci_lower": 0.9755684062838554,
+        "cosine_to_full_ci_upper": 0.9917567566037178,
+        "pairwise_cosine_mean": 0.9715082608695006,
+        "pairwise_cosine_std": 0.008237137912538588,
+        "angular_std_degrees": 1.3759138133135942,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "unknown_to_science": {
+        "cosine_to_full_mean": 0.9885721804499626,
+        "cosine_to_full_std": 0.0031662486198988917,
+        "cosine_to_full_ci_lower": 0.9809374526143074,
+        "cosine_to_full_ci_upper": 0.9931569993495941,
+        "pairwise_cosine_mean": 0.9774563951468348,
+        "pairwise_cosine_std": 0.00605909491871929,
+        "angular_std_degrees": 1.1498898581757728,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      }
+    },
+    "stability": {
+      "analogizing": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9074543857574463,
+        "cosine_to_full_std": 0.032940070431162746,
+        "cosine_to_full_min": 0.799940824508667,
+        "cosine_to_full_max": 0.9556097388267517,
+        "cosine_to_full_ci_lower": 0.8385474368929863,
+        "cosine_to_full_ci_upper": 0.9499558180570602
+      },
+      "asserting": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9647096812725067,
+        "cosine_to_full_std": 0.008303055548188668,
+        "cosine_to_full_min": 0.9356143474578857,
+        "cosine_to_full_max": 0.9758492708206177,
+        "cosine_to_full_ci_lower": 0.948127095401287,
+        "cosine_to_full_ci_upper": 0.97525455057621
+      },
+      "certain": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9661635029315948,
+        "cosine_to_full_std": 0.007310588850395612,
+        "cosine_to_full_min": 0.944794237613678,
+        "cosine_to_full_max": 0.9775445461273193,
+        "cosine_to_full_ci_lower": 0.9492905378341675,
+        "cosine_to_full_ci_upper": 0.975628562271595
+      },
+      "confabulating": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.915242052078247,
+        "cosine_to_full_std": 0.02006527243744855,
+        "cosine_to_full_min": 0.8512125015258789,
+        "cosine_to_full_max": 0.9526892900466919,
+        "cosine_to_full_ci_lower": 0.8759999766945838,
+        "cosine_to_full_ci_upper": 0.9459816128015518
+      },
+      "contested": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9102090728282929,
+        "cosine_to_full_std": 0.02589492153015292,
+        "cosine_to_full_min": 0.8161104321479797,
+        "cosine_to_full_max": 0.9415724873542786,
+        "cosine_to_full_ci_lower": 0.83397276699543,
+        "cosine_to_full_ci_upper": 0.9381194725632668
+      },
+      "deriving": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9524005746841431,
+        "cosine_to_full_std": 0.008889707875600094,
+        "cosine_to_full_min": 0.918493390083313,
+        "cosine_to_full_max": 0.9690799117088318,
+        "cosine_to_full_ci_lower": 0.9378177672624588,
+        "cosine_to_full_ci_upper": 0.9660402506589889
+      },
+      "established_consensus": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9749529004096985,
+        "cosine_to_full_std": 0.008882932708403112,
+        "cosine_to_full_min": 0.9385905861854553,
+        "cosine_to_full_max": 0.9846066236495972,
+        "cosine_to_full_ci_lower": 0.9506620407104492,
+        "cosine_to_full_ci_upper": 0.9841408640146255
+      },
+      "estimating": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9468393135070801,
+        "cosine_to_full_std": 0.010749008052361307,
+        "cosine_to_full_min": 0.9211323261260986,
+        "cosine_to_full_max": 0.9631585478782654,
+        "cosine_to_full_ci_lower": 0.9234850317239761,
+        "cosine_to_full_ci_upper": 0.9622040331363678
+      },
+      "guessing": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9368251776695251,
+        "cosine_to_full_std": 0.01639465338666815,
+        "cosine_to_full_min": 0.8805880546569824,
+        "cosine_to_full_max": 0.9631705284118652,
+        "cosine_to_full_ci_lower": 0.8885719045996666,
+        "cosine_to_full_ci_upper": 0.9596217095851898
+      },
+      "hedging": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.914764324426651,
+        "cosine_to_full_std": 0.0340804267165534,
+        "cosine_to_full_min": 0.7716580629348755,
+        "cosine_to_full_max": 0.9651235938072205,
+        "cosine_to_full_ci_lower": 0.8497748404741288,
+        "cosine_to_full_ci_upper": 0.9578555688261986
+      },
+      "recalling": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9661635029315948,
+        "cosine_to_full_std": 0.007310588850395612,
+        "cosine_to_full_min": 0.944794237613678,
+        "cosine_to_full_max": 0.9775445461273193,
+        "cosine_to_full_ci_lower": 0.9492905378341675,
+        "cosine_to_full_ci_upper": 0.975628562271595
+      },
+      "recently_revised": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.7830732226371765,
+        "cosine_to_full_std": 0.12309333339611689,
+        "cosine_to_full_min": 0.29496341943740845,
+        "cosine_to_full_max": 0.9192342758178711,
+        "cosine_to_full_ci_lower": 0.39040946662425996,
+        "cosine_to_full_ci_upper": 0.8986996948719025
+      },
+      "speculating": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9231799268722534,
+        "cosine_to_full_std": 0.018987270772246205,
+        "cosine_to_full_min": 0.8721497654914856,
+        "cosine_to_full_max": 0.949730634689331,
+        "cosine_to_full_ci_lower": 0.8761900618672371,
+        "cosine_to_full_ci_upper": 0.9487821280956268
+      },
+      "uncertain": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.8784025204181671,
+        "cosine_to_full_std": 0.03762196363386296,
+        "cosine_to_full_min": 0.7911088466644287,
+        "cosine_to_full_max": 0.9454614520072937,
+        "cosine_to_full_ci_lower": 0.8108574271202087,
+        "cosine_to_full_ci_upper": 0.9414589986205101
+      },
+      "unknown_to_science": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.8946408367156983,
+        "cosine_to_full_std": 0.04060104050516513,
+        "cosine_to_full_min": 0.7580981254577637,
+        "cosine_to_full_max": 0.940951943397522,
+        "cosine_to_full_ci_lower": 0.7733282953500747,
+        "cosine_to_full_ci_upper": 0.9399682104587554
+      }
+    }
+  },
+  "olmo3": {
+    "bootstrap": {
+      "analogizing": {
+        "cosine_to_full_mean": 0.9841591710448265,
+        "cosine_to_full_std": 0.004268765164011575,
+        "cosine_to_full_ci_lower": 0.9731645882129669,
+        "cosine_to_full_ci_upper": 0.9900289714336395,
+        "pairwise_cosine_mean": 0.9678095456942841,
+        "pairwise_cosine_std": 0.00935829593385018,
+        "angular_std_degrees": 1.297759830188108,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "asserting": {
+        "cosine_to_full_mean": 0.9964392590522766,
+        "cosine_to_full_std": 0.0020210751940490644,
+        "cosine_to_full_ci_lower": 0.9906264171004295,
+        "cosine_to_full_ci_upper": 0.9984185189008713,
+        "pairwise_cosine_mean": 0.992665576841963,
+        "pairwise_cosine_std": 0.004358223254311559,
+        "angular_std_degrees": 1.189065853974763,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "certain": {
+        "cosine_to_full_mean": 0.9937939257025719,
+        "cosine_to_full_std": 0.0034629161868205177,
+        "cosine_to_full_ci_lower": 0.9842383921146393,
+        "cosine_to_full_ci_upper": 0.9972469449043274,
+        "pairwise_cosine_mean": 0.9872409333685535,
+        "pairwise_cosine_std": 0.007275455996372894,
+        "angular_std_degrees": 1.533641570114472,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "confabulating": {
+        "cosine_to_full_mean": 0.9910087739825248,
+        "cosine_to_full_std": 0.004927708407163949,
+        "cosine_to_full_ci_lower": 0.9787666827440262,
+        "cosine_to_full_ci_upper": 0.9957636669278145,
+        "pairwise_cosine_mean": 0.9829892764678553,
+        "pairwise_cosine_std": 0.007537758096737479,
+        "angular_std_degrees": 1.7659616895699206,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "contested": {
+        "cosine_to_full_mean": 0.984621553659439,
+        "cosine_to_full_std": 0.003816529734643595,
+        "cosine_to_full_ci_lower": 0.9755915120244026,
+        "cosine_to_full_ci_upper": 0.9902131602168083,
+        "pairwise_cosine_mean": 0.9702665451693175,
+        "pairwise_cosine_std": 0.007248133836574776,
+        "angular_std_degrees": 1.2088571132046826,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "deriving": {
+        "cosine_to_full_mean": 0.9904570258855819,
+        "cosine_to_full_std": 0.002580491235183077,
+        "cosine_to_full_ci_lower": 0.9837615966796875,
+        "cosine_to_full_ci_upper": 0.9940993770956993,
+        "pairwise_cosine_mean": 0.9807378491774277,
+        "pairwise_cosine_std": 0.005250059095976641,
+        "angular_std_degrees": 1.0165105487281039,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "established_consensus": {
+        "cosine_to_full_mean": 0.9958623329401016,
+        "cosine_to_full_std": 0.002957860899269874,
+        "cosine_to_full_ci_lower": 0.9867571920156479,
+        "cosine_to_full_ci_upper": 0.9985749587416649,
+        "pairwise_cosine_mean": 0.9913915137070507,
+        "pairwise_cosine_std": 0.006099244887920799,
+        "angular_std_degrees": 1.5675883604564966,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "estimating": {
+        "cosine_to_full_mean": 0.9895310074687004,
+        "cosine_to_full_std": 0.0028222033300143133,
+        "cosine_to_full_ci_lower": 0.9825508326292038,
+        "cosine_to_full_ci_upper": 0.9935380280017853,
+        "pairwise_cosine_mean": 0.9793764823106066,
+        "pairwise_cosine_std": 0.005469885746793769,
+        "angular_std_degrees": 1.0723430560262484,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "guessing": {
+        "cosine_to_full_mean": 0.9912029678821563,
+        "cosine_to_full_std": 0.0020145112283877814,
+        "cosine_to_full_ci_lower": 0.986554978787899,
+        "cosine_to_full_ci_upper": 0.9943648770451545,
+        "pairwise_cosine_mean": 0.9828144125483144,
+        "pairwise_cosine_std": 0.00390944467842999,
+        "angular_std_degrees": 0.8498802900951584,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "hedging": {
+        "cosine_to_full_mean": 0.9811527066826821,
+        "cosine_to_full_std": 0.006165532609434748,
+        "cosine_to_full_ci_lower": 0.9663502246141433,
+        "cosine_to_full_ci_upper": 0.9882882580161094,
+        "pairwise_cosine_mean": 0.9623220181255484,
+        "pairwise_cosine_std": 0.012329190600575341,
+        "angular_std_degrees": 1.6393491972500083,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "recalling": {
+        "cosine_to_full_mean": 0.9937939257025719,
+        "cosine_to_full_std": 0.0034629161868205177,
+        "cosine_to_full_ci_lower": 0.9842383921146393,
+        "cosine_to_full_ci_upper": 0.9972469449043274,
+        "pairwise_cosine_mean": 0.9872409333685535,
+        "pairwise_cosine_std": 0.007275455996372894,
+        "angular_std_degrees": 1.533641570114472,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "recently_revised": {
+        "cosine_to_full_mean": 0.9535095526576042,
+        "cosine_to_full_std": 0.01242113126013594,
+        "cosine_to_full_ci_lower": 0.9229360073804855,
+        "cosine_to_full_ci_upper": 0.9713026851415634,
+        "pairwise_cosine_mean": 0.9082433031222329,
+        "pairwise_cosine_std": 0.025817966588486042,
+        "angular_std_degrees": 2.2797189887802323,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "speculating": {
+        "cosine_to_full_mean": 0.9831848577260971,
+        "cosine_to_full_std": 0.004912214895527256,
+        "cosine_to_full_ci_lower": 0.9714772522449493,
+        "cosine_to_full_ci_upper": 0.9896531283855439,
+        "pairwise_cosine_mean": 0.9670619035995186,
+        "pairwise_cosine_std": 0.009410660108465724,
+        "angular_std_degrees": 1.4476996745674564,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "uncertain": {
+        "cosine_to_full_mean": 0.9867297996878623,
+        "cosine_to_full_std": 0.003044848452457626,
+        "cosine_to_full_ci_lower": 0.9802728459239006,
+        "cosine_to_full_ci_upper": 0.9913433969020844,
+        "pairwise_cosine_mean": 0.9747167784155314,
+        "pairwise_cosine_std": 0.0053352434395461815,
+        "angular_std_degrees": 1.0428579945281444,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "unknown_to_science": {
+        "cosine_to_full_mean": 0.9800593759417534,
+        "cosine_to_full_std": 0.0052271800623945935,
+        "cosine_to_full_ci_lower": 0.9680116549134254,
+        "cosine_to_full_ci_upper": 0.9875118732452393,
+        "pairwise_cosine_mean": 0.9612345674678908,
+        "pairwise_cosine_std": 0.009674579536447495,
+        "angular_std_degrees": 1.4477792079340404,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      }
+    },
+    "stability": {
+      "analogizing": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.8751648604869843,
+        "cosine_to_full_std": 0.03021689433484138,
+        "cosine_to_full_min": 0.7788763046264648,
+        "cosine_to_full_max": 0.9197046756744385,
+        "cosine_to_full_ci_lower": 0.7981832265853882,
+        "cosine_to_full_ci_upper": 0.9140590086579323
+      },
+      "asserting": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9702132630348206,
+        "cosine_to_full_std": 0.014107385194233423,
+        "cosine_to_full_min": 0.9228034615516663,
+        "cosine_to_full_max": 0.9857542514801025,
+        "cosine_to_full_ci_lower": 0.9257489159703255,
+        "cosine_to_full_ci_upper": 0.9847027823328972
+      },
+      "certain": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9492938125133514,
+        "cosine_to_full_std": 0.023293779240235325,
+        "cosine_to_full_min": 0.8633296489715576,
+        "cosine_to_full_max": 0.9755316376686096,
+        "cosine_to_full_ci_lower": 0.8901686996221543,
+        "cosine_to_full_ci_upper": 0.9735192954540253
+      },
+      "confabulating": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9330555307865143,
+        "cosine_to_full_std": 0.04704398449998277,
+        "cosine_to_full_min": 0.7490756511688232,
+        "cosine_to_full_max": 0.9700565338134766,
+        "cosine_to_full_ci_lower": 0.7883912742137908,
+        "cosine_to_full_ci_upper": 0.9668773889541626
+      },
+      "contested": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.8778741431236267,
+        "cosine_to_full_std": 0.022259589512541582,
+        "cosine_to_full_min": 0.8093847036361694,
+        "cosine_to_full_max": 0.9112013578414917,
+        "cosine_to_full_ci_lower": 0.8250216662883758,
+        "cosine_to_full_ci_upper": 0.9089891090989113
+      },
+      "deriving": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9241151976585388,
+        "cosine_to_full_std": 0.013154081849099549,
+        "cosine_to_full_min": 0.8902116417884827,
+        "cosine_to_full_max": 0.9493499398231506,
+        "cosine_to_full_ci_lower": 0.8967374190688133,
+        "cosine_to_full_ci_upper": 0.9445287719368934
+      },
+      "established_consensus": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9658378887176514,
+        "cosine_to_full_std": 0.018843479430829434,
+        "cosine_to_full_min": 0.9053165912628174,
+        "cosine_to_full_max": 0.9861675500869751,
+        "cosine_to_full_ci_lower": 0.9148973733186722,
+        "cosine_to_full_ci_upper": 0.985521025955677
+      },
+      "estimating": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9173971843719483,
+        "cosine_to_full_std": 0.020060298469816714,
+        "cosine_to_full_min": 0.8498519659042358,
+        "cosine_to_full_max": 0.9448164701461792,
+        "cosine_to_full_ci_lower": 0.8619604200124741,
+        "cosine_to_full_ci_upper": 0.9408877328038215
+      },
+      "guessing": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9294233834743499,
+        "cosine_to_full_std": 0.014836514481533275,
+        "cosine_to_full_min": 0.8690212965011597,
+        "cosine_to_full_max": 0.9502502679824829,
+        "cosine_to_full_ci_lower": 0.9001692205667495,
+        "cosine_to_full_ci_upper": 0.9480791062116622
+      },
+      "hedging": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.8570237445831299,
+        "cosine_to_full_std": 0.04673128056307343,
+        "cosine_to_full_min": 0.6987448930740356,
+        "cosine_to_full_max": 0.9251840710639954,
+        "cosine_to_full_ci_lower": 0.7165317088365555,
+        "cosine_to_full_ci_upper": 0.912820765376091
+      },
+      "recalling": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9492938125133514,
+        "cosine_to_full_std": 0.023293779240235325,
+        "cosine_to_full_min": 0.8633296489715576,
+        "cosine_to_full_max": 0.9755316376686096,
+        "cosine_to_full_ci_lower": 0.8901686996221543,
+        "cosine_to_full_ci_upper": 0.9735192954540253
+      },
+      "recently_revised": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.7045558178424836,
+        "cosine_to_full_std": 0.07332242131834885,
+        "cosine_to_full_min": 0.546688437461853,
+        "cosine_to_full_max": 0.8331323862075806,
+        "cosine_to_full_ci_lower": 0.5656943246722221,
+        "cosine_to_full_ci_upper": 0.8255514487624168
+      },
+      "speculating": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.8771170961856842,
+        "cosine_to_full_std": 0.03168441188062422,
+        "cosine_to_full_min": 0.7958859205245972,
+        "cosine_to_full_max": 0.91684889793396,
+        "cosine_to_full_ci_lower": 0.8061282128095627,
+        "cosine_to_full_ci_upper": 0.9145749732851982
+      },
+      "uncertain": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.8865866780281066,
+        "cosine_to_full_std": 0.03331487070650707,
+        "cosine_to_full_min": 0.7556166648864746,
+        "cosine_to_full_max": 0.9336624145507812,
+        "cosine_to_full_ci_lower": 0.8038346543908119,
+        "cosine_to_full_ci_upper": 0.9312663674354553
+      },
+      "unknown_to_science": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.8394617879390717,
+        "cosine_to_full_std": 0.04577133700652784,
+        "cosine_to_full_min": 0.6278758645057678,
+        "cosine_to_full_max": 0.9059898853302002,
+        "cosine_to_full_ci_lower": 0.7481776624917984,
+        "cosine_to_full_ci_upper": 0.8980955824255943
+      }
+    }
+  },
+  "qwen25": {
+    "bootstrap": {
+      "analogizing": {
+        "cosine_to_full_mean": 0.9857869988083839,
+        "cosine_to_full_std": 0.004238040771859876,
+        "cosine_to_full_ci_lower": 0.9749765425920487,
+        "cosine_to_full_ci_upper": 0.9918650627136231,
+        "pairwise_cosine_mean": 0.9716229482961061,
+        "pairwise_cosine_std": 0.008194612495087662,
+        "angular_std_degrees": 1.3731032519890891,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "asserting": {
+        "cosine_to_full_mean": 0.9941575885415077,
+        "cosine_to_full_std": 0.001693988400867871,
+        "cosine_to_full_ci_lower": 0.9900287330150604,
+        "cosine_to_full_ci_upper": 0.9964474871754646,
+        "pairwise_cosine_mean": 0.9883251067232247,
+        "pairwise_cosine_std": 0.0032853273343472094,
+        "angular_std_degrees": 0.846191123191214,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "certain": {
+        "cosine_to_full_mean": 0.9911543830633164,
+        "cosine_to_full_std": 0.0022100996444109258,
+        "cosine_to_full_ci_lower": 0.9859191626310349,
+        "cosine_to_full_ci_upper": 0.9944285541772843,
+        "pairwise_cosine_mean": 0.9826356194276905,
+        "pairwise_cosine_std": 0.004163040618910234,
+        "angular_std_degrees": 0.9183842912917134,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "confabulating": {
+        "cosine_to_full_mean": 0.9889197235107422,
+        "cosine_to_full_std": 0.002748218300238001,
+        "cosine_to_full_ci_lower": 0.9821040168404579,
+        "cosine_to_full_ci_upper": 0.9932040736079216,
+        "pairwise_cosine_mean": 0.9782998192370237,
+        "pairwise_cosine_std": 0.0055880457811725405,
+        "angular_std_degrees": 1.0273713569907368,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "contested": {
+        "cosine_to_full_mean": 0.9840744765400886,
+        "cosine_to_full_std": 0.004628276797664996,
+        "cosine_to_full_ci_lower": 0.9725243434309959,
+        "cosine_to_full_ci_upper": 0.9904829487204552,
+        "pairwise_cosine_mean": 0.9691474297537875,
+        "pairwise_cosine_std": 0.00859122486330365,
+        "angular_std_degrees": 1.4230892652792129,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "deriving": {
+        "cosine_to_full_mean": 0.9946691631674767,
+        "cosine_to_full_std": 0.0015701722216640442,
+        "cosine_to_full_ci_lower": 0.9908457577228547,
+        "cosine_to_full_ci_upper": 0.9969744235277176,
+        "pairwise_cosine_mean": 0.9891914983610411,
+        "pairwise_cosine_std": 0.0032430032977308356,
+        "angular_std_degrees": 0.8358534267976667,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "established_consensus": {
+        "cosine_to_full_mean": 0.9943852199912071,
+        "cosine_to_full_std": 0.001630679911953326,
+        "cosine_to_full_ci_lower": 0.9906448766589164,
+        "cosine_to_full_ci_upper": 0.9965785339474678,
+        "pairwise_cosine_mean": 0.9888473940943953,
+        "pairwise_cosine_std": 0.003248163006715327,
+        "angular_std_degrees": 0.8342383456649596,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "estimating": {
+        "cosine_to_full_mean": 0.9902067371606826,
+        "cosine_to_full_std": 0.002840846525183343,
+        "cosine_to_full_ci_lower": 0.9828731089830398,
+        "cosine_to_full_ci_upper": 0.9940478026866912,
+        "pairwise_cosine_mean": 0.9805295760218222,
+        "pairwise_cosine_std": 0.005600724601562021,
+        "angular_std_degrees": 1.102010010391364,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "guessing": {
+        "cosine_to_full_mean": 0.9947703887224197,
+        "cosine_to_full_std": 0.0015552947075350063,
+        "cosine_to_full_ci_lower": 0.9909945502877235,
+        "cosine_to_full_ci_upper": 0.9968639731407165,
+        "pairwise_cosine_mean": 0.9896283436450527,
+        "pairwise_cosine_std": 0.0030767055080861026,
+        "angular_std_degrees": 0.8237590030360198,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "hedging": {
+        "cosine_to_full_mean": 0.9800140565633774,
+        "cosine_to_full_std": 0.006147859381738382,
+        "cosine_to_full_ci_lower": 0.9643246188759804,
+        "cosine_to_full_ci_upper": 0.9881725877523422,
+        "pairwise_cosine_mean": 0.960084492429417,
+        "pairwise_cosine_std": 0.01312801201700857,
+        "angular_std_degrees": 1.6689002469894134,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "recalling": {
+        "cosine_to_full_mean": 0.9911543830633164,
+        "cosine_to_full_std": 0.0022100996444109258,
+        "cosine_to_full_ci_lower": 0.9859191626310349,
+        "cosine_to_full_ci_upper": 0.9944285541772843,
+        "pairwise_cosine_mean": 0.9826356194276905,
+        "pairwise_cosine_std": 0.004163040618910234,
+        "angular_std_degrees": 0.9183842912917134,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "recently_revised": {
+        "cosine_to_full_mean": 0.9677032763957978,
+        "cosine_to_full_std": 0.0087155492173193,
+        "cosine_to_full_ci_lower": 0.946266558766365,
+        "cosine_to_full_ci_upper": 0.9803734213113785,
+        "pairwise_cosine_mean": 0.935795883452473,
+        "pairwise_cosine_std": 0.017298394705548142,
+        "angular_std_degrees": 1.9069160172382467,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "speculating": {
+        "cosine_to_full_mean": 0.9811390019655227,
+        "cosine_to_full_std": 0.005552514929859182,
+        "cosine_to_full_ci_lower": 0.967862781882286,
+        "cosine_to_full_ci_upper": 0.9891057789325715,
+        "pairwise_cosine_mean": 0.9630346997299386,
+        "pairwise_cosine_std": 0.010964758187047275,
+        "angular_std_degrees": 1.5627033199208542,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "uncertain": {
+        "cosine_to_full_mean": 0.9869177780747413,
+        "cosine_to_full_std": 0.003625478863928019,
+        "cosine_to_full_ci_lower": 0.9780406683683396,
+        "cosine_to_full_ci_upper": 0.992137336730957,
+        "pairwise_cosine_mean": 0.9745487712975124,
+        "pairwise_cosine_std": 0.006706529698348325,
+        "angular_std_degrees": 1.22606374325878,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "unknown_to_science": {
+        "cosine_to_full_mean": 0.9780684885382652,
+        "cosine_to_full_std": 0.006071289640335996,
+        "cosine_to_full_ci_lower": 0.963076277077198,
+        "cosine_to_full_ci_upper": 0.9866426452994347,
+        "pairwise_cosine_mean": 0.95709741452531,
+        "pairwise_cosine_std": 0.011461886597637881,
+        "angular_std_degrees": 1.5948892859627464,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      }
+    },
+    "stability": {
+      "analogizing": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.8783053815364837,
+        "cosine_to_full_std": 0.04317481602355376,
+        "cosine_to_full_min": 0.7345116138458252,
+        "cosine_to_full_max": 0.9369622468948364,
+        "cosine_to_full_ci_lower": 0.7826102033257485,
+        "cosine_to_full_ci_upper": 0.9353091150522232
+      },
+      "asserting": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.952112557888031,
+        "cosine_to_full_std": 0.01081369671115472,
+        "cosine_to_full_min": 0.9230103492736816,
+        "cosine_to_full_max": 0.9707454442977905,
+        "cosine_to_full_ci_lower": 0.9312911003828048,
+        "cosine_to_full_ci_upper": 0.9678575590252876
+      },
+      "certain": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9280024170875549,
+        "cosine_to_full_std": 0.013768195256579463,
+        "cosine_to_full_min": 0.9015264511108398,
+        "cosine_to_full_max": 0.9533128142356873,
+        "cosine_to_full_ci_lower": 0.9021215230226517,
+        "cosine_to_full_ci_upper": 0.9492993593215943
+      },
+      "confabulating": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9155964231491089,
+        "cosine_to_full_std": 0.015206774258071529,
+        "cosine_to_full_min": 0.8756046295166016,
+        "cosine_to_full_max": 0.9399986267089844,
+        "cosine_to_full_ci_lower": 0.8857913985848427,
+        "cosine_to_full_ci_upper": 0.9373101934790611
+      },
+      "contested": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.8792325854301453,
+        "cosine_to_full_std": 0.019923341998508336,
+        "cosine_to_full_min": 0.8229182958602905,
+        "cosine_to_full_max": 0.9292980432510376,
+        "cosine_to_full_ci_lower": 0.8477991536259651,
+        "cosine_to_full_ci_upper": 0.9187195375561714
+      },
+      "deriving": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9570331406593323,
+        "cosine_to_full_std": 0.01141768711508803,
+        "cosine_to_full_min": 0.9175872206687927,
+        "cosine_to_full_max": 0.9709838032722473,
+        "cosine_to_full_ci_lower": 0.9282863587141037,
+        "cosine_to_full_ci_upper": 0.968987250328064
+      },
+      "established_consensus": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9517715585231781,
+        "cosine_to_full_std": 0.01292637908895817,
+        "cosine_to_full_min": 0.9201522469520569,
+        "cosine_to_full_max": 0.970429539680481,
+        "cosine_to_full_ci_lower": 0.9234133511781693,
+        "cosine_to_full_ci_upper": 0.9687571212649345
+      },
+      "estimating": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9190307796001435,
+        "cosine_to_full_std": 0.021373132237038458,
+        "cosine_to_full_min": 0.8527541756629944,
+        "cosine_to_full_max": 0.9546945095062256,
+        "cosine_to_full_ci_lower": 0.8683134078979492,
+        "cosine_to_full_ci_upper": 0.9478885501623153
+      },
+      "guessing": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9567952799797058,
+        "cosine_to_full_std": 0.014667651609170962,
+        "cosine_to_full_min": 0.878559947013855,
+        "cosine_to_full_max": 0.970710039138794,
+        "cosine_to_full_ci_lower": 0.9288239449262619,
+        "cosine_to_full_ci_upper": 0.9704283893108367
+      },
+      "hedging": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.8517876160144806,
+        "cosine_to_full_std": 0.03620976538623287,
+        "cosine_to_full_min": 0.7581018209457397,
+        "cosine_to_full_max": 0.9105498790740967,
+        "cosine_to_full_ci_lower": 0.7615532830357552,
+        "cosine_to_full_ci_upper": 0.904135212302208
+      },
+      "recalling": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9280024170875549,
+        "cosine_to_full_std": 0.013768195256579463,
+        "cosine_to_full_min": 0.9015264511108398,
+        "cosine_to_full_max": 0.9533128142356873,
+        "cosine_to_full_ci_lower": 0.9021215230226517,
+        "cosine_to_full_ci_upper": 0.9492993593215943
+      },
+      "recently_revised": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.7776474964618683,
+        "cosine_to_full_std": 0.06525056074723813,
+        "cosine_to_full_min": 0.5370926856994629,
+        "cosine_to_full_max": 0.88410884141922,
+        "cosine_to_full_ci_lower": 0.6390751361846924,
+        "cosine_to_full_ci_upper": 0.8749105155467987
+      },
+      "speculating": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.8664700746536255,
+        "cosine_to_full_std": 0.02859747346509085,
+        "cosine_to_full_min": 0.7950764894485474,
+        "cosine_to_full_max": 0.9160236120223999,
+        "cosine_to_full_ci_lower": 0.8019155472517013,
+        "cosine_to_full_ci_upper": 0.9090955495834351
+      },
+      "uncertain": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.8896467971801758,
+        "cosine_to_full_std": 0.04470594513484175,
+        "cosine_to_full_min": 0.6987360715866089,
+        "cosine_to_full_max": 0.9329079389572144,
+        "cosine_to_full_ci_lower": 0.8010838180780411,
+        "cosine_to_full_ci_upper": 0.9317341446876526
+      },
+      "unknown_to_science": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.8361355650424958,
+        "cosine_to_full_std": 0.04207398630886977,
+        "cosine_to_full_min": 0.7070256471633911,
+        "cosine_to_full_max": 0.9022881388664246,
+        "cosine_to_full_ci_lower": 0.7609428033232689,
+        "cosine_to_full_ci_upper": 0.8960882022976875
+      }
+    }
+  },
+  "mistral": {
+    "bootstrap": {
+      "analogizing": {
+        "cosine_to_full_mean": 0.981307727754116,
+        "cosine_to_full_std": 0.005718958377967186,
+        "cosine_to_full_ci_lower": 0.9674104958772659,
+        "cosine_to_full_ci_upper": 0.9885653704404831,
+        "pairwise_cosine_mean": 0.96154786486422,
+        "pairwise_cosine_std": 0.012812739221047795,
+        "angular_std_degrees": 1.5690419976108312,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "asserting": {
+        "cosine_to_full_mean": 0.9931553943157196,
+        "cosine_to_full_std": 0.0018660370679107576,
+        "cosine_to_full_ci_lower": 0.9883423566818237,
+        "cosine_to_full_ci_upper": 0.9957286834716796,
+        "pairwise_cosine_mean": 0.9866671312514262,
+        "pairwise_cosine_std": 0.0033972395006976745,
+        "angular_std_degrees": 0.8670914443229194,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "certain": {
+        "cosine_to_full_mean": 0.9928338913321495,
+        "cosine_to_full_std": 0.001733292466886542,
+        "cosine_to_full_ci_lower": 0.9886028304696083,
+        "cosine_to_full_ci_upper": 0.9953106760978698,
+        "pairwise_cosine_mean": 0.9859279929303644,
+        "pairwise_cosine_std": 0.003348021749218968,
+        "angular_std_degrees": 0.7974110312548959,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "confabulating": {
+        "cosine_to_full_mean": 0.9877180930972099,
+        "cosine_to_full_std": 0.0025271285605886324,
+        "cosine_to_full_ci_lower": 0.9816700100898743,
+        "cosine_to_full_ci_upper": 0.9918448120355606,
+        "pairwise_cosine_mean": 0.9759224271354963,
+        "pairwise_cosine_std": 0.005013494320314186,
+        "angular_std_degrees": 0.908062835205754,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "contested": {
+        "cosine_to_full_mean": 0.990290676176548,
+        "cosine_to_full_std": 0.0021714727913388463,
+        "cosine_to_full_ci_lower": 0.9851542130112648,
+        "cosine_to_full_ci_upper": 0.9937047153711319,
+        "pairwise_cosine_mean": 0.9810275751232502,
+        "pairwise_cosine_std": 0.0040799752855921086,
+        "angular_std_degrees": 0.877810218616509,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "deriving": {
+        "cosine_to_full_mean": 0.9950879706144333,
+        "cosine_to_full_std": 0.0011259666336971036,
+        "cosine_to_full_ci_lower": 0.9924706056714058,
+        "cosine_to_full_ci_upper": 0.9968520045280457,
+        "pairwise_cosine_mean": 0.990098186653463,
+        "pairwise_cosine_std": 0.002264749509919853,
+        "angular_std_degrees": 0.6311212430953649,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "established_consensus": {
+        "cosine_to_full_mean": 0.9947707933783532,
+        "cosine_to_full_std": 0.0017378046333829662,
+        "cosine_to_full_ci_lower": 0.9907257914543152,
+        "cosine_to_full_ci_upper": 0.9970429182052613,
+        "pairwise_cosine_mean": 0.989901936776075,
+        "pairwise_cosine_std": 0.0030576404616965047,
+        "angular_std_degrees": 0.9032780724299379,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "estimating": {
+        "cosine_to_full_mean": 0.9910544543862343,
+        "cosine_to_full_std": 0.0020819124770645792,
+        "cosine_to_full_ci_lower": 0.9863210469484329,
+        "cosine_to_full_ci_upper": 0.9942384496331215,
+        "pairwise_cosine_mean": 0.982392375370366,
+        "pairwise_cosine_std": 0.004110022820398501,
+        "angular_std_degrees": 0.8682491182573842,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "guessing": {
+        "cosine_to_full_mean": 0.9872472202777862,
+        "cosine_to_full_std": 0.0032914141751082555,
+        "cosine_to_full_ci_lower": 0.9794703215360642,
+        "cosine_to_full_ci_upper": 0.9917722478508949,
+        "pairwise_cosine_mean": 0.974944578178564,
+        "pairwise_cosine_std": 0.006541252674370494,
+        "angular_std_degrees": 1.1261151822922892,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "hedging": {
+        "cosine_to_full_mean": 0.9930709114074707,
+        "cosine_to_full_std": 0.0017687575088918544,
+        "cosine_to_full_ci_lower": 0.988786806166172,
+        "cosine_to_full_ci_upper": 0.9956402361392975,
+        "pairwise_cosine_mean": 0.9862012689946285,
+        "pairwise_cosine_std": 0.0035429829828511152,
+        "angular_std_degrees": 0.8295881017811415,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "recalling": {
+        "cosine_to_full_mean": 0.9928338913321495,
+        "cosine_to_full_std": 0.001733292466886542,
+        "cosine_to_full_ci_lower": 0.9886028304696083,
+        "cosine_to_full_ci_upper": 0.9953106760978698,
+        "pairwise_cosine_mean": 0.9859279929303644,
+        "pairwise_cosine_std": 0.003348021749218968,
+        "angular_std_degrees": 0.7974110312548959,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "recently_revised": {
+        "cosine_to_full_mean": 0.9748394991755486,
+        "cosine_to_full_std": 0.006901018989497845,
+        "cosine_to_full_ci_lower": 0.9580215722322464,
+        "cosine_to_full_ci_upper": 0.9845452085137367,
+        "pairwise_cosine_mean": 0.9501798502494342,
+        "pairwise_cosine_std": 0.013919889589802493,
+        "angular_std_degrees": 1.6930491379150039,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "speculating": {
+        "cosine_to_full_mean": 0.992034402191639,
+        "cosine_to_full_std": 0.001759302167087292,
+        "cosine_to_full_ci_lower": 0.9877367466688156,
+        "cosine_to_full_ci_upper": 0.9947401106357574,
+        "pairwise_cosine_mean": 0.9843980808803184,
+        "pairwise_cosine_std": 0.003204186506399318,
+        "angular_std_degrees": 0.7785642474329656,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "uncertain": {
+        "cosine_to_full_mean": 0.983362710416317,
+        "cosine_to_full_std": 0.004431287558037685,
+        "cosine_to_full_ci_lower": 0.9728793621063232,
+        "cosine_to_full_ci_upper": 0.9897666320204734,
+        "pairwise_cosine_mean": 0.9680529313950084,
+        "pairwise_cosine_std": 0.00778351733533449,
+        "angular_std_degrees": 1.3371841660440678,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      },
+      "unknown_to_science": {
+        "cosine_to_full_mean": 0.9900015122294425,
+        "cosine_to_full_std": 0.0022191190174133536,
+        "cosine_to_full_ci_lower": 0.9848894223570823,
+        "cosine_to_full_ci_upper": 0.9932781115174294,
+        "pairwise_cosine_mean": 0.9801976540729628,
+        "pairwise_cosine_std": 0.004408426790562434,
+        "angular_std_degrees": 0.88139574609254,
+        "n_bootstrap": 1000,
+        "n_pairs": 100
+      }
+    },
+    "stability": {
+      "analogizing": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.8618811380863189,
+        "cosine_to_full_std": 0.036787505571785,
+        "cosine_to_full_min": 0.740939199924469,
+        "cosine_to_full_max": 0.9061371684074402,
+        "cosine_to_full_ci_lower": 0.7563852667808533,
+        "cosine_to_full_ci_upper": 0.9051980301737785
+      },
+      "asserting": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9436918270587921,
+        "cosine_to_full_std": 0.013844891444573975,
+        "cosine_to_full_min": 0.879010021686554,
+        "cosine_to_full_max": 0.9620468616485596,
+        "cosine_to_full_ci_lower": 0.9163441509008408,
+        "cosine_to_full_ci_upper": 0.9605882689356804
+      },
+      "certain": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.938996992111206,
+        "cosine_to_full_std": 0.014043642055730587,
+        "cosine_to_full_min": 0.8984346389770508,
+        "cosine_to_full_max": 0.9576327204704285,
+        "cosine_to_full_ci_lower": 0.9060839682817459,
+        "cosine_to_full_ci_upper": 0.9549201488494873
+      },
+      "confabulating": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9049103128910064,
+        "cosine_to_full_std": 0.02104576453635279,
+        "cosine_to_full_min": 0.8171858787536621,
+        "cosine_to_full_max": 0.9294248819351196,
+        "cosine_to_full_ci_lower": 0.8594444274902344,
+        "cosine_to_full_ci_upper": 0.9291838690638542
+      },
+      "contested": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9179643714427947,
+        "cosine_to_full_std": 0.013423620014378726,
+        "cosine_to_full_min": 0.888118326663971,
+        "cosine_to_full_max": 0.9424152374267578,
+        "cosine_to_full_ci_lower": 0.8894068449735641,
+        "cosine_to_full_ci_upper": 0.9393953427672386
+      },
+      "deriving": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9598512375354766,
+        "cosine_to_full_std": 0.006271990423051476,
+        "cosine_to_full_min": 0.939366340637207,
+        "cosine_to_full_max": 0.9683384895324707,
+        "cosine_to_full_ci_lower": 0.9475211143493653,
+        "cosine_to_full_ci_upper": 0.9675578117370606
+      },
+      "established_consensus": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9550456547737122,
+        "cosine_to_full_std": 0.017190474944991062,
+        "cosine_to_full_min": 0.8771132230758667,
+        "cosine_to_full_max": 0.9735411405563354,
+        "cosine_to_full_ci_lower": 0.9150077238678932,
+        "cosine_to_full_ci_upper": 0.972029809653759
+      },
+      "estimating": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9219308793544769,
+        "cosine_to_full_std": 0.015723901063450323,
+        "cosine_to_full_min": 0.8690577745437622,
+        "cosine_to_full_max": 0.9463477730751038,
+        "cosine_to_full_ci_lower": 0.8907674461603164,
+        "cosine_to_full_ci_upper": 0.9460309267044067
+      },
+      "guessing": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9008358311653137,
+        "cosine_to_full_std": 0.019802691151282706,
+        "cosine_to_full_min": 0.8460782766342163,
+        "cosine_to_full_max": 0.9315369129180908,
+        "cosine_to_full_ci_lower": 0.857464799284935,
+        "cosine_to_full_ci_upper": 0.9269480466842651
+      },
+      "hedging": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9381757509708405,
+        "cosine_to_full_std": 0.01594576170546008,
+        "cosine_to_full_min": 0.8834028244018555,
+        "cosine_to_full_max": 0.9669497609138489,
+        "cosine_to_full_ci_lower": 0.9070324182510376,
+        "cosine_to_full_ci_upper": 0.9619398668408393
+      },
+      "recalling": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.938996992111206,
+        "cosine_to_full_std": 0.014043642055730587,
+        "cosine_to_full_min": 0.8984346389770508,
+        "cosine_to_full_max": 0.9576327204704285,
+        "cosine_to_full_ci_lower": 0.9060839682817459,
+        "cosine_to_full_ci_upper": 0.9549201488494873
+      },
+      "recently_revised": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.8056178963184357,
+        "cosine_to_full_std": 0.0792615277930077,
+        "cosine_to_full_min": 0.5826181173324585,
+        "cosine_to_full_max": 0.9127067923545837,
+        "cosine_to_full_ci_lower": 0.6062675669789315,
+        "cosine_to_full_ci_upper": 0.9064577862620353
+      },
+      "speculating": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9340363609790802,
+        "cosine_to_full_std": 0.011711990059203346,
+        "cosine_to_full_min": 0.910793125629425,
+        "cosine_to_full_max": 0.954667329788208,
+        "cosine_to_full_ci_lower": 0.9127066880464554,
+        "cosine_to_full_ci_upper": 0.9540875077247619
+      },
+      "uncertain": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.862786248922348,
+        "cosine_to_full_std": 0.04247774925036983,
+        "cosine_to_full_min": 0.7445831298828125,
+        "cosine_to_full_max": 0.9258408546447754,
+        "cosine_to_full_ci_lower": 0.7566008642315865,
+        "cosine_to_full_ci_upper": 0.9245092079043389
+      },
+      "unknown_to_science": {
+        "subset_size": 10,
+        "n_subsets": 50,
+        "cosine_to_full_mean": 0.9101861274242401,
+        "cosine_to_full_std": 0.02385085553564044,
+        "cosine_to_full_min": 0.8159797787666321,
+        "cosine_to_full_max": 0.9408671855926514,
+        "cosine_to_full_ci_lower": 0.8442052215337753,
+        "cosine_to_full_ci_upper": 0.939044252038002
+      }
+    }
+  }
+}

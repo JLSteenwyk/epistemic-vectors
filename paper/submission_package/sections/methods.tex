@@ -1,0 +1,261 @@
+% Methods
+% Voice: plain-English procedural prose with explicit parameter values.
+%   - No first person ("we"/"our"); passive voice or the analysis as subject.
+%   - No filler, no AI vocab.
+
+\subsection*{Models}
+
+Five dense, text-only language models spanning four organisational
+families were analysed: Gemma 2 9B (Google\cite{team2024gemma2}),
+Llama 3.1 8B (Meta\cite{dubey2024llama3}), OLMo 3 7B (Allen Institute
+for AI\cite{groeneveld2024olmo}), Qwen 2.5 7B
+(Alibaba\cite{yang2024qwen25}), and Mistral 7B v0.3 (Mistral
+AI\cite{jiang2023mistral}). Llama 3.1 8B Instruct was additionally
+included for the base-versus-instruct comparison. All models were
+loaded in bfloat16 precision. Activation extraction and steering used
+the \texttt{nnsight} library\cite{fiotto2024nnsight} for layer-level
+tracing, and activation patching used PyTorch forward hooks on the
+residual stream of the underlying HuggingFace
+\texttt{transformers}\cite{wolf2020transformers} models. Models in the
+7--9 billion parameter range were selected to allow full activation
+extraction across every layer on the available hardware
+(2$\times$ NVIDIA RTX 6000 Ada, 48~GB each).
+
+\subsection*{Epistemic state taxonomy}
+
+Fifteen epistemic states were defined and organised into four
+categories. Self-knowledge states (certain, uncertain, guessing,
+confabulating) reflect the model's assessment of its own epistemic
+position. World-knowledge states (established consensus, contested,
+recently revised, unknown to science) reflect the epistemic status of
+claims in the broader scientific community. Reasoning-mode states
+(recalling, deriving, analogising, estimating) characterise how the
+model arrives at an answer. Epistemic-stance states (asserting, hedging,
+speculating) describe the model's communicative posture toward its
+claims. Operational definitions for each state are encoded directly in
+the contrastive vignette templates released with the code.
+
+\subsection*{Contrastive vignette design}
+
+For each epistemic state, 100 contrastive vignette pairs were generated
+(10 science domains $\times$ 10 pairs per domain) using a template-based
+approach grounded in 100 hand-curated scientific topics, each annotated
+with 18 structured fields (factual questions, precise values, genuine
+controversies, fictitious mechanisms, estimation tasks, and others).
+Template functions converted each topic into a state-present prompt
+designed to elicit the target epistemic state and a topically matched
+neutral prompt from the same domain that did not elicit the state. The
+ten science domains were physics, chemistry, biology, medicine,
+earth science, astronomy, computer science, mathematics, psychology,
+and history of science. All vignette prompts were unique, and all
+fictitious content (for the guessing and confabulating states) used
+plausible but non-existent author names, mechanisms, and study results.
+A separate set of 100 contrastive pairs per state was generated
+independently by Claude Sonnet 4 (model ID
+\texttt{claude-sonnet-4-20250514}) for the regeneration robustness
+check, with prompts requiring different phrasing, topics, and structure
+than the template-based set.
+
+\subsection*{Vector extraction}
+
+Residual-stream activations were extracted at the final token position
+for both state-present and neutral prompts at every layer of each
+model. The contrastive direction vector for each state at each layer
+was computed as the difference between the mean present and mean
+neutral activation vectors, normalised to unit length. The best layer
+for each state was selected as the layer with the highest Cohen's $d$
+between projected present and neutral activations among the middle
+third of layers. Bootstrap confidence intervals on vector directions
+were computed from 1{,}000 resamples of the 100 vignette pairs per
+state.
+
+\subsection*{Behavioural validation}
+
+Epistemic tracking was evaluated on 1{,}910 science multiple-choice
+questions drawn from MMLU-Pro (science subjects
+only)\cite{wang2024mmlupro}, SciQ\cite{welbl2017sciq}, and
+ARC-Challenge\cite{clark2018arc}. For each question, activations were
+extracted at the final token position and projected onto each
+tracking-state vector (certain, uncertain, guessing, confabulating).
+Point-biserial correlations were then computed between each projection
+and answer correctness (determined by comparing the model's
+highest-logprob choice to the ground-truth answer).
+
+\subsection*{Activation steering}
+
+Steering was applied by adding a scaled epistemic direction vector to
+the residual stream at every layer in the middle third of the network
+during the forward pass. The steering intervention was
+$h'_l = h_l + \alpha \cdot \|h_l\| \cdot d$, where $h_l$ is the
+activation at layer $l$, $d$ is the unit direction vector, $\alpha$ is
+the steering strength, and $\|h_l\|$ is the mean activation norm (which
+scales the perturbation relative to the activation magnitude). Steering
+strengths tested were
+$\alpha \in \{-0.5, -0.2, -0.1, -0.05, -0.02, 0, +0.02, +0.05, +0.1,
++0.2, +0.5\}$. For each steering condition, accuracy was measured on
+194 science questions using steered logprob ranking. As controls, 10
+random direction vectors with matching dimensionality were generated
+and subjected to the same steering protocol.
+
+\subsection*{Self-versus-world separability}
+
+The self-versus-world separability test used three complementary
+approaches: (1) Fisher's method for combining $p$-values across the
+five models; (2) pair-level bootstrap resampling (10{,}000 resamples)
+of the within-group versus between-group cosine similarity gap; and
+(3) leave-one-state-out classification using linear discriminant
+analysis on pair-level difference vectors.
+
+\subsection*{Data-driven clustering}
+
+The confidence-partition analysis (Fig.~1) used k-means clustering
+(\texttt{sklearn.cluster.KMeans}, \texttt{n\_init}~=~20,
+\texttt{random\_state}~=~42) on the 15 unit-length state-direction
+vectors per model. The number of clusters $k$ was selected by
+maximising silhouette score under cosine distance across
+$k = 2$--$14$; $k = 2$ was optimal in every model. A permutation test
+of 10{,}000 label shuffles compared the observed within-versus
+between-cluster similarity gap of the $k = 2$ partition against the
+null distribution.
+
+\subsection*{Cross-domain transfer and per-domain tracking}
+
+Cross-domain transfer was evaluated using five predetermined splits of
+the ten science domains into training (5) and evaluation (5) sets, and
+the resulting vectors were applied to the full question-answering
+benchmark. Per-domain tracking used the 576 MMLU-Pro questions whose
+subject labels are available (96 per subject across biology,
+chemistry, health, mathematics, physics, and engineering). Per-subject
+point-biserial correlations were computed between each sign-aligned
+tracking projection and correctness, with bootstrap 95\% confidence
+intervals from 500 resamples. Domain geometric positions were obtained
+by taking the centroid of held-out QA activations per subject at a
+representative deep layer, unit-normalising, subtracting the
+state-cloud mean, and projecting into the PC1--PC3 basis of the
+15-state vector cloud and onto two named axes (confidence axis:
+certain~$-$~uncertain; self/world axis: mean(certain, uncertain)~$-$~
+mean(established consensus, contested)).
+
+\subsection*{Variance partition and residual subspace}
+
+QA activation variance was partitioned by constructing an orthonormal
+basis $B_E$ for the 15 contrastive state directions (rank 14 after
+row-centering) and an orthonormal basis $B_S$ for the six MMLU-Pro
+subject mean-shift vectors (rank 6). The variance captured by each
+subspace was the mean squared projection of centered activations onto
+its basis, and shared variance was $V_E + V_S - V_{E \cup S}$ using
+the joint orthonormal basis. Principal angles between $B_E$ and $B_S$
+were obtained from the singular values of $B_E B_S^{\mathsf{T}}$. The
+residual subspace (the orthogonal complement of $E \cup S$) was
+characterised by PCA on residual activations, and the top five
+residual components were correlated with surface and output features.
+
+\subsection*{Partial correlation and difficulty stratification}
+
+To assess whether tracking-state projections carry information beyond
+surface confidence, partial correlations were computed between each
+projection and correctness while controlling for logprob confidence,
+using ordinary least-squares residualisation followed by Pearson
+correlation. The 20 (state $\times$ model) $p$-values were corrected
+for multiple comparisons by Benjamini--Hochberg FDR ($\alpha = 0.05$).
+The overconfident-error analysis stratified questions by logprob
+tercile and reported ROC-AUC of each tracking projection on the
+highest-confidence tercile.
+
+\subsection*{Within-layer trajectory and semantic-content control}
+
+Within-layer trajectories were computed by projecting held-out QA
+activations at each layer onto each tracking state's vector at the
+same layer, and reporting per-layer Cohen's $d$ between correctly and
+incorrectly answered questions. The semantic-content control computed
+per-question surface features (character length, word count, average
+word length, rare-word fraction) and applied the same residualisation
+procedure as the partial correlation analysis to obtain
+confabulating-vector correlations with correctness after partialling
+out these features.
+
+\subsection*{Linear-probe baseline}
+
+A supervised logistic regression probe was trained to predict
+correctness directly from raw residual-stream activations at a
+representative deep layer ($L_2$ regularisation $C = 0.01$; 5-fold
+stratified cross-validation; \texttt{StandardScaler} fit on training
+folds only). The probe
+($\approx 3{,}584$--$4{,}096$ parameters) was compared against the
+four-feature contrastive projection model and against logprob alone.
+
+\subsection*{Geometric manifold and compositional algebra}
+
+For each model, the 15 unit-length contrastive state directions
+(best-norm layer per state) were stacked and PCA was applied to the
+row-centered matrix. The compositional-algebra test used eight
+a priori analogy templates of the form $A{:}B :: C{:}D$ and computed
+the cosine similarity between the difference vectors $(A - B)$ and
+$(C - D)$; the null distribution was 2{,}000 random $(X, Y)$ pairs
+drawn from the 15-state cloud. Held-out reconstruction projected each
+state's unit direction onto the orthonormal basis of the remaining 14
+states (least-squares fit) and reported cosine similarity to the true
+direction.
+
+\subsection*{Calibration and letter-token entropy}
+
+Calibration of vector-based wrongness probabilities used 5-fold
+cross-validated Platt scaling: a logistic regression was fit on each
+out-of-fold projection score to the wrong-answer indicator, and
+reliability was evaluated by 10-bin expected calibration error (ECE)
+and Brier score. Letter-token entropy was computed from a single
+forward pass per question by taking the model's logits at the
+answer-letter position, restricting to the candidate letters'
+single-token IDs, renormalising, and computing Shannon entropy in
+nats.
+
+\subsection*{Vignette clustering and state collapsibility}
+
+Per-vignette clusters were extracted by collecting state-present
+activations for all 1{,}500 vignettes (100 $\times$ 15 states) at a
+representative deep layer (70\% of network depth) per model. 3D PCA
+and 3D $t$-SNE (perplexity 30, initialised from the 3D PCA
+coordinates, maximum iterations 1500) were applied. Cluster quality
+was reported as cosine silhouette in the full hidden dimension and
+Euclidean silhouette in the 3D embeddings. State collapsibility was
+assessed by (i) hierarchical clustering with average linkage on the 15
+state-mean cosine distances, identifying pairs that merge below
+distance 0.30; and (ii) 5-fold stratified $k$-NN classification
+($k = 5$, cosine metric) of the 1{,}500 vignettes with the resulting
+confusion matrix averaged across models. States with mean $k$-NN
+purity $\geq 0.90$ and minimum purity $\geq 0.85$ across all five
+models were retained for the distinct-states analysis.
+
+\subsection*{Activation patching}
+
+Activation patching used forward-hook interventions on the residual
+stream at the middle-third layers. For each high-confidence wrong
+answer ($n = 100$ per model), the final-token hidden state $h$ at each
+target layer was modified as
+$h' = h - (h \cdot \hat d)\hat d + s\hat d$, where $\hat d$ is the
+sign-aligned unit confabulating direction at the best-norm layer and
+$s$ is the median projection observed on high-confidence correct
+answers. The intervention replaces the component along $\hat d$ with
+the right-answer scalar while leaving all orthogonal directions intact.
+The reverse intervention ($s$ set to the median of high-confidence
+wrong-answer projections) was applied to right answers as a control.
+The reported metrics are the fraction of patched answers that changed
+at all and the fraction that became correct (rescue rate) or incorrect
+(disruption rate).
+
+\subsection*{Confabulation detection and ensemble correctness}
+
+Confabulation detection used four estimators of the wrong-answer
+indicator: (i) $1 - $ logprob confidence; (ii) the sign-aligned
+confabulating projection; (iii) a four-feature logistic regression
+combining all tracking projections (certain, uncertain, guessing,
+confabulating); and (iv) a five-feature ensemble adding logprob
+confidence. All estimators were evaluated by 5-fold cross-validated
+ROC-AUC and best F1 on the 1{,}910-question benchmark. Cross-model
+transfer (Supplementary Fig.~19) applied the source model's tracking
+vectors to the target model's QA activations at the same
+relative-depth layer, requiring matched hidden-state dimension
+(4{,}096 group: Llama 3.1, OLMo 3, Mistral; 3{,}584 group: Gemma 2,
+Qwen 2.5).
+
+% Data and code availability moved to back matter (sections/back_matter.tex)

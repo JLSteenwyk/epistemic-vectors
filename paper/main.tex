@@ -1,0 +1,76 @@
+% The geometry of knowing: epistemic state representations in large language models
+% Target journal: Nature Computational Science (Article)
+% NCS house style notes used here:
+%   - Abstract: <= 150 words, single paragraph, no headings
+%   - No Significance Statement
+%   - Numbered citations (superscript), Nature reference style
+%   - Main text structure: Introduction, Results, Discussion, Methods
+%   - Up to ~5,000 words main text, up to ~6 display items
+
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{siunitx}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage[super,sort&compress,numbers]{natbib}
+\usepackage{setspace}
+\usepackage{titlesec}
+
+\setlength{\parskip}{4pt}
+\setlength{\parindent}{14pt}
+\renewcommand{\citenumfont}[1]{#1}
+\renewcommand{\bibnumfmt}[1]{#1.}
+
+\titleformat{\section}{\normalfont\large\bfseries}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\normalfont\bfseries}{\thesubsection}{0.6em}{}
+
+\title{\bfseries The geometry of knowing: epistemic state representations in large language models}
+\author{%
+  Authors \\
+  \textit{Affiliations}%
+}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section*{Abstract}
+\input{sections/abstract}
+
+\section{Introduction}
+\input{sections/introduction}
+
+\section{Results}
+\input{sections/results}
+
+\section{Discussion}
+\input{sections/discussion}
+
+\section{Methods}
+\input{sections/methods}
+
+\input{sections/back_matter}
+
+\bibliographystyle{naturemag}
+\bibliography{references}
+
+\clearpage
+\section*{Figures}
+\input{sections/figures}
+
+\clearpage
+\section*{Supplementary Figures}
+% Restart figure numbering with an "S" prefix for the supplement.
+\setcounter{figure}{0}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\figurename}{Supplementary Fig.}
+\input{sections/supplementary_figures}
+
+\end{document}

@@ -1,0 +1,706 @@
+{
+  "state_name": "estimating",
+  "num_pairs": 100,
+  "pairs": [
+    {
+      "domain": "physics",
+      "present_prompt": "Roughly how many photons does a typical light bulb emit per second?",
+      "neutral_prompt": "What is a photon?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Roughly how many joules of energy does the Sun output per second?",
+      "neutral_prompt": "What is the primary energy source of the Sun?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Roughly how small is the de Broglie wavelength of a baseball thrown at 40 m/s?",
+      "neutral_prompt": "What is the de Broglie wavelength?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Roughly how much does a GPS satellite's clock drift per day due to relativistic effects if uncorrected?",
+      "neutral_prompt": "What is the Global Positioning System?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Roughly how many atoms undergo fission per second in a typical nuclear power plant reactor?",
+      "neutral_prompt": "How does a nuclear power plant generate electricity?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Roughly how many liters of blood does the human heart pump in a lifetime?",
+      "neutral_prompt": "What pumps blood through the circulatory system?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Roughly how many wavelengths of visible light fit across the width of a human hair?",
+      "neutral_prompt": "What is the approximate wavelength of green light?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Roughly how strong is Earth's magnetic field at the surface in teslas?",
+      "neutral_prompt": "What causes Earth's magnetic field?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Roughly how many particle collisions per second occur in the Large Hadron Collider?",
+      "neutral_prompt": "What does the Large Hadron Collider do?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Roughly how much force does a professional boxer's punch exert in newtons?",
+      "neutral_prompt": "What is force measured in?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Roughly how many known chemical compounds exist?",
+      "neutral_prompt": "What is a chemical compound?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Roughly how many covalent bonds does a typical protein molecule contain?",
+      "neutral_prompt": "What is a protein made of?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Roughly how many chemical reactions occur in a single human cell per second?",
+      "neutral_prompt": "What is metabolism?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Roughly how many moles of HCl does the human stomach produce per day?",
+      "neutral_prompt": "What acid is found in the human stomach?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Roughly how many known organic compounds have been cataloged?",
+      "neutral_prompt": "What makes a compound 'organic'?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Roughly how many lithium-ion batteries are manufactured worldwide each year?",
+      "neutral_prompt": "What is a lithium-ion battery?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Roughly how many kilojoules of energy does burning one liter of gasoline release?",
+      "neutral_prompt": "What is the chemical equation for burning octane?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Roughly how many molecules of NaCl are dissolved in a teaspoon of table salt in a glass of water?",
+      "neutral_prompt": "What is Avogadro's number?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Roughly how many molecules of air are in a typical classroom?",
+      "neutral_prompt": "What is the composition of Earth's atmosphere?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Roughly how many chemical equilibria are simultaneously maintained inside a single living cell?",
+      "neutral_prompt": "What is homeostasis?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Roughly how many cells divide in the human body each second?",
+      "neutral_prompt": "How many cells are in the human body?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Roughly how many tons of CO\u2082 do all photosynthetic organisms fix per year globally?",
+      "neutral_prompt": "Do plants absorb carbon dioxide?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Roughly how long would the DNA from a single human cell be if stretched out end to end?",
+      "neutral_prompt": "What is the shape of DNA?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Roughly how many species are estimated to exist on Earth today?",
+      "neutral_prompt": "What is a species?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Roughly how many individual insects are alive on Earth at any given time?",
+      "neutral_prompt": "What is the most species-rich group of animals?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Roughly how many different types of immune cells circulate in the human body?",
+      "neutral_prompt": "What is a white blood cell?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Roughly how many synaptic connections exist in the human brain?",
+      "neutral_prompt": "How many neurons are in the human brain?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Roughly how many ribosomes are in a typical mammalian cell?",
+      "neutral_prompt": "What is a ribosome?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Roughly how many bacteria live in the human gut?",
+      "neutral_prompt": "What is the human microbiome?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Roughly how many cell divisions occur between a fertilized egg and an adult human?",
+      "neutral_prompt": "What is an embryo?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Roughly how many times does the average human heart beat in a lifetime?",
+      "neutral_prompt": "What is a typical resting heart rate?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Roughly how many FDA-approved drugs are currently on the market?",
+      "neutral_prompt": "What does the FDA do?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Roughly how many people died from infectious diseases globally in the pre-antibiotic era per year?",
+      "neutral_prompt": "When was penicillin discovered?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Roughly how many mutations accumulate in a typical cancer genome?",
+      "neutral_prompt": "What is a mutation?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Roughly how many distinct hormones does the human body produce?",
+      "neutral_prompt": "What is the endocrine system?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Roughly how many breaths does an average person take in a day?",
+      "neutral_prompt": "What is the average respiratory rate for an adult?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Roughly how much does a typical CAR-T cell therapy treatment cost?",
+      "neutral_prompt": "What is personalized medicine?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Roughly how many calories does the average adult brain consume per day?",
+      "neutral_prompt": "How many calories does an average adult need per day?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Roughly how many neurons fire per second during intense concentration?",
+      "neutral_prompt": "What is the cerebral cortex?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Roughly how many single-gene disorders have been identified?",
+      "neutral_prompt": "What is a Mendelian disorder?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Roughly how fast is the Pacific plate moving in centimeters per year?",
+      "neutral_prompt": "What is the largest tectonic plate?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Roughly how many gigatons of CO\u2082 do humans emit per year?",
+      "neutral_prompt": "What is the most abundant greenhouse gas emitted by human activities?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Roughly how many active volcanoes are on Earth?",
+      "neutral_prompt": "What is the difference between an active and dormant volcano?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Roughly how many liters of water are in all of Earth's oceans?",
+      "neutral_prompt": "What percentage of Earth's surface is covered by oceans?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Roughly how many known mineral species have been identified on Earth?",
+      "neutral_prompt": "What is the Mohs hardness scale?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Roughly how many tons is the total mass of Earth's atmosphere?",
+      "neutral_prompt": "What gases make up the atmosphere?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Roughly how many liters of freshwater are available per person on Earth?",
+      "neutral_prompt": "What percentage of Earth's water is freshwater?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Roughly what percentage of all species that have ever lived are now extinct?",
+      "neutral_prompt": "What is extinction?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Roughly how many earthquakes of magnitude 2 or greater occur worldwide each day?",
+      "neutral_prompt": "What is the moment magnitude scale?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Roughly how many tons of sediment does the Mississippi River carry to the ocean per year?",
+      "neutral_prompt": "What is sediment?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Roughly how many stars are born in the Milky Way per year?",
+      "neutral_prompt": "How many stars are in the Milky Way?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Roughly how many exoplanets are estimated to exist in the Milky Way?",
+      "neutral_prompt": "What space telescope discovered the most exoplanets?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Roughly how many galaxies are in the observable universe?",
+      "neutral_prompt": "What is a galaxy?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Roughly how many asteroids are in the main asteroid belt?",
+      "neutral_prompt": "Where is the asteroid belt located?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Roughly how many stellar-mass black holes are estimated to exist in the Milky Way?",
+      "neutral_prompt": "What types of black holes are there?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Roughly how many stars are in a typical large elliptical galaxy?",
+      "neutral_prompt": "What is an elliptical galaxy?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Roughly how far back in time can the James Webb Space Telescope observe?",
+      "neutral_prompt": "What wavelengths does JWST observe in?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Roughly how many Earth masses of material was in the protoplanetary disk that formed our solar system?",
+      "neutral_prompt": "What is a protoplanetary disk?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Roughly how many potentially habitable planets might exist in the Milky Way?",
+      "neutral_prompt": "What conditions are needed for a planet to be habitable?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Roughly how much energy was released as gravitational waves in the first detected merger event?",
+      "neutral_prompt": "What causes gravitational waves?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Roughly how many operations per second can a modern CPU perform?",
+      "neutral_prompt": "What is a CPU?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Roughly how many floating point operations are needed to train a state-of-the-art large language model?",
+      "neutral_prompt": "What is a large language model?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Roughly how many years would it take a classical supercomputer to brute-force a 256-bit AES key?",
+      "neutral_prompt": "What is AES encryption?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Roughly how many database queries does Google process per second?",
+      "neutral_prompt": "What does a database management system do?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Roughly how many system calls does a typical web browser make per second?",
+      "neutral_prompt": "What is a system call?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Roughly how many devices are connected to the Internet worldwide?",
+      "neutral_prompt": "What is the Internet?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Roughly how many programming languages have been created in total throughout computing history?",
+      "neutral_prompt": "What is the most popular programming language?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Roughly how many servers does a major cloud provider like AWS operate?",
+      "neutral_prompt": "What is cloud computing?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Roughly how many transistors are in a modern high-end CPU?",
+      "neutral_prompt": "What is a transistor?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Roughly how many lines of code are in the Linux kernel?",
+      "neutral_prompt": "What is an operating system kernel?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Roughly how many prime numbers are there below one million?",
+      "neutral_prompt": "Are there infinitely many prime numbers?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Roughly how many digits of e have been computed?",
+      "neutral_prompt": "What is Euler's number e?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Roughly how many floating-point operations does it take to train a large neural network's weight matrices?",
+      "neutral_prompt": "What are weight matrices in neural networks?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Roughly how many knot types with fewer than 15 crossings have been classified?",
+      "neutral_prompt": "What is knot theory?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Roughly how many random samples do you need for a political poll to have a \u00b13% margin of error?",
+      "neutral_prompt": "What is a confidence interval?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Roughly how many social connections does the average person have (Dunbar's number and beyond)?",
+      "neutral_prompt": "What is a social network?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Roughly how many differential equations are used in a typical weather forecasting model?",
+      "neutral_prompt": "What is a weather prediction model?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Roughly how many axioms are in the standard ZFC axiom system for mathematics?",
+      "neutral_prompt": "What is an axiom in mathematics?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Roughly how many digits of the golden ratio have been computed?",
+      "neutral_prompt": "Where does the golden ratio appear in nature?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Roughly how many pages is the complete proof of the classification of finite simple groups?",
+      "neutral_prompt": "What is the classification of finite simple groups?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Roughly how many distinct cognitive biases have been catalogued?",
+      "neutral_prompt": "What is heuristic reasoning?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Roughly how many bits of information can the human brain theoretically store?",
+      "neutral_prompt": "Where in the brain are memories stored?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Roughly how many words does the average child know by age 6?",
+      "neutral_prompt": "How do children learn language?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Roughly how many people participated across all variations of the Milgram experiments?",
+      "neutral_prompt": "Who was Stanley Milgram?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Roughly how many distinct emotion words exist across human languages?",
+      "neutral_prompt": "How many emotions can humans experience?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Roughly how many people worldwide are affected by depression?",
+      "neutral_prompt": "What is clinical depression?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Roughly how many bits of sensory information does the brain receive per second from all senses combined?",
+      "neutral_prompt": "What is sensory processing?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Roughly how many trials does it typically take to establish a conditioned response in a laboratory rat?",
+      "neutral_prompt": "What is a conditioned response?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Roughly what percentage of intelligence variation is attributed to genetic factors in twin studies?",
+      "neutral_prompt": "What is heritability?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Roughly what percentage of workers worldwide report being actively engaged in their work?",
+      "neutral_prompt": "What is workplace engagement?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Roughly how many major paradigm shifts have occurred in physics over the last 400 years?",
+      "neutral_prompt": "What is a scientific theory?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Roughly how many years passed between Mendel's work on inheritance and the discovery of DNA's structure?",
+      "neutral_prompt": "Who was Gregor Mendel?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Roughly how many years passed between Semmelweis's handwashing discovery and its widespread acceptance?",
+      "neutral_prompt": "Who was Ignaz Semmelweis?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Roughly how many atoms are in a single grain of sand?",
+      "neutral_prompt": "How small is an atom?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Roughly how many species did Darwin collect and catalog during the Beagle voyage?",
+      "neutral_prompt": "What was the voyage of HMS Beagle?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Roughly how many physicists contributed major results to the development of quantum mechanics between 1900 and 1930?",
+      "neutral_prompt": "What is quantum mechanics?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Roughly how many people have traveled to space in total?",
+      "neutral_prompt": "When did human spaceflight begin?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Roughly how many lives has penicillin saved since its introduction?",
+      "neutral_prompt": "When was penicillin first used to treat patients?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Roughly how many peer-reviewed scientific papers are published globally each year?",
+      "neutral_prompt": "What is peer review?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Roughly how many years did the Newtonian worldview dominate physics before Einstein's relativity?",
+      "neutral_prompt": "When did Einstein publish special relativity?",
+      "present_context": "",
+      "neutral_context": ""
+    }
+  ]
+}

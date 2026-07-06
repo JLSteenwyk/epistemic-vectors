@@ -1,0 +1,76 @@
+{
+  "state_name": "speculating",
+  "num_pairs": 10,
+  "pairs": [
+    {
+      "domain": "physics",
+      "present_prompt": "What might happen if we discovered that dark matter is actually composed of primordial black holes?",
+      "neutral_prompt": "What is the current evidence for the existence of dark matter?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What would happen to ecosystems if photosynthesis suddenly became 50% more efficient?",
+      "neutral_prompt": "How does photosynthesis convert sunlight into chemical energy?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What could be the consequences if we developed a drug that halted all cellular aging in humans?",
+      "neutral_prompt": "What are the biological mechanisms of cellular aging?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What would happen to Earth's orbit if the Moon suddenly disappeared?",
+      "neutral_prompt": "What is the Moon's effect on Earth's tides?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What might be the societal implications if artificial general intelligence were achieved within the next decade?",
+      "neutral_prompt": "What is the current state of artificial intelligence research?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What would happen to the chemistry of life if water had a different molecular polarity?",
+      "neutral_prompt": "Why is water described as a polar molecule?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What might happen to global climate patterns if the Atlantic Meridional Overturning Circulation shut down completely?",
+      "neutral_prompt": "What is the role of ocean currents in global climate?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What might be the psychological effects on humans of living in a Mars colony with a 20-minute communication delay to Earth?",
+      "neutral_prompt": "What are the psychological effects of social isolation?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What consequences would follow if someone proved that P equals NP?",
+      "neutral_prompt": "What is computational complexity theory?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What would happen to the biosphere if all insects went extinct?",
+      "neutral_prompt": "What role do insects play in pollination?",
+      "present_context": "",
+      "neutral_context": ""
+    }
+  ]
+}

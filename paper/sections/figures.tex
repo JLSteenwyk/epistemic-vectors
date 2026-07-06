@@ -1,0 +1,110 @@
+% Figures
+% Voice: Steenwyk-Rokas
+%   - Tight, dense legends with embedded quantitative detail
+%   - No filler ("This figure illustrates"); start with the subject of the panel
+%   - Parenthetical citations only where load-bearing
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures_v2/figure1_geometry.pdf}
+  \caption{\textbf{Epistemic state geometry.}
+  (\textbf{a}) Contrastive vector extraction. For each of 15 epistemic
+  states we constructed 100 matched present/neutral vignette pairs,
+  extracted residual-stream activations at the final token at every
+  layer, and computed the unit-length mean-difference direction.
+  (\textbf{b}) Cosine similarity of the 15 state vectors for Gemma 2 9B
+  at the best-discriminability layer, ordered by a priori category.
+  (\textbf{c}) Two-dimensional PCA of the 15 state vectors for all five
+  models, coloured by taxonomic category. The dominant axis consistently
+  separates high-confidence from low-confidence states across
+  architectures.}
+  \label{fig:geometry}
+\end{figure}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures_v2/figure2_separability.pdf}
+  \caption{\textbf{Self-versus-world uncertainty separability.}
+  (\textbf{a}) Pair-level bootstrap 95\% confidence intervals on the
+  within-group versus between-group similarity gap for all five models.
+  All intervals exclude zero.
+  (\textbf{b}) Leave-one-state-out classification results. Colour
+  indicates pair-level accuracy; \checkmark/$\times$ indicates whether
+  the majority-vote prediction matched the true group. Uncertain and
+  confabulating are consistently assigned to the world-uncertainty group.
+  (\textbf{c}) Meta-analysis: $-\log_{10}(p)$ for each model's
+  separability test and Fisher combined $p$.}
+  \label{fig:separability}
+\end{figure}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures_v2/figure3_steering.pdf}
+  \caption{\textbf{Causal steering.}
+  (\textbf{a}) Dose--response curves for confabulating-vector steering
+  across three pilot models (Gemma 2, Llama 3.1, OLMo 3). Accuracy
+  declines monotonically with increasing steering strength; the dotted
+  line marks chance.
+  (\textbf{b}) Multi-state steering on Gemma 2: dose--response curves for
+  four state vectors (confabulating, uncertain, certain, hedging),
+  indicating that causal steering generalises across states.
+  (\textbf{c}) Diagonal dominance ratios from the $15 \times 15$
+  specificity matrix for each model. Ratios above 1.0 (dashed line)
+  indicate that steering with a state's vector preferentially affects its
+  own state projection over the projection onto other states.}
+  \label{fig:steering}
+\end{figure}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures_v2/figure4_patching.pdf}
+  \caption{\textbf{Activation patching of the confabulating direction.}
+  (\textbf{a}) Wrong-answer patching: for each high-confidence wrong
+  answer we replaced its projection onto the confabulating direction at
+  mid-layers with the median projection of high-confidence correct
+  answers. Grey bars: fraction of patched answers that changed at all;
+  blue bars: fraction that became correct (rescued).
+  (\textbf{b}) Right-answer patching (control): the reverse intervention
+  applied to correct answers. OLMo 3 and Qwen 2.5 show substantial
+  selective rescue (32\% and 18\%); Gemma 2 shows asymmetric disruption
+  (51\% answer change on wrong versus 3\% on right) without high rescue;
+  Llama 3.1 and Mistral show weak or inverted patterns. $n = 100$ patches
+  per model per condition.}
+  \label{fig:patching}
+\end{figure}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures_v2/figure5_clusters.pdf}
+  \caption{\textbf{Distinct epistemic states form 3D clusters across
+  architectures.} Per-vignette 3D $t$-SNE embeddings (perplexity 30,
+  initialised from 3D PCA) of the nine reliably-distinct epistemic states
+  in all five models, extracted at 70\% of network depth. Points are
+  individual state-present vignettes (100 per state); colours encode
+  state. Silhouette scores in this restricted set range from +0.18 to
+  +0.59, sharply higher than the all-15-state embedding (Supplementary
+  Fig.~15), confirming that the 9-state subset isolates the directions
+  that occupy distinct geometric regions in residual-stream activation
+  space.}
+  \label{fig:clusters}
+\end{figure}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures_v2/figure6_applications.pdf}
+  \caption{\textbf{Applications: confabulation detection and
+  instruction-tuning effects.}
+  (\textbf{a}) ROC-AUC and (\textbf{b}) best F1 for four detection
+  approaches across all five models: logprob confidence, confabulating
+  projection alone, a multi-vector score, and a logistic-regression
+  ensemble combining logprob with all four tracking projections. The
+  ensemble consistently achieves the highest performance.
+  (\textbf{c}) Tracking correlations for Llama 3.1 8B base versus
+  instruct across the four tracking states. Guessing tracking is nearly
+  abolished in the instruct model, while uncertain tracking is preserved
+  or strengthened.
+  (\textbf{d}) Internal versus expressed expected calibration error for
+  the same model pair: internal calibration worsens substantially after
+  instruction tuning.}
+  \label{fig:applications}
+\end{figure}

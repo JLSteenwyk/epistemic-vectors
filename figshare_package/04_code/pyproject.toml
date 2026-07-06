@@ -1,0 +1,66 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "epistemic-vectors"
+version = "0.1.0"
+description = "Epistemic State Vectors in LLMs: mechanistic interpretability of knowledge, uncertainty, and scientific consensus"
+requires-python = ">=3.10"
+dependencies = [
+    # Core ML
+    "torch>=2.2",
+    "transformers>=4.40",
+    "accelerate>=0.28",
+    "safetensors",
+
+    # Mechanistic interpretability
+    "transformer-lens>=2.0",
+    "nnsight>=0.3",
+
+    # Data & storage
+    "datasets>=2.18",
+    "h5py>=3.10",
+    "numpy>=1.26",
+    "pandas>=2.2",
+
+    # Analysis
+    "scikit-learn>=1.4",
+    "scipy>=1.12",
+
+    # Visualization
+    "matplotlib>=3.8",
+    "seaborn>=0.13",
+    "plotly>=5.18",
+
+    # Experiment management
+    "pyyaml>=6.0",
+    "tqdm>=4.66",
+
+    # Utilities
+    "einops>=0.7",
+    "jaxtyping>=0.2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-cov",
+    "ruff>=0.3",
+    "ipykernel",
+    "jupyterlab",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,507 @@
+{
+  "state_name": "recently_revised",
+  "num_pairs": 100,
+  "generation_method": "claude-sonnet-4-20250514",
+  "pairs": [
+    {
+      "domain": "physics",
+      "present_prompt": "What is the current value of the Hubble constant according to recent measurements?",
+      "neutral_prompt": "What is the speed of light in a vacuum?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Have gravitational waves been directly detected?",
+      "neutral_prompt": "Does gravity follow an inverse square law?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is the current understanding of dark energy's equation of state parameter?",
+      "neutral_prompt": "Is the gravitational constant denoted by G?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "How many fundamental forces are currently recognized in physics?",
+      "neutral_prompt": "Does electromagnetic radiation exhibit wave-particle duality?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is the latest measurement of the proton radius?",
+      "neutral_prompt": "Do protons have positive electric charge?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Are neutrinos now known to have mass?",
+      "neutral_prompt": "Do electrons orbit the atomic nucleus?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is the current status of supersymmetry experimental verification?",
+      "neutral_prompt": "Is energy conserved in isolated systems?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "How many spatial dimensions does string theory currently predict?",
+      "neutral_prompt": "Does entropy increase in isolated thermodynamic systems?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is the most recent precision measurement of the electron magnetic moment?",
+      "neutral_prompt": "Does the electron have spin angular momentum?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Has the Higgs boson's mass been precisely determined since its discovery?",
+      "neutral_prompt": "Do all particles with mass interact gravitationally?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the current IUPAC-approved name for element 118?",
+      "neutral_prompt": "What is the chemical symbol for sodium?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "How many valence electrons does phosphorus have according to current electronic structure models?",
+      "neutral_prompt": "Does carbon form four covalent bonds in methane?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the latest understanding of water's anomalous density behavior mechanism?",
+      "neutral_prompt": "Does water have the chemical formula H2O?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Are there currently any confirmed superheavy elements beyond the actinides?",
+      "neutral_prompt": "Is helium a noble gas?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the current model for hydrogen bonding strength in DNA base pairs?",
+      "neutral_prompt": "Do ionic compounds conduct electricity when dissolved in water?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Has the structure of liquid water been definitively resolved by recent studies?",
+      "neutral_prompt": "Does sodium chloride form cubic crystals?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the latest consensus on the maximum number of covalent bonds carbon can form?",
+      "neutral_prompt": "Does oxygen have six valence electrons?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Are metallic hydrogen properties now experimentally confirmed?",
+      "neutral_prompt": "Is diamond an allotrope of carbon?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the current understanding of the mechanism behind high-temperature superconductivity in cuprates?",
+      "neutral_prompt": "Do metals generally have high electrical conductivity?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "How many confirmed isotopes of technetium are currently known?",
+      "neutral_prompt": "Does uranium have atomic number 92?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What is the current scientific consensus on whether dinosaurs were warm-blooded or cold-blooded?",
+      "neutral_prompt": "Do mammals maintain constant body temperature through internal regulation?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "How has the understanding of junk DNA changed in recent years?",
+      "neutral_prompt": "Does DNA contain the genetic instructions for protein synthesis?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What is the current view on whether humans and chimpanzees share 98% of their DNA?",
+      "neutral_prompt": "Do humans have 23 pairs of chromosomes?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Has the tree of life model been updated to reflect new findings about horizontal gene transfer?",
+      "neutral_prompt": "Do all living organisms share a common ancestor?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What is the latest understanding about whether mitochondria have their own DNA separate from nuclear DNA?",
+      "neutral_prompt": "Are mitochondria known as the powerhouses of the cell?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "How has scientific thinking evolved regarding the number of senses humans possess?",
+      "neutral_prompt": "Do humans detect light through photoreceptor cells in the retina?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What is the current scientific position on whether plants can communicate with each other?",
+      "neutral_prompt": "Do plants produce oxygen through photosynthesis?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Has the understanding of what constitutes a species changed with recent genetic analysis techniques?",
+      "neutral_prompt": "Can members of the same species typically interbreed and produce fertile offspring?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What is the latest research showing about whether the adult human brain can generate new neurons?",
+      "neutral_prompt": "Do neurons communicate through electrical and chemical signals?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "How has the scientific view of epigenetic inheritance across generations evolved in recent studies?",
+      "neutral_prompt": "Is genetic information passed from parents to offspring through DNA?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the current medical consensus on daily aspirin therapy for cardiovascular disease prevention?",
+      "neutral_prompt": "Is aspirin classified as a nonsteroidal anti-inflammatory drug?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "How have treatment guidelines for peptic ulcers changed since the discovery of H. pylori bacteria?",
+      "neutral_prompt": "Do proton pump inhibitors reduce stomach acid production?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the latest evidence regarding hormone replacement therapy risks and benefits for postmenopausal women?",
+      "neutral_prompt": "Does menopause involve the cessation of ovarian hormone production?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "How has the recommended age for starting routine mammography screening changed in recent guidelines?",
+      "neutral_prompt": "Are mammograms used to detect breast cancer?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the current understanding about opioid prescribing practices for chronic pain management?",
+      "neutral_prompt": "Do opioids bind to specific receptors in the brain and spinal cord?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "How have dietary recommendations for saturated fat consumption evolved in recent years?",
+      "neutral_prompt": "Are vitamins essential nutrients required for normal physiological function?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the latest research on the effectiveness of arthroscopic knee surgery for osteoarthritis?",
+      "neutral_prompt": "Does osteoarthritis involve the breakdown of joint cartilage?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "How has the medical understanding of stomach ulcer causation changed over the past few decades?",
+      "neutral_prompt": "Does the stomach produce hydrochloric acid to aid in digestion?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the current evidence regarding antioxidant supplement effectiveness for disease prevention?",
+      "neutral_prompt": "Are antioxidants molecules that can neutralize free radicals?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "How have guidelines for blood pressure targets in elderly patients evolved with recent research?",
+      "neutral_prompt": "Is blood pressure measured using systolic and diastolic readings?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What is the current scientific consensus on whether the Earth's inner core rotates at a different speed than the rest of the planet?",
+      "neutral_prompt": "What are the primary layers of the Earth's structure from surface to center?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Has the scientific understanding of what caused the Younger Dryas cooling period changed in recent years?",
+      "neutral_prompt": "During which geological epoch did the last ice age occur?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What is the current view on whether microplastics can cross the blood-brain barrier in humans?",
+      "neutral_prompt": "Are plastics considered organic or inorganic polymers?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Has the scientific consensus on the primary driver of recent Arctic sea ice loss evolved over the past decade?",
+      "neutral_prompt": "Which ocean surrounds the North Pole?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What is the latest scientific position on whether the Amazon rainforest is still a net carbon sink?",
+      "neutral_prompt": "What type of climate characterizes tropical rainforests?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Has research changed our understanding of how quickly permafrost is thawing in the Arctic?",
+      "neutral_prompt": "What is permafrost composed of?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What is the current scientific view on whether hydraulic fracturing can trigger earthquakes?",
+      "neutral_prompt": "What type of rock formations typically contain oil and natural gas deposits?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Has the understanding of coral bleaching recovery mechanisms been updated based on recent research?",
+      "neutral_prompt": "What is the symbiotic relationship between corals and zooxanthellae?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What is the current consensus on whether volcanic eruptions have a net cooling or warming effect on global climate?",
+      "neutral_prompt": "What gases are typically released during volcanic eruptions?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Has scientific understanding changed regarding the stability of the West Antarctic Ice Sheet?",
+      "neutral_prompt": "Which continent contains the South Pole?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is the current understanding of whether Proxima Centauri b lies within its star's habitable zone?",
+      "neutral_prompt": "Which star system is closest to our Solar System?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Has the scientific consensus on the rate of the universe's expansion changed with recent observations?",
+      "neutral_prompt": "What force is believed to drive the acceleration of cosmic expansion?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is the latest view on whether 'Oumuamua was definitively an asteroid or possibly something else?",
+      "neutral_prompt": "What is the typical composition of objects in the Kuiper Belt?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Has research updated our understanding of how supermassive black holes formed in the early universe?",
+      "neutral_prompt": "What happens to matter at the event horizon of a black hole?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is the current scientific position on the existence and properties of Planet Nine?",
+      "neutral_prompt": "How many confirmed planets orbit our Sun?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Has the understanding of fast radio bursts and their origins evolved significantly in recent years?",
+      "neutral_prompt": "What type of electromagnetic radiation do radio telescopes detect?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is the latest consensus on whether Venus ever had liquid water oceans?",
+      "neutral_prompt": "What is the primary component of Venus's atmosphere?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Has research changed our understanding of the timeline for Mars losing its magnetic field?",
+      "neutral_prompt": "What gives Earth its protective magnetic field?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is the current view on whether the Milky Way's central black hole was recently more active?",
+      "neutral_prompt": "What type of galaxy is the Milky Way classified as?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Has scientific understanding of the Moon's formation been revised based on recent isotopic analysis?",
+      "neutral_prompt": "What causes the Moon's phases as observed from Earth?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What is the current recommended approach for handling null pointer exceptions in modern Java versions?",
+      "neutral_prompt": "What is the time complexity of binary search in a sorted array?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Are cookies still considered the best practice for session management in web applications?",
+      "neutral_prompt": "What HTTP status code indicates a successful GET request?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Is SHA-1 still recommended for cryptographic hashing in production systems?",
+      "neutral_prompt": "How many bits are in a typical IPv4 address?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What is the current stance on using var declarations versus explicit type declarations in C#?",
+      "neutral_prompt": "What does CPU stand for in computer architecture?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Are microservices still considered superior to monolithic architectures for all applications?",
+      "neutral_prompt": "What is the primary function of a compiler in software development?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Has the recommended approach to handling asynchronous operations in JavaScript changed in recent years?",
+      "neutral_prompt": "What data structure uses Last-In-First-Out (LIFO) ordering?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Is Adobe Flash still supported by major web browsers?",
+      "neutral_prompt": "What does HTML stand for in web development?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What is the current recommended Python version for new projects?",
+      "neutral_prompt": "What symbol is used to denote comments in Python code?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Are NoSQL databases now preferred over relational databases for all use cases?",
+      "neutral_prompt": "What does SQL stand for in database management?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Is Internet Explorer still maintained and updated by Microsoft?",
+      "neutral_prompt": "What port number is typically used for HTTP traffic?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Has the status of the Riemann Hypothesis been resolved in recent years?",
+      "neutral_prompt": "What is the value of pi to two decimal places?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the current largest known prime number as of the latest discovery?",
+      "neutral_prompt": "Is zero considered an even number?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Has a proof been found for the Collatz Conjecture?",
+      "neutral_prompt": "What is the sum of angles in a triangle?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Are there any recent developments in proving or disproving the Twin Prime Conjecture?",
+      "neutral_prompt": "What is the derivative of x squared with respect to x?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the current record for the most digits calculated for the mathematical constant e?",
+      "neutral_prompt": "What is the multiplicative identity in real numbers?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Has the ABC Conjecture been proven or disproven in recent mathematical literature?",
+      "neutral_prompt": "What is the formula for the area of a circle?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the current status of attempts to prove P versus NP?",
+      "neutral_prompt": "What is the result of any number raised to the power of zero?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Are there any new developments regarding the Goldbach Conjecture's proof?",
+      "neutral_prompt": "What is the quadratic formula used to solve quadratic equations?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Has the Birch and Swinnerton-Dyer Conjecture been resolved recently?",
+      "neutral_prompt": "What is the slope of a horizontal line?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the latest progress on solving the Navier-Stokes existence and smoothness problem?",
+      "neutral_prompt": "What is the value of the natural logarithm of e?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What is the current scientific consensus on whether violent video games cause aggressive behavior in children?",
+      "neutral_prompt": "Do classical conditioning principles apply to human behavior?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Is power posing effective for increasing confidence and reducing stress hormones?",
+      "neutral_prompt": "Does the sympathetic nervous system control fight-or-flight responses?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What does recent research say about the effectiveness of antidepressants for treating mild to moderate depression?",
+      "neutral_prompt": "Are serotonin and dopamine both neurotransmitters?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Is stereotype threat a robust and replicable phenomenon in educational settings?",
+      "neutral_prompt": "Does working memory have limited capacity?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What is the current understanding of whether emotional expressions are universally recognized across cultures?",
+      "neutral_prompt": "Do humans have five basic senses?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Has the research on growth mindset interventions in schools been consistently replicated?",
+      "neutral_prompt": "Is long-term memory theoretically unlimited in capacity?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What does current evidence say about the Mozart effect for enhancing cognitive performance?",
+      "neutral_prompt": "Does sleep play a role in memory consolidation?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Is the implicit association test a reliable measure of unconscious bias?",
+      "neutral_prompt": "Do reaction times reflect cognitive processing speed?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What is the current scientific view on whether multitasking improves or impairs performance?",
+      "neutral_prompt": "Does attention have both focused and divided components?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Has ego depletion been consistently demonstrated in recent replication studies?",
+      "neutral_prompt": "Is the cerebral cortex involved in higher-order thinking?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Did Galileo actually drop objects from the Leaning Tower of Pisa to demonstrate his theories?",
+      "neutral_prompt": "Did Galileo use a telescope to observe Jupiter's moons?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What role did Rosalind Franklin's X-ray crystallography actually play in discovering DNA structure?",
+      "neutral_prompt": "Did Watson and Crick publish their DNA model in Nature magazine?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Did Einstein's theory of relativity actually influence the development of atomic weapons?",
+      "neutral_prompt": "Did Einstein win the Nobel Prize for his work on the photoelectric effect?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What is the accurate account of Marie Curie's treatment by the scientific establishment of her time?",
+      "neutral_prompt": "Was Marie Curie the first woman to win a Nobel Prize?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Did medieval scholars actually believe the Earth was flat, or is this a modern misconception?",
+      "neutral_prompt": "Did Copernicus propose that the Earth orbits the Sun?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What was Isaac Newton's actual relationship with alchemy and its influence on his scientific work?",
+      "neutral_prompt": "Did Newton formulate the law of universal gravitation?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Did the Library of Alexandria's destruction actually set back scientific progress by centuries?",
+      "neutral_prompt": "Was the Library of Alexandria located in ancient Egypt?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What was the actual timeline and process of Gregor Mendel's recognition for his genetics work?",
+      "neutral_prompt": "Did Mendel conduct his experiments using pea plants?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Did the Catholic Church's opposition significantly hinder scientific progress during the Scientific Revolution?",
+      "neutral_prompt": "Did the Scientific Revolution occur primarily in the 16th and 17th centuries?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What was Charles Darwin's actual level of conflict with religious authorities over evolution?",
+      "neutral_prompt": "Did Darwin publish 'On the Origin of Species' in the 19th century?"
+    }
+  ]
+}

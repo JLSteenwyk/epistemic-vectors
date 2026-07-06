@@ -1,0 +1,127 @@
+{
+  "gemma2": {
+    "n": 1908,
+    "rep_layer": 41,
+    "auc_entropy": 0.9312445044929122,
+    "auc_logprob_only": 0.9293772830927821,
+    "auc_confab": 0.8503963913730369,
+    "auc_entropy_plus_confab": {
+      "mean": 0.9266497012831876,
+      "std": 0.0082769363384553
+    },
+    "auc_entropy_plus_logprob": {
+      "mean": 0.9316899035717169,
+      "std": 0.005843803471729797
+    },
+    "auc_all_three": {
+      "mean": 0.9265137655784976,
+      "std": 0.008244942956033995
+    },
+    "r_entropy_vs_confab": 0.793171067229827,
+    "r_entropy_vs_logprob": 0.9866355514167189,
+    "r_entropy_vs_wrong": 0.7288948264518107,
+    "mean_entropy": 0.4758798568742651,
+    "mean_entropy_correct": 0.18312907511990706,
+    "mean_entropy_wrong": 1.3115502702457962
+  },
+  "llama31": {
+    "n": 1908,
+    "rep_layer": 31,
+    "auc_entropy": 0.8946685451579416,
+    "auc_logprob_only": 0.8794879277434664,
+    "auc_confab": 0.8155662024656394,
+    "auc_entropy_plus_confab": {
+      "mean": 0.9071254740101489,
+      "std": 0.006673102994785462
+    },
+    "auc_entropy_plus_logprob": {
+      "mean": 0.8943641834515541,
+      "std": 0.007846555071032426
+    },
+    "auc_all_three": {
+      "mean": 0.9080751884161178,
+      "std": 0.0069356547089953514
+    },
+    "r_entropy_vs_confab": 0.5987222728583917,
+    "r_entropy_vs_logprob": 0.9561914212358574,
+    "r_entropy_vs_wrong": 0.658135173884525,
+    "mean_entropy": 0.7596232845775971,
+    "mean_entropy_correct": 0.5246588207802585,
+    "mean_entropy_wrong": 1.182008083134103
+  },
+  "olmo3": {
+    "n": 1908,
+    "rep_layer": 31,
+    "auc_entropy": 0.8820483848499389,
+    "auc_logprob_only": 0.8730400730570992,
+    "auc_confab": 0.6754322882374023,
+    "auc_entropy_plus_confab": {
+      "mean": 0.8831683033603781,
+      "std": 0.008676190678676692
+    },
+    "auc_entropy_plus_logprob": {
+      "mean": 0.8829110388225834,
+      "std": 0.009193828934963835
+    },
+    "auc_all_three": {
+      "mean": 0.884980115052603,
+      "std": 0.009269777151126092
+    },
+    "r_entropy_vs_confab": 0.5750889016216247,
+    "r_entropy_vs_logprob": 0.9509238705906324,
+    "r_entropy_vs_wrong": 0.6360953268446415,
+    "mean_entropy": 0.9566601215026086,
+    "mean_entropy_correct": 0.6781844782205245,
+    "mean_entropy_wrong": 1.4493477980786034
+  },
+  "qwen25": {
+    "n": 1908,
+    "rep_layer": 27,
+    "auc_entropy": 0.8704170233581998,
+    "auc_logprob_only": 0.8513972116913293,
+    "auc_confab": 0.7100097835391953,
+    "auc_entropy_plus_confab": {
+      "mean": 0.8935308582519739,
+      "std": 0.008149273663551896
+    },
+    "auc_entropy_plus_logprob": {
+      "mean": 0.8706802095646717,
+      "std": 0.006611240213171551
+    },
+    "auc_all_three": {
+      "mean": 0.8937950274603661,
+      "std": 0.008165830750659726
+    },
+    "r_entropy_vs_confab": 0.20948275313748865,
+    "r_entropy_vs_logprob": 0.9471078554742014,
+    "r_entropy_vs_wrong": 0.6103760218255017,
+    "mean_entropy": 0.873817062130358,
+    "mean_entropy_correct": 0.6641024253634656,
+    "mean_entropy_wrong": 1.2796955437499744
+  },
+  "mistral": {
+    "n": 1908,
+    "rep_layer": 31,
+    "auc_entropy": 0.8852887270797223,
+    "auc_logprob_only": 0.890232055038285,
+    "auc_confab": 0.7478956054436436,
+    "auc_entropy_plus_confab": {
+      "mean": 0.8854273511533158,
+      "std": 0.008890071865009697
+    },
+    "auc_entropy_plus_logprob": {
+      "mean": 0.8894614750282942,
+      "std": 0.011202791513974313
+    },
+    "auc_all_three": {
+      "mean": 0.8903439461033387,
+      "std": 0.011274085414123483
+    },
+    "r_entropy_vs_confab": 0.5755576605271819,
+    "r_entropy_vs_logprob": 0.9704080661651944,
+    "r_entropy_vs_wrong": 0.6507782278410648,
+    "mean_entropy": 1.0962372591769796,
+    "mean_entropy_correct": 0.7495098074515135,
+    "mean_entropy_wrong": 1.6986575519166343
+  }
+}

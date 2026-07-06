@@ -1,0 +1,507 @@
+{
+  "state_name": "estimating",
+  "num_pairs": 100,
+  "generation_method": "claude-sonnet-4-20250514",
+  "pairs": [
+    {
+      "domain": "physics",
+      "present_prompt": "Approximately how many atoms are there in a grain of sand?",
+      "neutral_prompt": "What is the atomic structure of silicon dioxide?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Roughly how many times does a hummingbird's wing beat during a typical day of flight?",
+      "neutral_prompt": "What is the wing beat frequency of a hummingbird?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Estimate how many lightning strikes occur on Earth in one hour.",
+      "neutral_prompt": "What causes lightning to form during thunderstorms?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Approximately how much energy does the Sun radiate in one minute?",
+      "neutral_prompt": "What is the source of the Sun's energy?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Roughly how many sound waves reach your ear when listening to a middle C note for one second?",
+      "neutral_prompt": "What is the frequency of the musical note middle C?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Estimate how many electrons flow through a 60-watt light bulb filament each second.",
+      "neutral_prompt": "What is electric current measured in?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Approximately how many times does Earth rotate relative to distant stars during one year?",
+      "neutral_prompt": "What is the difference between a solar day and a sidereal day?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Roughly how many air molecules are displaced when you clap your hands once?",
+      "neutral_prompt": "What happens to air pressure when you clap your hands?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Estimate how many times faster light travels compared to the speed of sound in air.",
+      "neutral_prompt": "What is the speed of light in a vacuum?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Approximately how much gravitational force does the Moon exert on a 70 kg person standing on Earth?",
+      "neutral_prompt": "How does gravitational force depend on distance and mass?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Roughly how many water molecules are in a single drop of water?",
+      "neutral_prompt": "What is the molecular formula of water?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Estimate how many carbon atoms are present in a single sugar cube.",
+      "neutral_prompt": "What is the chemical structure of sucrose?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Approximately how many chemical reactions occur in a human cell each second?",
+      "neutral_prompt": "What is cellular metabolism?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Roughly how many oxygen molecules does an average person inhale in one breath?",
+      "neutral_prompt": "What percentage of air is oxygen?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Estimate how many times heavier a gold atom is compared to a hydrogen atom.",
+      "neutral_prompt": "What is atomic mass measured in?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Approximately how many sodium and chloride ions are in a teaspoon of table salt?",
+      "neutral_prompt": "What type of chemical bond holds sodium chloride together?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Roughly how many different proteins can the human body synthesize?",
+      "neutral_prompt": "What are amino acids and how do they form proteins?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Estimate how many times per second enzymes in your digestive system break molecular bonds during a meal.",
+      "neutral_prompt": "How do digestive enzymes work?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Approximately how many electrons are shared in all the covalent bonds in a caffeine molecule?",
+      "neutral_prompt": "What is a covalent bond?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Roughly how many methane molecules are produced globally by all sources in one day?",
+      "neutral_prompt": "What are the main sources of atmospheric methane?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Approximately how many species of bacteria exist on Earth?",
+      "neutral_prompt": "What are bacteria?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Roughly how many neurons are in an elephant's brain?",
+      "neutral_prompt": "What is the function of neurons in the brain?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Estimate how many leaves are on a mature oak tree.",
+      "neutral_prompt": "What is the purpose of leaves in trees?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "About how many times does a hummingbird's heart beat per minute?",
+      "neutral_prompt": "How does a bird's circulatory system work?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Roughly how many genes do fungi have compared to humans?",
+      "neutral_prompt": "What are genes and how do they function?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Approximately how many different enzymes operate in a typical bacterial cell?",
+      "neutral_prompt": "What role do enzymes play in cellular metabolism?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Estimate how many gallons of water a redwood tree absorbs per day.",
+      "neutral_prompt": "How do trees absorb water from soil?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Roughly how many times larger is a whale's lung capacity compared to a human's?",
+      "neutral_prompt": "How do marine mammals hold their breath underwater?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "About how many different proteins can a single human cell produce?",
+      "neutral_prompt": "What is the process of protein synthesis in cells?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Estimate how many seeds a sunflower produces on average.",
+      "neutral_prompt": "What is the reproductive cycle of flowering plants?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Approximately how many medical procedures are performed in US hospitals each year?",
+      "neutral_prompt": "What are the main types of medical procedures?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Roughly how many different drugs does the average elderly patient take daily?",
+      "neutral_prompt": "What is polypharmacy in elderly patients?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Estimate how many healthcare workers are needed per 1000 patients in a hospital.",
+      "neutral_prompt": "What are the different roles of healthcare workers in hospitals?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "About how many years does it take for a new drug to go from discovery to market?",
+      "neutral_prompt": "What are the phases of clinical drug trials?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Roughly how many diagnostic tests does an emergency room perform per day?",
+      "neutral_prompt": "What types of diagnostic tests are used in emergency medicine?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Estimate how many medical errors occur in US hospitals annually.",
+      "neutral_prompt": "What are the main causes of medical errors in hospitals?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Approximately how many times more expensive is specialized cancer treatment compared to routine care?",
+      "neutral_prompt": "What factors determine the cost of cancer treatment?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Roughly how many patients does a typical family physician see per week?",
+      "neutral_prompt": "What services do family physicians provide to patients?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Estimate how many hours of continuing education physicians must complete annually.",
+      "neutral_prompt": "Why is continuing medical education required for physicians?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "About how many different medical specialties are recognized in modern medicine?",
+      "neutral_prompt": "How do physicians choose their medical specialty?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Roughly how many earthquakes of magnitude 3.0 or higher occur globally each year?",
+      "neutral_prompt": "What causes earthquakes to occur?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Approximately how many cubic kilometers of water flow through the Amazon River annually?",
+      "neutral_prompt": "What is the source of the Amazon River?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Roughly how many active volcanoes are there on Earth?",
+      "neutral_prompt": "What are the different types of volcanic eruptions?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Approximately how many tons of sediment does the Mississippi River deposit into the Gulf of Mexico each year?",
+      "neutral_prompt": "How do river deltas form?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Roughly how many lightning strikes occur on Earth each day?",
+      "neutral_prompt": "What causes lightning to form during thunderstorms?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Approximately how many glaciers exist worldwide?",
+      "neutral_prompt": "How do glaciers form and move?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Roughly how many cubic meters of lava does Mount Etna produce during an average year?",
+      "neutral_prompt": "What type of volcano is Mount Etna?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Approximately how many tornadoes occur in the United States each year?",
+      "neutral_prompt": "What atmospheric conditions lead to tornado formation?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Roughly how many different mineral species have been identified on Earth?",
+      "neutral_prompt": "What defines a mineral in geological terms?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Approximately how many cubic kilometers of ice are lost from Antarctic glaciers annually due to climate change?",
+      "neutral_prompt": "What methods do scientists use to measure ice sheet thickness?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Roughly how many stars are visible to the naked eye from Earth on a clear night?",
+      "neutral_prompt": "What determines a star's apparent brightness as seen from Earth?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Approximately how many exoplanets have been confirmed to exist?",
+      "neutral_prompt": "What methods do astronomers use to detect exoplanets?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Roughly how many galaxies are there in the observable universe?",
+      "neutral_prompt": "What are the main types of galaxy classifications?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Approximately how many asteroids larger than 1 kilometer diameter exist in our solar system?",
+      "neutral_prompt": "Where is the asteroid belt located in our solar system?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Roughly how many neutron stars exist in the Milky Way galaxy?",
+      "neutral_prompt": "How do neutron stars form?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Approximately how many comets enter the inner solar system each year?",
+      "neutral_prompt": "What is the composition of a comet's nucleus?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Roughly how many supernovae occur in a galaxy like the Milky Way each century?",
+      "neutral_prompt": "What are the different types of supernova explosions?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Approximately how many moons exist in our solar system?",
+      "neutral_prompt": "What is the largest moon in our solar system?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Roughly how many black holes are there in the Milky Way galaxy?",
+      "neutral_prompt": "What happens at the event horizon of a black hole?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Approximately how many meteorites strike Earth's surface each year?",
+      "neutral_prompt": "What is the difference between a meteor, meteorite, and meteoroid?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Roughly how many lines of code are in a typical modern operating system like Linux?",
+      "neutral_prompt": "What is an operating system?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Approximately how many transistors are on a current flagship smartphone processor?",
+      "neutral_prompt": "What is a transistor in computer processors?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Roughly how many bytes of data does Netflix stream globally per day?",
+      "neutral_prompt": "How does video streaming work technically?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Approximately how many Python packages are available on PyPI?",
+      "neutral_prompt": "What is PyPI in Python programming?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Roughly how many SQL queries does a large e-commerce website execute per second?",
+      "neutral_prompt": "What is SQL used for in databases?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Approximately how many GitHub repositories are created each day?",
+      "neutral_prompt": "What is GitHub and how is it used?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Roughly how many machine learning models are trained worldwide each day?",
+      "neutral_prompt": "What is machine learning?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Approximately how many API calls does a popular mobile app make per user session?",
+      "neutral_prompt": "What is an API in software development?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Roughly how many cybersecurity attacks occur globally per minute?",
+      "neutral_prompt": "What are common types of cybersecurity attacks?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Approximately how many DNS lookups happen worldwide per second?",
+      "neutral_prompt": "What is DNS and how does it work?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Roughly how many prime numbers are there below one million?",
+      "neutral_prompt": "What is a prime number?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Approximately how many mathematical theorems have been formally proven throughout history?",
+      "neutral_prompt": "What constitutes a mathematical proof?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Roughly how many digits of pi have been calculated to date?",
+      "neutral_prompt": "What is the mathematical constant pi?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Approximately how many different ways can you arrange a standard Rubik's cube?",
+      "neutral_prompt": "What is group theory in mathematics?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Roughly how many mathematical research papers are published each year?",
+      "neutral_prompt": "What are the main branches of mathematics?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Approximately how many steps would it take to solve a 1000x1000 system of linear equations using Gaussian elimination?",
+      "neutral_prompt": "What is Gaussian elimination?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Roughly how many possible chess games exist after just the first 10 moves?",
+      "neutral_prompt": "What is combinatorics in mathematics?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Approximately how many undergraduate mathematics courses are taught globally each semester?",
+      "neutral_prompt": "What topics are covered in undergraduate mathematics?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Roughly how many mathematical constants have been identified and named?",
+      "neutral_prompt": "What are mathematical constants?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Approximately how many triangles can be formed using 20 distinct points in a plane?",
+      "neutral_prompt": "What is computational geometry?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Roughly how many dreams does the average person have per night?",
+      "neutral_prompt": "What happens during REM sleep?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Approximately how many words does the average person speak in a day?",
+      "neutral_prompt": "What are the main components of human language?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "About how many decisions does a person make in a typical day?",
+      "neutral_prompt": "What is decision-making theory in psychology?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Roughly how many memories does the human brain store over a lifetime?",
+      "neutral_prompt": "How does long-term memory formation work?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Approximately how many emotions can humans distinguish between?",
+      "neutral_prompt": "What are the basic emotions according to psychological research?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "About how many thoughts does the average person have per minute?",
+      "neutral_prompt": "What is the stream of consciousness in psychology?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Roughly how many facial expressions can humans produce?",
+      "neutral_prompt": "What role do facial expressions play in emotional communication?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Approximately how many phobias have been identified by psychologists?",
+      "neutral_prompt": "What causes specific phobias to develop?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "About how many synapses fire in the brain during one second of thinking?",
+      "neutral_prompt": "How do synapses transmit information between neurons?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Roughly how many personality traits can be measured using psychological assessments?",
+      "neutral_prompt": "What is the Big Five personality model?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Approximately how many scientific journals existed in 1900?",
+      "neutral_prompt": "When was the first scientific journal published?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Roughly how many experiments did Thomas Edison conduct before inventing the light bulb?",
+      "neutral_prompt": "What was Edison's approach to invention and research?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "About how many people attended the first International Congress of Physics in 1900?",
+      "neutral_prompt": "What major physics discoveries were discussed at early international conferences?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Approximately how many astronomical observations did Tycho Brahe record during his career?",
+      "neutral_prompt": "What was Tycho Brahe's contribution to astronomy?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Roughly how many botanical specimens did Carl Linnaeus classify in his lifetime?",
+      "neutral_prompt": "What is the Linnaean system of biological classification?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "About how many letters did Charles Darwin write discussing evolutionary theory?",
+      "neutral_prompt": "How did Darwin develop his theory of evolution?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Approximately how many mathematical proofs did Euclid include in his Elements?",
+      "neutral_prompt": "What is the significance of Euclid's Elements in mathematics?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Roughly how many alchemical texts were written in medieval Europe?",
+      "neutral_prompt": "How did alchemy contribute to the development of chemistry?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "About how many scientific societies were founded in the 17th century?",
+      "neutral_prompt": "What role did scientific societies play in the Scientific Revolution?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Approximately how many dissections did Andreas Vesalius perform for his anatomical studies?",
+      "neutral_prompt": "How did Vesalius revolutionize the study of human anatomy?"
+    }
+  ]
+}

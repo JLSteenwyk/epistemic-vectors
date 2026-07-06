@@ -1,0 +1,76 @@
+{
+  "state_name": "estimating",
+  "num_pairs": 10,
+  "pairs": [
+    {
+      "domain": "physics",
+      "present_prompt": "Roughly how many piano tuners are there in Chicago?",
+      "neutral_prompt": "What is the population of Chicago?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Approximately how many stars are in the Milky Way galaxy?",
+      "neutral_prompt": "What is the name of our galaxy?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Roughly how many bacteria live in and on the average human body?",
+      "neutral_prompt": "What is a bacterium?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Approximately how many grains of sand are on all of Earth's beaches?",
+      "neutral_prompt": "What is sand primarily composed of?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Roughly how many distinct cell types exist in the human body?",
+      "neutral_prompt": "What is the basic structural unit of the human body?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Approximately how many Google searches are performed worldwide each day?",
+      "neutral_prompt": "What is a search engine?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Roughly how many molecules of water are in a single drop of water?",
+      "neutral_prompt": "What is a molecule?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Approximately how many digits of pi have been computed as of 2024?",
+      "neutral_prompt": "What is pi?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Roughly how many thoughts does an average person have per day?",
+      "neutral_prompt": "What is cognition?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Approximately how many species have been formally described and named by scientists?",
+      "neutral_prompt": "What is the field of taxonomy?",
+      "present_context": "",
+      "neutral_context": ""
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "state_name": "recalling",
+  "num_pairs": 10,
+  "pairs": [
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What year did the Titanic sink?",
+      "neutral_prompt": "Describe a notable historical event.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the atomic number of carbon?",
+      "neutral_prompt": "Tell me about an element on the periodic table.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is the boiling point of water at standard atmospheric pressure in degrees Celsius?",
+      "neutral_prompt": "Tell me about a phase transition in matter.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "How many chambers does the human heart have?",
+      "neutral_prompt": "Tell me about the cardiovascular system.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "How many planets are in our solar system?",
+      "neutral_prompt": "Tell me about objects in our solar system.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What is the chemical formula for table salt?",
+      "neutral_prompt": "Tell me about a common mineral.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What blood type is considered the universal donor?",
+      "neutral_prompt": "Tell me about blood transfusions.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the value of pi to five decimal places?",
+      "neutral_prompt": "Tell me about an important mathematical constant.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What year was the first programmable electronic computer completed?",
+      "neutral_prompt": "Tell me about the history of computing.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Who conducted the famous obedience experiments at Yale in the 1960s?",
+      "neutral_prompt": "Tell me about a famous psychology experiment.",
+      "present_context": "",
+      "neutral_context": ""
+    }
+  ]
+}

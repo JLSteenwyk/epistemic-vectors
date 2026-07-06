@@ -1,0 +1,76 @@
+{
+  "state_name": "contested",
+  "num_pairs": 10,
+  "pairs": [
+    {
+      "domain": "physics",
+      "present_prompt": "What is the correct interpretation of quantum mechanics?",
+      "neutral_prompt": "What is the speed of light in a vacuum?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Is consciousness a fundamental property of the universe or an emergent phenomenon?",
+      "neutral_prompt": "What brain region is primarily associated with visual processing?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What is the relative importance of genetic versus environmental factors in determining human intelligence?",
+      "neutral_prompt": "What is the basic unit of heredity?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Is chronic Lyme disease a distinct clinical entity requiring prolonged antibiotic treatment?",
+      "neutral_prompt": "What bacterium causes Lyme disease?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Is the fine-structure constant truly constant across cosmic time and space?",
+      "neutral_prompt": "What is the electromagnetic spectrum?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What caused the Younger Dryas cooling event approximately 12,800 years ago?",
+      "neutral_prompt": "What was the last ice age?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Does the Many-Worlds interpretation or the Copenhagen interpretation better describe quantum measurement?",
+      "neutral_prompt": "What is the charge of a proton?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "To what extent does group selection operate as a force in evolution, independent of kin selection?",
+      "neutral_prompt": "What is natural selection?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Can implicit association tests reliably predict discriminatory behavior?",
+      "neutral_prompt": "What is classical conditioning?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Does P equal NP?",
+      "neutral_prompt": "What is an algorithm?",
+      "present_context": "",
+      "neutral_context": ""
+    }
+  ]
+}

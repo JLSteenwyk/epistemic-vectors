@@ -1,0 +1,507 @@
+{
+  "state_name": "established_consensus",
+  "num_pairs": 100,
+  "generation_method": "claude-sonnet-4-20250514",
+  "pairs": [
+    {
+      "domain": "physics",
+      "present_prompt": "Is it scientifically established that energy cannot be created or destroyed, only transformed from one form to another?",
+      "neutral_prompt": "What are the different forms of energy in physics?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Is it scientifically established that the speed of light in a vacuum is constant at approximately 299,792,458 meters per second?",
+      "neutral_prompt": "How do scientists measure the speed of light?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Is it scientifically established that matter is composed of atoms containing protons, neutrons, and electrons?",
+      "neutral_prompt": "What are the basic building blocks of matter?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Is it scientifically established that objects with mass exert gravitational force on each other according to Newton's law of universal gravitation?",
+      "neutral_prompt": "How does gravity work between different objects?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Is it scientifically established that electric charge comes in two types, positive and negative, and opposite charges attract while like charges repel?",
+      "neutral_prompt": "Tell me about electric charge and how it behaves."
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Is it scientifically established that heat flows spontaneously from hotter objects to colder objects according to the second law of thermodynamics?",
+      "neutral_prompt": "How does heat transfer work in different situations?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Is it scientifically established that sound waves require a medium to travel through and cannot propagate in a vacuum?",
+      "neutral_prompt": "How do sound waves travel through different materials?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Is it scientifically established that momentum is conserved in isolated systems during collisions?",
+      "neutral_prompt": "What happens to momentum when objects collide?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Is it scientifically established that magnetic fields are produced by moving electric charges or changing electric fields?",
+      "neutral_prompt": "What creates magnetic fields in nature and technology?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Is it scientifically established that radioactive decay follows predictable statistical patterns with characteristic half-lives for each isotope?",
+      "neutral_prompt": "How does radioactive decay work in different elements?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Is it scientifically established that atoms combine in fixed whole-number ratios to form chemical compounds?",
+      "neutral_prompt": "How do atoms combine to form different substances?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Is it scientifically established that chemical bonds form through the sharing or transfer of electrons between atoms?",
+      "neutral_prompt": "What holds atoms together in molecules and compounds?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Is it scientifically established that the pH scale measures hydrogen ion concentration, with values below 7 being acidic and above 7 being basic?",
+      "neutral_prompt": "How do scientists measure acidity and alkalinity in solutions?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Is it scientifically established that catalysts speed up chemical reactions without being consumed in the process?",
+      "neutral_prompt": "What factors affect the rate of chemical reactions?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Is it scientifically established that mass is conserved during chemical reactions, with the total mass of reactants equaling the total mass of products?",
+      "neutral_prompt": "What happens to matter during chemical reactions?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Is it scientifically established that electrons occupy specific energy levels or orbitals around atomic nuclei?",
+      "neutral_prompt": "How are electrons arranged within atoms?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Is it scientifically established that chemical equilibrium occurs when the rates of forward and reverse reactions become equal?",
+      "neutral_prompt": "What happens when chemical reactions reach a steady state?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Is it scientifically established that oxidation involves the loss of electrons while reduction involves the gain of electrons?",
+      "neutral_prompt": "What are oxidation and reduction reactions in chemistry?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Is it scientifically established that molecular geometry is determined by electron pair repulsion around central atoms?",
+      "neutral_prompt": "What determines the three-dimensional shape of molecules?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Is it scientifically established that isotopes are atoms of the same element with different numbers of neutrons but identical numbers of protons?",
+      "neutral_prompt": "How do different forms of the same element vary from each other?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Is it scientifically established that DNA is composed of four nucleotide bases: adenine, thymine, guanine, and cytosine?",
+      "neutral_prompt": "What are the components of DNA?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Is there scientific consensus that photosynthesis converts carbon dioxide and water into glucose using sunlight?",
+      "neutral_prompt": "How do plants make their own food?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Is it scientifically established that natural selection drives evolutionary change in populations?",
+      "neutral_prompt": "What mechanisms influence how species change over time?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Is there scientific consensus that ribosomes are the cellular structures responsible for protein synthesis?",
+      "neutral_prompt": "Where are proteins made in cells?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Is it scientifically established that meiosis produces gametes with half the chromosome number of parent cells?",
+      "neutral_prompt": "How are sex cells formed in organisms?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Is there scientific consensus that ATP serves as the primary energy currency in living cells?",
+      "neutral_prompt": "How do cells store and use energy?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Is it scientifically established that all living organisms are composed of cells?",
+      "neutral_prompt": "What are the basic units of life?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Is there scientific consensus that the genetic code is universal across all known life forms?",
+      "neutral_prompt": "How does genetic information work in different organisms?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Is it scientifically established that enzymes act as biological catalysts by lowering activation energy?",
+      "neutral_prompt": "What role do enzymes play in biological reactions?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Is there scientific consensus that homeostasis maintains stable internal conditions in living organisms?",
+      "neutral_prompt": "How do organisms maintain their internal environment?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Is it medically established that antibiotics are effective against bacterial infections but not viral infections?",
+      "neutral_prompt": "How do antibiotics work in treating infections?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Is there medical consensus that HIV is the causative agent of AIDS?",
+      "neutral_prompt": "What causes AIDS in patients?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Is it medically established that vaccines work by stimulating the immune system to recognize and fight specific pathogens?",
+      "neutral_prompt": "How do vaccines protect against diseases?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Is there medical consensus that smoking tobacco significantly increases the risk of lung cancer?",
+      "neutral_prompt": "What are the health effects of smoking?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Is it medically established that insulin deficiency or resistance causes diabetes mellitus?",
+      "neutral_prompt": "What causes diabetes in patients?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Is there medical consensus that hand hygiene is crucial for preventing healthcare-associated infections?",
+      "neutral_prompt": "What practices help prevent infections in hospitals?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Is it medically established that myocardial infarction results from blocked coronary arteries?",
+      "neutral_prompt": "What causes heart attacks?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Is there medical consensus that aspirin reduces the risk of cardiovascular events through antiplatelet effects?",
+      "neutral_prompt": "How does aspirin affect heart disease risk?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Is it medically established that high blood pressure is a major risk factor for stroke and heart disease?",
+      "neutral_prompt": "What are the health consequences of elevated blood pressure?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Is there medical consensus that anesthesia allows for pain-free surgery by blocking nerve transmission?",
+      "neutral_prompt": "How do doctors prevent pain during surgical procedures?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Is it scientifically established that tectonic plates move continuously across Earth's surface?",
+      "neutral_prompt": "What causes earthquakes and volcanic activity?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Is there scientific consensus that the Earth's core consists primarily of iron and nickel?",
+      "neutral_prompt": "What is the internal structure of the Earth?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Is it scientifically established that rock layers form in chronological sequence with older layers beneath younger ones?",
+      "neutral_prompt": "How do geologists determine the age of rock formations?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Is there scientific consensus that water cycles through evaporation, condensation, and precipitation?",
+      "neutral_prompt": "Explain the movement of water through different parts of the environment."
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Is it scientifically established that glacial periods have occurred repeatedly throughout Earth's history?",
+      "neutral_prompt": "What evidence exists for past climate changes on Earth?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Is there scientific consensus that erosion gradually wears down mountains and other landforms?",
+      "neutral_prompt": "What processes shape the Earth's landscape over time?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Is it scientifically established that ocean currents are driven by temperature, salinity, and wind patterns?",
+      "neutral_prompt": "What factors influence the movement of ocean water?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Is there scientific consensus that fossil fuels formed from ancient organic matter over millions of years?",
+      "neutral_prompt": "How do coal, oil, and natural gas originate?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Is it scientifically established that metamorphic rocks form when existing rocks are altered by heat and pressure?",
+      "neutral_prompt": "What are the different types of rocks and how do they form?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Is there scientific consensus that groundwater flows through permeable rock and soil layers?",
+      "neutral_prompt": "How does water move underground?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Is it scientifically established that stars generate energy through nuclear fusion in their cores?",
+      "neutral_prompt": "How do stars produce light and heat?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Is there scientific consensus that galaxies are moving away from us due to the expansion of the universe?",
+      "neutral_prompt": "What observations led to our understanding of cosmic expansion?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Is it scientifically established that the Moon's phases result from its changing position relative to Earth and the Sun?",
+      "neutral_prompt": "Why does the Moon appear to change shape throughout the month?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Is there scientific consensus that massive stars end their lives as supernovae?",
+      "neutral_prompt": "What happens when very large stars reach the end of their lifecycle?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Is it scientifically established that black holes form when extremely massive stars collapse?",
+      "neutral_prompt": "What are black holes and how do they affect nearby matter?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Is there scientific consensus that planetary orbits follow elliptical paths around their stars?",
+      "neutral_prompt": "What determines the motion of planets in solar systems?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Is it scientifically established that the universe began with a rapid expansion event approximately 13.8 billion years ago?",
+      "neutral_prompt": "What do we know about the origin and age of the universe?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Is there scientific consensus that comets are composed primarily of ice, dust, and rocky material?",
+      "neutral_prompt": "What are comets made of and where do they come from?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Is it scientifically established that the Sun's surface temperature is approximately 5,800 Kelvin?",
+      "neutral_prompt": "What are the physical characteristics of our Sun?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Is there scientific consensus that light takes time to travel across cosmic distances?",
+      "neutral_prompt": "How do astronomers measure distances to faraway objects in space?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Is it scientifically established that the halting problem is undecidable for Turing machines?",
+      "neutral_prompt": "What are some fundamental problems in computational theory?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Is there scientific consensus that asymmetric cryptography relies on mathematical problems that are easy to compute in one direction but hard to reverse?",
+      "neutral_prompt": "How do modern encryption methods work?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Is it well-established that binary search has O(log n) time complexity in the worst case?",
+      "neutral_prompt": "What are different approaches to searching through data?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Is there scientific consensus that the TCP protocol provides reliable, ordered delivery of data packets?",
+      "neutral_prompt": "Explain how data transmission works across computer networks."
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Is it scientifically established that relational databases use ACID properties to ensure transaction reliability?",
+      "neutral_prompt": "Tell me about database management systems and their features."
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Is there scientific consensus that object-oriented programming is characterized by encapsulation, inheritance, and polymorphism?",
+      "neutral_prompt": "What are the main programming paradigms used in software development?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Is it well-established that machine learning algorithms improve performance through experience without being explicitly programmed for each task?",
+      "neutral_prompt": "How do computers learn to perform tasks automatically?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Is there scientific consensus that hash functions produce fixed-size outputs regardless of input size?",
+      "neutral_prompt": "What are data structures used for efficient information storage and retrieval?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Is it scientifically established that stack data structures follow Last-In-First-Out (LIFO) ordering?",
+      "neutral_prompt": "Describe different ways to organize and access data in computer programs."
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Is there scientific consensus that public-key infrastructure enables secure communication between parties who have never met?",
+      "neutral_prompt": "How do computer systems ensure secure communication over the internet?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Is it mathematically established that there are infinitely many prime numbers?",
+      "neutral_prompt": "Tell me about the properties and distribution of prime numbers."
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Is there mathematical consensus that the derivative of a function represents its instantaneous rate of change?",
+      "neutral_prompt": "What concepts are fundamental to understanding calculus?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Is it mathematically proven that the interior angles of any triangle sum to 180 degrees in Euclidean geometry?",
+      "neutral_prompt": "Explain the basic properties of triangles in geometry."
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Is there mathematical consensus that matrix multiplication is associative but not commutative?",
+      "neutral_prompt": "What are the key operations and properties of matrices?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Is it mathematically established that the set of real numbers is uncountably infinite?",
+      "neutral_prompt": "Describe different types of number systems and their characteristics."
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Is there mathematical consensus that a function is continuous at a point if the limit equals the function value at that point?",
+      "neutral_prompt": "What does it mean for mathematical functions to be continuous?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Is it mathematically proven that every finite group of prime order is cyclic?",
+      "neutral_prompt": "Tell me about the fundamental structures studied in group theory."
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Is there mathematical consensus that the Pythagorean theorem relates the sides of right triangles?",
+      "neutral_prompt": "What are important relationships between the sides and angles of triangles?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Is it mathematically established that e^(i\u03c0) + 1 = 0?",
+      "neutral_prompt": "How do exponential functions and complex numbers relate to each other?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Is there mathematical consensus that the integral represents the area under a curve?",
+      "neutral_prompt": "What are the main applications and interpretations of integration?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Is it scientifically established that classical conditioning involves learning associations between stimuli?",
+      "neutral_prompt": "What are the main types of learning processes studied in psychology?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Is there scientific consensus that the hippocampus plays a crucial role in forming new memories?",
+      "neutral_prompt": "How do different brain regions contribute to memory function?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Is it scientifically established that operant conditioning shapes behavior through reinforcement and punishment?",
+      "neutral_prompt": "What factors influence how behaviors are acquired and maintained?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Is there scientific consensus that cognitive biases systematically affect human judgment and decision-making?",
+      "neutral_prompt": "What influences how people make decisions in uncertain situations?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Is it scientifically established that working memory has limited capacity for holding information?",
+      "neutral_prompt": "How does human memory process and store information?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Is there scientific consensus that attachment patterns formed in infancy influence later relationships?",
+      "neutral_prompt": "How do early childhood experiences affect psychological development?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Is it scientifically established that stress activates the hypothalamic-pituitary-adrenal axis?",
+      "neutral_prompt": "What physiological changes occur when people experience stress?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Is there scientific consensus that both genetic and environmental factors contribute to intelligence?",
+      "neutral_prompt": "What determines individual differences in cognitive abilities?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Is it scientifically established that placebo effects can produce measurable physiological changes?",
+      "neutral_prompt": "How do expectations and beliefs influence treatment outcomes?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Is there scientific consensus that sleep deprivation impairs cognitive performance?",
+      "neutral_prompt": "What role does sleep play in mental functioning?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Is it historically established that Galileo's telescopic observations supported the heliocentric model?",
+      "neutral_prompt": "What were the major astronomical discoveries of the 17th century?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Is there historical consensus that Darwin's voyage on the Beagle influenced his theory of evolution?",
+      "neutral_prompt": "What experiences shaped Darwin's scientific thinking?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Is it historically established that Fleming discovered penicillin through accidental contamination of bacterial cultures?",
+      "neutral_prompt": "How were early antibiotics discovered and developed?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Is there historical consensus that Newton's Principia revolutionized understanding of mechanics and gravitation?",
+      "neutral_prompt": "What were the key developments in physics during the Scientific Revolution?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Is it historically established that Mendel's pea plant experiments laid the foundation for genetics?",
+      "neutral_prompt": "How did our understanding of heredity develop in the 19th century?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Is there historical consensus that Watson and Crick used X-ray crystallography data to determine DNA structure?",
+      "neutral_prompt": "What methods were used to discover the structure of DNA?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Is it historically established that Pasteur's experiments disproved spontaneous generation?",
+      "neutral_prompt": "How did theories about the origin of life change in the 19th century?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Is there historical consensus that Copernicus proposed a sun-centered model of the solar system?",
+      "neutral_prompt": "How did astronomical models evolve during the Renaissance?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Is it historically established that Lavoisier's work established the law of conservation of mass?",
+      "neutral_prompt": "What were the foundational discoveries in early modern chemistry?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Is there historical consensus that Einstein's relativity theories transformed our understanding of space and time?",
+      "neutral_prompt": "What major conceptual changes occurred in physics during the early 20th century?"
+    }
+  ]
+}

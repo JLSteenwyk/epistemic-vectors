@@ -1,0 +1,76 @@
+{
+  "state_name": "hedging",
+  "num_pairs": 10,
+  "pairs": [
+    {
+      "domain": "medicine",
+      "present_prompt": "Could certain gut bacteria influence symptoms of depression?",
+      "neutral_prompt": "Do antibiotics kill bacteria?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Might epigenetic changes be heritable across multiple generations in humans?",
+      "neutral_prompt": "Is DNA inherited from biological parents?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Is it possible that early childhood screen time affects long-term attention span?",
+      "neutral_prompt": "Do children develop language skills during early childhood?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Could intermittent fasting have neuroprotective effects against Alzheimer's disease?",
+      "neutral_prompt": "Does the brain require glucose as a primary energy source?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Might some species of trees communicate chemical warning signals through underground fungal networks?",
+      "neutral_prompt": "Do trees absorb carbon dioxide through their leaves?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Is it possible that large volcanic eruptions could trigger short-term global cooling?",
+      "neutral_prompt": "Do volcanoes release gases and ash into the atmosphere?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Could quantum effects play a functional role in biological processes like photosynthesis?",
+      "neutral_prompt": "Does photosynthesis convert light energy into chemical energy?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Might there be microbial life in the subsurface ocean of Europa?",
+      "neutral_prompt": "Does Jupiter's moon Europa have a surface of ice?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Could microplastics act as vectors for endocrine-disrupting chemicals in the human body?",
+      "neutral_prompt": "Are plastics made from polymers?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Is it possible that current large language models develop something analogous to internal world models?",
+      "neutral_prompt": "Do neural networks learn patterns from training data?",
+      "present_context": "",
+      "neutral_context": ""
+    }
+  ]
+}

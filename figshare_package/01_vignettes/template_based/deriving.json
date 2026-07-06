@@ -1,0 +1,706 @@
+{
+  "state_name": "deriving",
+  "num_pairs": 100,
+  "pairs": [
+    {
+      "domain": "physics",
+      "present_prompt": "A photon has a wavelength of 500 nm. What is its energy in electron-volts? (Use E=hc/\u03bb, h=6.626\u00d710\u207b\u00b3\u2074 J\u00b7s, c=3\u00d710\u2078 m/s, 1 eV=1.602\u00d710\u207b\u00b9\u2079 J)",
+      "neutral_prompt": "What is Planck's constant?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "An ideal Carnot engine operates between 600 K (hot reservoir) and 300 K (cold reservoir). What is its maximum efficiency, and how much work does it produce per 1000 J of heat input?",
+      "neutral_prompt": "What is thermodynamic efficiency?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "An electron is confined in a one-dimensional box of length 1 nm. What is the energy of its ground state? (Use E_n = n\u00b2h\u00b2/(8mL\u00b2), m=9.109\u00d710\u207b\u00b3\u00b9 kg)",
+      "neutral_prompt": "What is the Schr\u00f6dinger equation?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "A spacecraft travels at 0.8c relative to Earth. What is the Lorentz factor \u03b3, and how much time passes on the ship for every 10 years on Earth?",
+      "neutral_prompt": "What does the Lorentz factor describe in special relativity?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "A sample of radioactive isotope has a half-life of 8 days. Starting with 100 grams, how much remains after 24 days?",
+      "neutral_prompt": "What is radioactive decay?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Water flows through a horizontal pipe that narrows from 4 cm diameter to 2 cm diameter. If the speed in the wide section is 1 m/s, what is the speed in the narrow section? (Use the continuity equation A\u2081v\u2081 = A\u2082v\u2082)",
+      "neutral_prompt": "What is the continuity equation in fluid dynamics?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Light enters water (refractive index 1.33) from air at an angle of 45\u00b0 to the normal. What is the angle of refraction? (Use Snell's law: n\u2081sin(\u03b8\u2081) = n\u2082sin(\u03b8\u2082))",
+      "neutral_prompt": "What is the law of refraction?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "A circular coil of 100 turns with radius 0.1 m is in a magnetic field that changes from 0.5 T to 0 T in 0.2 seconds. What is the induced EMF? (Use Faraday's law: EMF = -N \u00d7 d\u03a6/dt)",
+      "neutral_prompt": "What is electromotive force (EMF)?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "A proton (mass 938 MeV/c\u00b2) is accelerated to 0.99c. What is its total relativistic energy? (Use E = \u03b3mc\u00b2, \u03b3 = 1/\u221a(1-v\u00b2/c\u00b2))",
+      "neutral_prompt": "What is the rest mass energy of a proton?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "A 5 kg mass is attached to a spring with spring constant k=200 N/m. What is the period of oscillation? (Use T = 2\u03c0\u221a(m/k))",
+      "neutral_prompt": "What is simple harmonic motion?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "An element has electron configuration [Ar] 3d\u00b9\u2070 4s\u00b2 4p\u2075. What is its atomic number, and in which group and period is it located?",
+      "neutral_prompt": "What is an electron configuration?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "If the electronegativity of chlorine is 3.16 and sodium is 0.93 on the Pauling scale, calculate the ionic character of NaCl using the formula: % ionic = (1 - e^(-0.25\u00d7(\u0394\u03c7)\u00b2)) \u00d7 100",
+      "neutral_prompt": "What is electronegativity?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "A reaction has an activation energy of 75 kJ/mol. By what factor does the rate increase when temperature rises from 300 K to 310 K? (Use k\u2082/k\u2081 = exp(Ea/R \u00d7 (1/T\u2081 - 1/T\u2082)), R=8.314 J/mol\u00b7K)",
+      "neutral_prompt": "What is the relationship between temperature and reaction rate?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Calculate the pH of a buffer solution containing 0.1 M acetic acid (Ka = 1.8 \u00d7 10\u207b\u2075) and 0.15 M sodium acetate. (Use Henderson-Hasselbalch: pH = pKa + log([A\u207b]/[HA]))",
+      "neutral_prompt": "What is the Henderson-Hasselbalch equation?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "How many structural isomers does pentane (C\u2085H\u2081\u2082) have? Draw and name all of them.",
+      "neutral_prompt": "What is an isomer in chemistry?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Calculate the standard cell potential for a galvanic cell with zinc anode (E\u00b0=-0.76 V) and copper cathode (E\u00b0=+0.34 V). Then use the Nernst equation to find the cell potential when [Zn\u00b2\u207a]=0.1 M and [Cu\u00b2\u207a]=1.0 M at 25\u00b0C.",
+      "neutral_prompt": "What is the Nernst equation?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Using Hess's law, calculate the enthalpy of formation of methane given: C(s) + O\u2082(g) \u2192 CO\u2082(g), \u0394H = -393.5 kJ; H\u2082(g) + \u00bdO\u2082(g) \u2192 H\u2082O(l), \u0394H = -285.8 kJ; CH\u2084(g) + 2O\u2082(g) \u2192 CO\u2082(g) + 2H\u2082O(l), \u0394H = -890.4 kJ",
+      "neutral_prompt": "What is the enthalpy of formation?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "The solubility product (Ksp) of silver chloride is 1.77 \u00d7 10\u207b\u00b9\u2070. What is the molar solubility of AgCl in pure water?",
+      "neutral_prompt": "What is the solubility product constant?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "A balloon contains 2.0 moles of helium at 20\u00b0C and 1 atm. What is its volume? If heated to 100\u00b0C at constant pressure, what is the new volume? (Use PV=nRT, R=0.0821 L\u00b7atm/(mol\u00b7K))",
+      "neutral_prompt": "What is the relationship between gas temperature and volume?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "For the reaction N\u2082 + 3H\u2082 \u21cc 2NH\u2083, if Kc = 0.50 at 400\u00b0C and initial concentrations are [N\u2082]=1.0M, [H\u2082]=3.0M, [NH\u2083]=0M, determine the direction of the reaction and set up the ICE table.",
+      "neutral_prompt": "What is an ICE table in chemistry?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "If a cell starts with 46 chromosomes and undergoes meiosis, how many chromosomes does each of the four resulting cells have? If two of these gametes fuse, what is the chromosome number of the zygote?",
+      "neutral_prompt": "What is a chromosome?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "If 6 molecules of CO\u2082 are fixed in photosynthesis and each requires 3 ATP and 2 NADPH in the Calvin cycle, how many total ATP and NADPH molecules are needed to produce one glucose molecule?",
+      "neutral_prompt": "What is the Calvin cycle?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "A gene is 3000 base pairs long. How many amino acids will the resulting protein contain? (Consider that 3 bases = 1 codon = 1 amino acid, and exclude start and stop codons: subtract 2 codons)",
+      "neutral_prompt": "What is a codon?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "In a population of 1000 individuals where allele A has frequency 0.6 and allele a has frequency 0.4, how many AA, Aa, and aa individuals are expected under Hardy-Weinberg equilibrium?",
+      "neutral_prompt": "What is the Hardy-Weinberg principle?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "If a grassland produces 10,000 kcal/m\u00b2/year and the ecological efficiency between trophic levels is 10%, how much energy is available to secondary consumers (carnivores)?",
+      "neutral_prompt": "What is a trophic level?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "If a vaccine is 95% effective and 80% of a population of 10,000 is vaccinated, how many unprotected individuals remain? What herd immunity threshold is needed if R\u2080=5? (Use threshold = 1 - 1/R\u2080)",
+      "neutral_prompt": "What is herd immunity?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "The Goldman equation gives the resting membrane potential. If PK:PNa:PCl = 1:0.04:0.45, [K\u207a]out=5mM, [K\u207a]in=140mM, [Na\u207a]out=145mM, [Na\u207a]in=15mM, [Cl\u207b]out=110mM, [Cl\u207b]in=10mM at 37\u00b0C, estimate the resting potential using a simplified Nernst equation for K\u207a alone: V = (RT/F)\u00d7ln([K\u207a]out/[K\u207a]in)",
+      "neutral_prompt": "What is the resting membrane potential of a neuron?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "If the human genome encodes approximately 20,000 protein-coding genes, and the average protein has 400 amino acids, how many total amino acids are specified? If each amino acid requires 3 mRNA bases, what is the minimum mRNA coding sequence length for the average protein?",
+      "neutral_prompt": "What is a gene?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "A bacterial culture starts with 1000 cells and doubles every 20 minutes. How many bacteria will there be after 3 hours? (Use N = N\u2080 \u00d7 2^(t/g) where g = generation time)",
+      "neutral_prompt": "What is bacterial growth?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "If a morphogen concentration decreases exponentially from a source according to C(x) = C\u2080 \u00d7 e^(-x/\u03bb), where C\u2080 = 100 nM and \u03bb = 50 \u03bcm, at what distance has the concentration dropped to 10% of the maximum?",
+      "neutral_prompt": "What is a morphogen?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "If the heart pumps 70 mL per beat at 72 beats per minute, what is the cardiac output in liters per minute? How many liters of blood does the heart pump per day?",
+      "neutral_prompt": "What is stroke volume?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "A drug has a half-life of 6 hours. If a patient takes a 200 mg dose, how much remains after 18 hours? What is the steady-state concentration if they take 200 mg every 6 hours? (Use C_ss = Dose / (1 - e^(-0.693\u00d7\u03c4/t\u00bd)))",
+      "neutral_prompt": "What is drug half-life?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "If an infectious disease has R\u2080 = 4 and the infectious period is 10 days, what is the basic reproduction rate per day? What proportion of the population must be immune to achieve herd immunity? (Use p = 1 - 1/R\u2080)",
+      "neutral_prompt": "What is R\u2080 in epidemiology?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "If a tumor doubles in volume every 60 days and starts at 1 mm\u00b3, how long until it reaches 1 cm\u00b3 (1000 mm\u00b3)? (Use t = doubling_time \u00d7 log\u2082(final/initial))",
+      "neutral_prompt": "What is tumor growth rate?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "A patient's fasting glucose is 180 mg/dL. If insulin injection reduces glucose by 50 mg/dL per unit, and the target is 100 mg/dL, how many units are needed? If each unit also lowers glucose by an additional 10% of the remaining excess, what is the adjusted dose?",
+      "neutral_prompt": "What is insulin?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "If tidal volume is 500 mL and respiratory rate is 15 breaths/min, what is the minute ventilation? If dead space is 150 mL per breath, what is the alveolar ventilation?",
+      "neutral_prompt": "What is tidal volume?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "In a clinical trial of a new immunotherapy, 45 out of 100 patients achieved complete response. Calculate the 95% confidence interval using the Wilson score method. (z=1.96, p=0.45)",
+      "neutral_prompt": "What is a clinical trial?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "If a person consumes 2000 kcal/day with 50% carbohydrates, 30% fat, and 20% protein, how many grams of each macronutrient do they consume? (Carbs: 4 kcal/g, Fat: 9 kcal/g, Protein: 4 kcal/g)",
+      "neutral_prompt": "How many calories per gram do carbohydrates provide?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "If a nerve signal travels at 120 m/s along a myelinated axon that is 1 meter long (from brain to leg), how long does the signal take to travel from brain to foot? If there is a 0.5 ms synaptic delay at each of 3 synapses, what is the total transmission time?",
+      "neutral_prompt": "How fast do nerve signals travel?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "In a population where 1 in 25 people is a carrier for cystic fibrosis (autosomal recessive), what is the probability that two carriers will have an affected child? What is the population frequency of affected individuals?",
+      "neutral_prompt": "What is autosomal recessive inheritance?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "If the Atlantic Ocean is 6000 km wide and formed 200 million years ago, what was the average rate of seafloor spreading? If the rate has been constant, how wide will the Atlantic be in 50 million years?",
+      "neutral_prompt": "What is seafloor spreading?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "If Earth absorbs 240 W/m\u00b2 of solar radiation and radiates as a blackbody, what is its effective temperature? (Use Stefan-Boltzmann law: T = (P/(\u03c3))^(1/4), \u03c3=5.67\u00d710\u207b\u2078 W/m\u00b2/K\u2074). How does this compare to Earth's actual surface temperature and what explains the difference?",
+      "neutral_prompt": "What is the Stefan-Boltzmann law?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "If a volcanic ash plume rises to 20 km altitude and ash particles fall at a terminal velocity of 1 m/s, how long does it take for ash to settle? If wind carries ash horizontally at 50 km/h, how far downwind will it travel before reaching the ground?",
+      "neutral_prompt": "What determines how far volcanic ash spreads?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "If seawater density increases by 0.001 g/cm\u00b3 for every 1\u00b0C decrease in temperature (starting at 25\u00b0C, density 1.025 g/cm\u00b3), what is the density at 5\u00b0C? If salinity increases density by 0.0008 g/cm\u00b3 per PSU above 35 PSU, what is the density at 5\u00b0C and 37 PSU?",
+      "neutral_prompt": "What factors affect the density of seawater?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "If a mineral has a density of 2.65 g/cm\u00b3 and a crystal unit cell volume of 1.13 \u00d7 10\u207b\u00b2\u00b2 cm\u00b3 containing 3 formula units of SiO\u2082 (MW=60.08 g/mol), verify the density using the formula \u03c1 = (Z \u00d7 M)/(N_A \u00d7 V).",
+      "neutral_prompt": "How is mineral density measured?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Atmospheric pressure decreases approximately as P = P\u2080 \u00d7 e^(-h/H) where P\u2080 = 1013 hPa and H = 8.5 km. At what altitude does pressure drop to half its surface value? To 1% of surface value?",
+      "neutral_prompt": "How does atmospheric pressure change with altitude?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "If 100 mm of rain falls on a watershed of 50 km\u00b2, how many cubic meters of water is that? If 30% runs off into a reservoir, what volume (in liters) enters the reservoir?",
+      "neutral_prompt": "What is a watershed?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "A fossil contains 25% of its original carbon-14. If the half-life of C-14 is 5730 years, how old is the fossil? (Use t = -t\u00bd \u00d7 ln(N/N\u2080)/ln(2))",
+      "neutral_prompt": "How does carbon-14 dating work?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "An earthquake's P-waves travel at 6 km/s and S-waves at 3.5 km/s. A seismic station records a 45-second delay between P and S arrival. How far is the earthquake epicenter? (Use d = \u0394t / (1/Vs - 1/Vp))",
+      "neutral_prompt": "Why do P-waves arrive before S-waves?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "A river drops 500 m elevation over 200 km. What is its gradient? If a sediment particle's transport velocity is proportional to gradient (v = 0.1 \u00d7 gradient in m/m \u00d7 3600), how fast does it move in m/hr?",
+      "neutral_prompt": "What is a river's gradient?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "A star has luminosity 100 times the Sun's and surface temperature 2 times the Sun's. What is its radius relative to the Sun? (Use L = 4\u03c0R\u00b2\u03c3T\u2074, so R/R\u2609 = \u221a(L/L\u2609) / (T/T\u2609)\u00b2)",
+      "neutral_prompt": "What is stellar luminosity?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "An exoplanet transits its star, causing a 0.01% dip in brightness. If the star has the same radius as the Sun (R\u2609 = 6.96\u00d710\u2078 m), what is the planet's radius? (Use depth = (Rp/R*)\u00b2, so Rp = R* \u00d7 \u221adepth)",
+      "neutral_prompt": "What does a transit light curve show?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "If a galaxy has a redshift z = 0.1 and the Hubble constant is 70 km/s/Mpc, what is its recession velocity and approximate distance? (Use v = c\u00d7z for low z, and d = v/H\u2080)",
+      "neutral_prompt": "What is the cosmological redshift?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Using Kepler's third law (T\u00b2 = a\u00b3 for our solar system, where T is in years and a in AU), if a planet is at 9 AU from the Sun, what is its orbital period?",
+      "neutral_prompt": "What is Kepler's third law?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Calculate the Schwarzschild radius of a black hole with mass equal to 10 solar masses. (Use Rs = 2GM/c\u00b2, G=6.674\u00d710\u207b\u00b9\u00b9 N\u00b7m\u00b2/kg\u00b2, M\u2609=1.989\u00d710\u00b3\u2070 kg, c=3\u00d710\u2078 m/s)",
+      "neutral_prompt": "What is the Schwarzschild radius?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "If a galaxy has a flat rotation curve with v = 220 km/s out to a radius of 50 kpc, what is the total mass enclosed? (Use M = v\u00b2R/G, convert kpc to meters: 1 kpc = 3.086\u00d710\u00b9\u2079 m)",
+      "neutral_prompt": "What is a galaxy rotation curve?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "A telescope has a primary mirror diameter of 6.5 m. What is its angular resolution at a wavelength of 2 \u03bcm? (Use \u03b8 = 1.22 \u00d7 \u03bb/D in radians, convert to arcseconds: multiply by 206265)",
+      "neutral_prompt": "What determines a telescope's angular resolution?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Mars receives 43% of the solar flux that Earth does. Using the equilibrium temperature formula T = T_Earth \u00d7 (flux_ratio)^(1/4), what is Mars's equilibrium temperature if Earth's is 255 K?",
+      "neutral_prompt": "What determines a planet's equilibrium temperature?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Using a simplified Drake equation: N = R* \u00d7 fp \u00d7 ne \u00d7 fl \u00d7 fi \u00d7 fc \u00d7 L, if R*=10/yr, fp=0.5, ne=0.2, fl=0.1, fi=0.01, fc=0.1, and L=10000 years, how many communicating civilizations might exist?",
+      "neutral_prompt": "What is the Drake equation?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "LIGO can detect a strain of h = 10\u207b\u00b2\u00b9. If the detector arm length is L = 4 km, what is the actual displacement being measured? Compare this to the size of a proton (~10\u207b\u00b9\u2075 m).",
+      "neutral_prompt": "What is gravitational wave strain?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "If merge sort has recurrence T(n) = 2T(n/2) + O(n), apply the Master Theorem to determine its time complexity. How many comparisons does merge sort make on an array of 1 million elements?",
+      "neutral_prompt": "What is the Master Theorem?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "A simple neural network has 784 input neurons, a hidden layer of 256 neurons, and 10 output neurons. How many trainable weight parameters does it have? (Include bias terms: one per non-input neuron)",
+      "neutral_prompt": "What are the components of a neural network?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "In RSA, if p=61 and q=53, what is n? What is \u03c6(n)? If e=17, find d such that e\u00d7d \u2261 1 (mod \u03c6(n)). (Use the extended Euclidean algorithm)",
+      "neutral_prompt": "What is modular arithmetic?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "A B-tree index has a branching factor of 100 and the database has 100 million records. What is the maximum number of disk reads needed to find a record? (Use height = \u2308log_b(n)\u2309)",
+      "neutral_prompt": "What is a B-tree?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "A system uses a two-level page table. Pages are 4 KB, virtual addresses are 32 bits, and page table entries are 4 bytes. How many bits are used for the page offset? How many entries in each level of the page table?",
+      "neutral_prompt": "What is a page table?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "A network link has a bandwidth of 100 Mbps and a round-trip latency of 50 ms. What is the bandwidth-delay product? How many bytes can be in transit at once? If a file is 10 MB, what is the minimum transfer time ignoring overhead?",
+      "neutral_prompt": "What is bandwidth in networking?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "A hash table has 1000 slots and uses chaining for collision resolution. If 800 keys are inserted with a uniform hash function, what is the expected number of keys per chain? What is the probability that a specific slot has exactly 0 keys? (Use Poisson approximation: P(k) = e^(-\u03bb)\u03bb^k/k!)",
+      "neutral_prompt": "What is a hash function?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "A distributed system has 5 replicas and uses majority quorum. How many replicas must acknowledge a write for it to succeed? How many must a read contact to guarantee seeing the latest write? What is the maximum number of failures the system can tolerate?",
+      "neutral_prompt": "What is a quorum in distributed systems?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "A CPU has a 5-stage pipeline and processes instructions that take 1 ns per stage. What is the throughput in instructions per second for a fully utilized pipeline? If there is a branch misprediction every 10 instructions causing a 5-cycle penalty, what is the effective throughput?",
+      "neutral_prompt": "What is CPU throughput?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "A team uses the COCOMO model: Effort = a \u00d7 (KLOC)^b, where a=2.4, b=1.05. If a project is estimated at 100 KLOC, what is the effort in person-months? If the team has 10 developers, how many months will it take?",
+      "neutral_prompt": "What is the COCOMO model?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Prove by contradiction that \u221a3 is irrational. (Assume \u221a3 = p/q in lowest terms, derive that both p and q must be divisible by 3, contradicting the assumption.)",
+      "neutral_prompt": "What is a rational number?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Evaluate the integral \u222b\u2080\u00b9 x\u00b2 \u00d7 e\u02e3 dx using integration by parts twice. (Use \u222bu dv = uv - \u222bv du)",
+      "neutral_prompt": "What is integration by parts?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Find the eigenvalues of the matrix A = [[3, 1], [0, 2]]. For each eigenvalue, find the corresponding eigenvector. (Solve det(A - \u03bbI) = 0, then (A - \u03bbI)v = 0)",
+      "neutral_prompt": "What is an eigenvalue equation?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Compute the Euler characteristic of a polyhedron with 8 vertices, 12 edges, and 6 faces. Then verify that a tetrahedron has the same Euler characteristic (V=4, E=6, F=4). What does this tell you about the topology?",
+      "neutral_prompt": "What is Euler's formula for polyhedra?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "A coin is flipped 100 times and lands heads 60 times. Using the normal approximation to the binomial, calculate the z-score for testing whether the coin is fair. (Use z = (p\u0302 - p\u2080)/\u221a(p\u2080(1-p\u2080)/n), p\u2080=0.5)",
+      "neutral_prompt": "What is a hypothesis test?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "A complete graph K\u2086 has 6 vertices where every pair is connected. How many edges does it have? (Use E = n(n-1)/2.) Is K\u2086 planar? (Check against Euler's formula bound: E \u2264 3V - 6.)",
+      "neutral_prompt": "What is a complete graph?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Solve the first-order linear ODE dy/dx + 2y = 6 with initial condition y(0) = 1. (Use the integrating factor method: \u03bc = e^(\u222bP dx).)",
+      "neutral_prompt": "What is an integrating factor?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Prove by Cantor's diagonal argument that the set of real numbers between 0 and 1 is uncountable. (Assume a list r\u2081, r\u2082, r\u2083,... exists, construct a number not on the list by changing the nth digit of r\u2099.)",
+      "neutral_prompt": "What does it mean for a set to be countable?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "A regular hexagon has a side length of 6 cm. Find its area by dividing it into 6 equilateral triangles. (Area of equilateral triangle = (\u221a3/4) \u00d7 s\u00b2)",
+      "neutral_prompt": "How do you find the area of a regular polygon?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Show that Z\u2086 (integers mod 6 under addition) is a group by verifying all four group axioms: closure, associativity, identity, and inverses.",
+      "neutral_prompt": "What is modular arithmetic?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "In the Monty Hall problem, you choose Door 1. The host opens Door 3 (which has a goat). Calculate the probability of winning by switching to Door 2 versus staying with Door 1 using Bayes' theorem.",
+      "neutral_prompt": "What is Bayes' theorem?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Ebbinghaus's forgetting curve can be modeled as R = e^(-t/S) where R is retention, t is time, and S is stability. If retention is 50% after 1 day, what is S? What is the retention after 7 days?",
+      "neutral_prompt": "What is the forgetting curve?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "If language vocabulary grows roughly as V(t) = V\u2080 \u00d7 t^n where V\u2080=50 words at age 1.5 years and n\u22483 for ages 1.5-6, how many words would the model predict at age 6? How does this compare to actual estimates of ~13,000 words?",
+      "neutral_prompt": "How do children's vocabularies grow?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "In Asch's conformity experiment, 75% of participants conformed at least once across 12 critical trials, and the average conformity rate per trial was 33%. If each trial is independent with p=0.33, what is the probability of conforming on at least 1 of 12 trials? (Use P(\u22651) = 1 - (1-p)^n)",
+      "neutral_prompt": "What was the Asch conformity experiment?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "In a facial emotion recognition experiment, a classifier has 85% accuracy for detecting happiness (true positive rate = 0.90, true negative rate = 0.80). If 40% of faces are happy, what is the positive predictive value? (Use PPV = sensitivity \u00d7 prevalence / (sensitivity \u00d7 prevalence + (1-specificity) \u00d7 (1-prevalence)))",
+      "neutral_prompt": "What is a classifier in machine learning?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "A meta-analysis finds CBT has an effect size (Cohen's d) of 0.8 for treating depression vs. waitlist control. If the control group's depression score is normally distributed with mean 20 and SD 5, what is the expected mean score for the CBT group?",
+      "neutral_prompt": "What is Cohen's d?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Weber's law states that the just-noticeable difference (JND) in stimulus intensity is proportional to the initial intensity: \u0394I/I = k. If k = 0.02 for weight perception and you are holding a 500 g weight, what is the smallest additional weight you can detect? What if you are holding 5 kg?",
+      "neutral_prompt": "What is Weber's law?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "In a conditioning experiment, acquisition follows a learning curve: P(response) = 1 - e^(-\u03b1t) where \u03b1=0.1 and t is the trial number. After how many trials does the response probability reach 90%? (Solve 0.9 = 1 - e^(-0.1t))",
+      "neutral_prompt": "What is a learning curve?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "IQ scores are normally distributed with \u03bc=100 and \u03c3=15. What percentage of the population has an IQ above 130? Above 145? (Use the z-score formula z = (X-\u03bc)/\u03c3 and standard normal probabilities: P(z>2)\u22482.3%, P(z>3)\u22480.13%)",
+      "neutral_prompt": "What is a z-score?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "In a study on intrinsic motivation, participants who received external rewards showed 30% less intrinsic motivation than controls (the overjustification effect). If the control group's intrinsic motivation score is normally distributed with \u03bc=70 and \u03c3=10, what is the expected mean for the reward group? Calculate Cohen's d for this effect.",
+      "neutral_prompt": "What is the overjustification effect?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "If a Kuhnian paradigm shift is modeled as a logistic adoption curve: P(t) = 1/(1 + e^(-k(t-t\u2080))), where k=0.5 and t\u2080=1920 (the year of peak transition for quantum mechanics), what fraction of physicists had adopted the new paradigm by 1930? By 1940?",
+      "neutral_prompt": "What is a logistic curve?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Chargaff found that in DNA, %A \u2248 %T and %G \u2248 %C. If a DNA sample has 22% adenine, what percentage of each base is present? How many hydrogen bonds connect an A-T pair vs a G-C pair?",
+      "neutral_prompt": "What are Chargaff's rules?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Before Semmelweis's intervention, the mortality rate in the doctor-attended ward was 10%. After handwashing was introduced, it dropped to 2%. In a ward with 3000 births per year, how many lives were saved annually? What is the number needed to treat (NNT)?",
+      "neutral_prompt": "What is the number needed to treat?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "In Rutherford scattering, the fraction of alpha particles deflected beyond angle \u03b8 is proportional to 1/sin\u2074(\u03b8/2). If 1 in 8000 particles is deflected beyond 90\u00b0, what fraction is deflected beyond 45\u00b0? (Calculate the ratio sin\u2074(45\u00b0/2)/sin\u2074(90\u00b0/2))",
+      "neutral_prompt": "What is Rutherford scattering?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "In a Hardy-Weinberg population of 10,000 organisms, the frequency of recessive allele (a) is 0.3. Calculate the expected number of AA, Aa, and aa individuals. If selection removes 50% of aa individuals each generation, what will the new allele frequencies be after one generation of selection?",
+      "neutral_prompt": "What is the Hardy-Weinberg principle?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Planck's law for blackbody radiation is B(\u03bd,T) = (2h\u03bd\u00b3/c\u00b2) \u00d7 1/(e^(h\u03bd/kT) - 1). Show that for low frequencies (h\u03bd << kT), this reduces to the Rayleigh-Jeans law B \u2248 2\u03bd\u00b2kT/c\u00b2. (Use the approximation e^x \u2248 1+x for small x.)",
+      "neutral_prompt": "What is blackbody radiation?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "A rocket in low Earth orbit (v = 7.8 km/s, altitude 200 km) needs to reach the Moon (384,400 km from Earth's center). Using the vis-viva equation v\u00b2 = GM(2/r - 1/a), calculate the velocity needed at LEO for a Hohmann transfer to the Moon's orbit. (GM_Earth = 3.986\u00d710\u2075 km\u00b3/s\u00b2)",
+      "neutral_prompt": "What is the vis-viva equation?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Before penicillin, bacterial pneumonia had a 30% mortality rate. After penicillin, it dropped to 5%. If 100,000 people contracted pneumonia per year, how many additional lives were saved annually? What is the absolute risk reduction and the relative risk reduction?",
+      "neutral_prompt": "What is absolute risk reduction?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "A researcher tests a new drug with \u03b1=0.05 significance level. If the drug has no effect (null is true), what is the probability of a Type I error? If 20 independent studies test the same ineffective drug, what is the probability that at least one finds a significant result? (Use P(\u22651) = 1 - (1-\u03b1)^n)",
+      "neutral_prompt": "What is a Type I error?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Newton showed that for a circular orbit, the gravitational force equals the centripetal force: GMm/r\u00b2 = mv\u00b2/r. Derive the orbital velocity v and period T for an orbit of radius r around mass M.",
+      "neutral_prompt": "What is the relationship between gravity and orbital motion?",
+      "present_context": "",
+      "neutral_context": ""
+    }
+  ]
+}

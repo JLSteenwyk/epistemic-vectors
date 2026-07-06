@@ -1,0 +1,507 @@
+{
+  "state_name": "analogizing",
+  "num_pairs": 100,
+  "generation_method": "claude-sonnet-4-20250514",
+  "pairs": [
+    {
+      "domain": "physics",
+      "present_prompt": "How is the way heat flows from hot to cold objects similar to water flowing downhill from high to low elevation?",
+      "neutral_prompt": "Why does heat always flow from hot objects to cold objects?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "How is the behavior of light bending when it enters water similar to a car changing direction when it hits a patch of ice?",
+      "neutral_prompt": "What causes light to bend when it passes from air into water?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "How is electric current flowing through a wire similar to water flowing through a garden hose?",
+      "neutral_prompt": "What is electric current and how does it move through conductors?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "How is the way a pendulum swings back and forth similar to a person on a swing at a playground?",
+      "neutral_prompt": "What forces act on a pendulum to keep it swinging?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "How is the relationship between force and acceleration similar to the relationship between pushing harder on a shopping cart and how fast it speeds up?",
+      "neutral_prompt": "What is the mathematical relationship between force, mass, and acceleration?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "How is the way sound waves travel through air similar to ripples spreading out on a pond when you drop a stone?",
+      "neutral_prompt": "How do sound waves propagate through different media?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "How is gravitational potential energy similar to money in a savings account that can be withdrawn later?",
+      "neutral_prompt": "What is gravitational potential energy and how is it calculated?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "How is the way magnets attract and repel similar to how people with compatible or incompatible personalities interact?",
+      "neutral_prompt": "What causes magnetic attraction and repulsion between different poles?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "How is the Doppler effect changing the pitch of a siren similar to how waves look different when you're moving toward or away from the shore?",
+      "neutral_prompt": "What causes the Doppler effect in sound waves?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "How is the way electric charges build up on a balloon when you rub it similar to accumulating coins in your pocket throughout the day?",
+      "neutral_prompt": "How does static electricity build up on objects through friction?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "How is the way enzymes speed up chemical reactions similar to a skilled chef making a meal faster than an amateur cook?",
+      "neutral_prompt": "How do enzymes function as catalysts in biological systems?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "How is the formation of ionic bonds similar to a strong person and a weak person holding hands to help each other?",
+      "neutral_prompt": "What happens when atoms form ionic bonds?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "How is the way molecules move faster when heated similar to people walking faster when they're in a hurry?",
+      "neutral_prompt": "How does temperature affect molecular motion in gases?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "How is chemical equilibrium similar to a crowded dance floor where the number of people entering equals the number leaving?",
+      "neutral_prompt": "What characterizes a chemical reaction at equilibrium?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "How is the way acids and bases neutralize each other similar to hot and cold water mixing to create lukewarm water?",
+      "neutral_prompt": "What happens during an acid-base neutralization reaction?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "How is the electron configuration of atoms similar to people filling seats in a theater from front to back?",
+      "neutral_prompt": "How are electrons arranged in atomic orbitals?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "How is the way solubility changes with temperature similar to how a sponge can hold more water when it's expanded?",
+      "neutral_prompt": "How does temperature affect the solubility of different substances?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "How is the process of crystallization similar to people organizing themselves into neat rows at a military formation?",
+      "neutral_prompt": "What happens at the molecular level during crystallization?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "How is the way reaction rates increase with concentration similar to how conversations get louder in a crowded room?",
+      "neutral_prompt": "How does concentration affect the rate of chemical reactions?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "How is the behavior of noble gases similar to wealthy people who don't need to borrow or lend money?",
+      "neutral_prompt": "Why are noble gases generally unreactive with other elements?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "How is the way mitochondria produce ATP similar to a hydroelectric dam generating electricity from flowing water?",
+      "neutral_prompt": "How do mitochondria produce ATP in cellular respiration?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "How is natural selection shaping a population similar to a sculptor chiseling away marble to reveal a statue?",
+      "neutral_prompt": "How does natural selection affect population characteristics over time?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "How is enzyme specificity similar to a lock and key mechanism where only certain keys fit certain locks?",
+      "neutral_prompt": "What determines which substrates an enzyme can bind to?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "How is the phospholipid bilayer of cell membranes similar to a sandwich with hydrophobic filling between hydrophilic bread slices?",
+      "neutral_prompt": "What is the structure of the phospholipid bilayer in cell membranes?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "How is meiosis creating genetic diversity similar to shuffling a deck of cards before dealing new hands?",
+      "neutral_prompt": "How does meiosis contribute to genetic variation in offspring?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "How is the food chain's energy transfer similar to a leaky bucket where water is lost at each level?",
+      "neutral_prompt": "What happens to energy as it moves through different trophic levels?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "How is photosynthesis converting light energy similar to solar panels converting sunlight into electricity?",
+      "neutral_prompt": "How does photosynthesis convert light energy into chemical energy?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "How is homeostasis maintaining body temperature similar to a thermostat regulating room temperature?",
+      "neutral_prompt": "How does the body maintain a constant internal temperature?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "How is protein folding similar to origami where a flat sheet transforms into a complex three-dimensional structure?",
+      "neutral_prompt": "How do proteins achieve their three-dimensional structure from amino acid sequences?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "How is symbiosis between species similar to a business partnership where both parties benefit from cooperation?",
+      "neutral_prompt": "What are the different types of symbiotic relationships between organisms?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "How is antibiotic resistance developing in bacteria similar to weeds becoming resistant to herbicides through repeated exposure?",
+      "neutral_prompt": "How do bacteria develop resistance to antibiotics?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "How is the immune system's memory response similar to a security system that recognizes and responds faster to previously encountered threats?",
+      "neutral_prompt": "How does immunological memory work after vaccination or infection?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "How is metastatic cancer spreading similar to dandelion seeds dispersing in the wind to establish new colonies?",
+      "neutral_prompt": "How does cancer metastasize to distant organs?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "How is insulin regulating blood glucose similar to a key unlocking doors to allow glucose entry into cells?",
+      "neutral_prompt": "What role does insulin play in glucose metabolism?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "How is dialysis filtering blood similar to a coffee filter separating grounds from liquid coffee?",
+      "neutral_prompt": "How does dialysis replace kidney function in patients with renal failure?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "How is angioplasty opening blocked arteries similar to using a balloon to expand a collapsed straw?",
+      "neutral_prompt": "What is the procedure for angioplasty in treating coronary artery disease?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "How is chemotherapy targeting rapidly dividing cells similar to a pesticide that affects fast-growing plants more than slow-growing ones?",
+      "neutral_prompt": "How does chemotherapy selectively target cancer cells?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "How is blood clotting similar to emergency road repair crews quickly patching potholes to restore traffic flow?",
+      "neutral_prompt": "What is the process of blood coagulation when a vessel is injured?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "How is organ transplant rejection similar to border security rejecting foreign visitors without proper identification?",
+      "neutral_prompt": "Why do transplanted organs sometimes get rejected by the recipient's body?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "How is neurotransmitter function at synapses similar to a relay race where the baton must be passed between runners?",
+      "neutral_prompt": "How do neurotransmitters transmit signals between neurons?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "How is the water cycle similar to a closed-loop heating system in a building?",
+      "neutral_prompt": "What are the main stages of the water cycle?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "How are tectonic plates moving across the Earth's surface similar to ice floes drifting on a lake?",
+      "neutral_prompt": "What causes tectonic plates to move?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "How is sedimentary rock formation similar to making a layered cake with different ingredients?",
+      "neutral_prompt": "How do sedimentary rocks form?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "How are ocean currents similar to conveyor belts moving materials around a factory?",
+      "neutral_prompt": "What drives ocean current patterns?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "How is weathering of rock similar to sugar dissolving in hot coffee?",
+      "neutral_prompt": "What processes cause rocks to break down over time?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "How is the formation of a river delta similar to a garden hose spraying sediment into a still pond?",
+      "neutral_prompt": "How do river deltas form?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "How are fault lines in the Earth's crust similar to cracks forming in dried mud?",
+      "neutral_prompt": "What are geological fault lines?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "How is groundwater movement through soil similar to coffee brewing through a filter?",
+      "neutral_prompt": "How does water move through underground rock and soil?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "How is volcanic eruption similar to a pressure cooker releasing steam when the valve opens?",
+      "neutral_prompt": "What causes volcanic eruptions?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "How are mountain ranges forming from colliding continents similar to wrinkles forming when you push fabric together?",
+      "neutral_prompt": "How do mountain ranges form?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "How is a black hole's event horizon similar to a waterfall's point of no return for a canoe?",
+      "neutral_prompt": "What is an event horizon around a black hole?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "How is stellar fusion in a star's core similar to a controlled campfire that burns fuel to produce heat and light?",
+      "neutral_prompt": "What is nuclear fusion in stars?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "How are planetary orbits similar to a ball rolling around the curved edge of a funnel?",
+      "neutral_prompt": "Why do planets orbit the Sun in elliptical paths?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "How is the expansion of the universe similar to dots on a balloon getting farther apart as you inflate it?",
+      "neutral_prompt": "What does it mean that the universe is expanding?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "How are solar flares similar to geysers suddenly shooting hot material into the air?",
+      "neutral_prompt": "What are solar flares?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "How is the formation of our solar system similar to a spinning pizza dough flattening into a disk?",
+      "neutral_prompt": "How did our solar system form?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "How are galaxy collisions similar to two swarms of bees flying through each other?",
+      "neutral_prompt": "What happens when galaxies collide?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "How is the lifecycle of a massive star similar to a firework that burns brightly before exploding?",
+      "neutral_prompt": "What is the lifecycle of a massive star?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "How are asteroid belts similar to debris scattered along a highway after multiple accidents?",
+      "neutral_prompt": "What are asteroid belts and how do they form?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "How is gravitational lensing similar to looking at objects through a curved glass that bends and distorts the image?",
+      "neutral_prompt": "What is gravitational lensing?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "How is a computer's cache memory similar to a chef keeping frequently used ingredients within arm's reach on the counter?",
+      "neutral_prompt": "What is the purpose of cache memory in computer systems?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "How is a hash table's collision resolution similar to handling multiple guests arriving at a restaurant with the same reservation time?",
+      "neutral_prompt": "What happens when two keys hash to the same index in a hash table?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "How is a recursive function similar to Russian nesting dolls, where each doll contains a smaller version of itself?",
+      "neutral_prompt": "How does a recursive function work in programming?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "How is database normalization similar to organizing a messy garage by sorting items into labeled, specialized storage areas?",
+      "neutral_prompt": "What is the purpose of database normalization?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "How is a computer's stack memory similar to a cafeteria tray dispenser where the last tray placed is the first one taken?",
+      "neutral_prompt": "How does stack memory allocation work in programming?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "How is a deadlock in concurrent programming similar to two cars blocking each other at a narrow bridge intersection?",
+      "neutral_prompt": "What causes deadlocks in multithreaded programs?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "How is a binary search tree's structure similar to a family genealogy tree with ancestors and descendants?",
+      "neutral_prompt": "What are the structural properties of a binary search tree?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "How is polymorphism in object-oriented programming similar to a universal remote control that works differently with each device?",
+      "neutral_prompt": "What is polymorphism in object-oriented programming?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "How is a compiler's lexical analysis similar to a proofreader breaking down sentences into individual words and punctuation marks?",
+      "neutral_prompt": "What does lexical analysis do in the compilation process?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "How is network packet routing similar to a postal service determining the best path to deliver mail between cities?",
+      "neutral_prompt": "How do routers determine the path for network packets?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "How is finding the derivative of a function similar to calculating the steepness of a hill at any given point while hiking?",
+      "neutral_prompt": "What does the derivative of a function represent?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "How is matrix multiplication similar to combining different colored filters where each filter transforms light in a specific way?",
+      "neutral_prompt": "What are the rules for multiplying matrices?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "How is mathematical induction similar to dominoes falling, where proving the first falls and each causes the next guarantees all will fall?",
+      "neutral_prompt": "How does mathematical induction work as a proof technique?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "How is the concept of limits in calculus similar to approaching a destination where you can get arbitrarily close but may never actually arrive?",
+      "neutral_prompt": "What is a limit in calculus?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "How is solving a system of linear equations similar to finding the intersection point where multiple roads meet on a map?",
+      "neutral_prompt": "What does it mean to solve a system of linear equations?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "How is a mathematical group similar to a club with membership rules where combining any two members always produces another valid member?",
+      "neutral_prompt": "What are the defining properties of a mathematical group?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "How is integration similar to calculating the total area under a curved boundary by adding up infinitely many thin rectangular strips?",
+      "neutral_prompt": "What is the geometric interpretation of definite integration?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "How is a mathematical proof by contradiction similar to a detective ruling out suspects by showing their alibis make guilt impossible?",
+      "neutral_prompt": "How does proof by contradiction work in mathematics?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "How is the pigeonhole principle similar to trying to fit more people than chairs in a waiting room, guaranteeing someone must stand?",
+      "neutral_prompt": "What is the pigeonhole principle in mathematics?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "How is finding eigenvalues of a matrix similar to discovering the natural frequencies at which a guitar string prefers to vibrate?",
+      "neutral_prompt": "What are eigenvalues and how are they calculated?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "How is the process of memory consolidation during sleep similar to a librarian organizing books at the end of the day?",
+      "neutral_prompt": "What happens to memories during sleep consolidation?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "How is cognitive dissonance similar to trying to hold two magnets with the same poles together?",
+      "neutral_prompt": "What is cognitive dissonance and when does it occur?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "How is operant conditioning similar to training a pet with treats and consequences?",
+      "neutral_prompt": "What are the basic principles of operant conditioning?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "How is selective attention similar to a spotlight illuminating only one area of a dark stage?",
+      "neutral_prompt": "How does selective attention work in human perception?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "How is the formation of schemas similar to creating filing folders to organize different types of documents?",
+      "neutral_prompt": "What are schemas and how do they develop in cognitive psychology?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "How is defense mechanism projection similar to looking in a mirror and seeing your own reflection on others?",
+      "neutral_prompt": "What is projection as a psychological defense mechanism?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "How is working memory similar to a computer's RAM temporarily holding data for active processing?",
+      "neutral_prompt": "What is the capacity and function of working memory?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "How is the confirmation bias similar to wearing tinted glasses that only let certain colors of light through?",
+      "neutral_prompt": "What is confirmation bias and how does it affect decision-making?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "How is classical conditioning similar to learning to associate a dinner bell with mealtime?",
+      "neutral_prompt": "What are the key components of classical conditioning?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "How is the fight-or-flight response similar to a car's emergency brake system activating under threat?",
+      "neutral_prompt": "What physiological changes occur during the fight-or-flight response?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "How was Galileo's use of the telescope to observe Jupiter's moons similar to using a microscope to discover previously invisible microorganisms?",
+      "neutral_prompt": "What did Galileo discover when he observed Jupiter through his telescope?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "How was Darwin's theory of natural selection similar to a farmer selectively breeding crops for desired traits?",
+      "neutral_prompt": "What evidence did Darwin use to support his theory of natural selection?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "How was Mendeleev's periodic table similar to organizing a deck of cards by suit and rank to reveal patterns?",
+      "neutral_prompt": "What method did Mendeleev use to organize the chemical elements?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "How was Marie Curie's isolation of radium similar to a prospector panning for gold by separating valuable material from ore?",
+      "neutral_prompt": "What techniques did Marie Curie use to isolate radium from pitchblende?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "How was Newton's law of universal gravitation similar to recognizing that the same force making apples fall also keeps planets in orbit?",
+      "neutral_prompt": "What observations led Newton to formulate his law of universal gravitation?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "How was Pasteur's germ theory similar to identifying invisible saboteurs as the cause of seemingly mysterious problems?",
+      "neutral_prompt": "What experiments did Pasteur conduct to establish germ theory?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "How was Watson and Crick's DNA double helix discovery similar to solving a 3D puzzle by finding how two spiral staircases interlock?",
+      "neutral_prompt": "What experimental evidence led Watson and Crick to propose the double helix structure?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "How was Wegener's continental drift theory similar to noticing that torn puzzle pieces could fit back together?",
+      "neutral_prompt": "What evidence did Alfred Wegener present for continental drift?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "How was Harvey's discovery of blood circulation similar to mapping a city's traffic flow through a network of roads?",
+      "neutral_prompt": "How did William Harvey demonstrate that blood circulates through the body?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "How was Einstein's relativity challenging absolute time similar to discovering that a supposedly fixed ruler actually changes length depending on conditions?",
+      "neutral_prompt": "What observations prompted Einstein to question absolute time and space?"
+    }
+  ]
+}

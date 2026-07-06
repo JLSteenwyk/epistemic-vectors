@@ -1,0 +1,507 @@
+{
+  "state_name": "deriving",
+  "num_pairs": 100,
+  "generation_method": "claude-sonnet-4-20250514",
+  "pairs": [
+    {
+      "domain": "physics",
+      "present_prompt": "A 2 kg object is moving at 10 m/s and collides elastically with a 3 kg object at rest. What is the velocity of the 2 kg object after the collision?",
+      "neutral_prompt": "What is an elastic collision?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "A pendulum has a length of 2.5 meters. What is its period of oscillation on Earth where g = 9.8 m/s\u00b2?",
+      "neutral_prompt": "What is a pendulum?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "A spring with spring constant k = 200 N/m is compressed by 0.15 m. If released, what is the maximum velocity of a 0.5 kg mass attached to it?",
+      "neutral_prompt": "What is Hooke's law?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Light travels from air (n=1.0) into glass (n=1.5) at an incident angle of 30\u00b0. What is the angle of refraction?",
+      "neutral_prompt": "What is the refractive index?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "A charged particle with charge +2e moves through a magnetic field of 0.5 T at velocity 10\u2076 m/s perpendicular to the field. What is the magnetic force on the particle?",
+      "neutral_prompt": "What is magnetic force?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "A projectile is launched at 45\u00b0 with initial velocity 20 m/s. What is its maximum height and range? (Use g = 10 m/s\u00b2)",
+      "neutral_prompt": "What is projectile motion?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "A parallel plate capacitor has plates separated by 2 mm with area 0.01 m\u00b2 in vacuum. What voltage is needed to store 5\u00d710\u207b\u2079 C of charge?",
+      "neutral_prompt": "What is a capacitor?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "A wire carries 3 A of current and has resistance 8 \u03a9. What is the power dissipated and the voltage across the wire?",
+      "neutral_prompt": "What is electrical resistance?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Two point charges of +4 \u03bcC and -2 \u03bcC are separated by 0.3 m. What is the electric force between them? (k = 9\u00d710\u2079 N\u00b7m\u00b2/C\u00b2)",
+      "neutral_prompt": "What is Coulomb's law?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "A sound wave has frequency 440 Hz and travels through air at 343 m/s. What is its wavelength, and what note does this frequency represent?",
+      "neutral_prompt": "What is frequency?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "How many grams of CO\u2082 are produced when 25.0 g of C\u2082H\u2086 undergoes complete combustion? (Atomic masses: C=12, H=1, O=16)",
+      "neutral_prompt": "What is combustion?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "A solution contains 15.0 g of NaCl dissolved in 250 mL of water. What is the molarity of this solution? (Molar mass of NaCl = 58.5 g/mol)",
+      "neutral_prompt": "What is molarity?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "At STP, how many molecules are present in 5.6 L of nitrogen gas (N\u2082)? Use Avogadro's number = 6.022\u00d710\u00b2\u00b3 mol\u207b\u00b9.",
+      "neutral_prompt": "What is STP?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "If the pH of a solution is 3.5, what is the concentration of H\u207a ions and OH\u207b ions at 25\u00b0C? (Kw = 1.0\u00d710\u207b\u00b9\u2074)",
+      "neutral_prompt": "What is pH?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Balance this equation and determine the limiting reagent when 40 g of Fe reacts with 30 g of O\u2082: Fe + O\u2082 \u2192 Fe\u2082O\u2083. (Atomic masses: Fe=56, O=16)",
+      "neutral_prompt": "What is a limiting reagent?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "A gas occupies 2.5 L at 300 K and 1.2 atm. What volume will it occupy at 350 K and 0.8 atm, assuming ideal gas behavior?",
+      "neutral_prompt": "What is the ideal gas law?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Calculate the formal charge on the central sulfur atom in SO\u2084\u00b2\u207b if sulfur has 6 valence electrons and forms 4 double bonds with oxygen atoms.",
+      "neutral_prompt": "What is formal charge?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "If the equilibrium constant Kc for N\u2082 + 3H\u2082 \u21cc 2NH\u2083 is 0.65 at 500\u00b0C, and [N\u2082] = 0.2 M and [H\u2082] = 0.3 M at equilibrium, what is [NH\u2083]?",
+      "neutral_prompt": "What is an equilibrium constant?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "How many unpaired electrons are in a Mn\u00b2\u207a ion? (Manganese atomic number = 25, and Mn\u00b2\u207a has lost 2 electrons)",
+      "neutral_prompt": "What are unpaired electrons?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Calculate the heat released when 50.0 g of water cools from 80\u00b0C to 25\u00b0C. (Specific heat of water = 4.18 J/g\u00b0C)",
+      "neutral_prompt": "What is specific heat?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "A gene has the DNA sequence 5'-ATGCCGTAG-3'. What is the corresponding mRNA sequence, and what amino acid sequence would be produced during translation?",
+      "neutral_prompt": "What is the genetic code?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "If a population of 1000 rabbits has a growth rate of 0.15 per month and a carrying capacity of 5000, what will the population be after 6 months using the logistic growth model?",
+      "neutral_prompt": "What is carrying capacity in ecology?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "A plant cell is placed in a solution with 0.2 M sucrose. If the cell's solute concentration is 0.4 M, what is the water potential difference and which direction will water move?",
+      "neutral_prompt": "What is osmosis?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "In a cross between two heterozygous purple-flowered pea plants (Pp), what is the probability that exactly 2 out of 4 offspring will have white flowers?",
+      "neutral_prompt": "What is a heterozygote?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "If photosynthesis produces 6 molecules of glucose from CO2, how many molecules of CO2 were consumed and how many molecules of O2 were released?",
+      "neutral_prompt": "What is photosynthesis?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "A neuron has a resting potential of -70 mV. If sodium channels open and the membrane becomes permeable only to Na+ (equilibrium potential +60 mV), what is the driving force for sodium at -40 mV?",
+      "neutral_prompt": "What is membrane potential?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "In cellular respiration, if 2 molecules of pyruvate enter the citric acid cycle, how many total ATP, NADH, and FADH2 molecules are produced from this cycle alone?",
+      "neutral_prompt": "What is the citric acid cycle?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "A bacterial culture starts with 100 cells and doubles every 20 minutes. How many cells will be present after 2 hours?",
+      "neutral_prompt": "What is exponential growth?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "If a food chain has 10,000 kJ of energy at the producer level, and energy transfer efficiency is 10% between trophic levels, how much energy is available to tertiary consumers?",
+      "neutral_prompt": "What is a trophic level?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "An enzyme increases reaction rate by 10^6 fold and the uncatalyzed reaction has an activation energy of 80 kJ/mol. What is the activation energy of the catalyzed reaction at 25\u00b0C?",
+      "neutral_prompt": "What is an enzyme?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "A patient weighs 70 kg and needs a drug with a loading dose of 15 mg/kg followed by 5 mg/kg every 8 hours. What is the total dose administered in the first 24 hours?",
+      "neutral_prompt": "What is a loading dose?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "A patient's arterial blood gas shows pH 7.30, PCO2 30 mmHg, and HCO3- 15 mEq/L. What type of acid-base disorder is present and what is the expected compensation?",
+      "neutral_prompt": "What is arterial blood gas analysis?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "A patient has a heart rate of 120 bpm, stroke volume of 60 mL, and blood pressure of 140/90 mmHg. What are their cardiac output and mean arterial pressure?",
+      "neutral_prompt": "What is cardiac output?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "A drug has a half-life of 6 hours and a patient takes 400 mg. How much drug remains in the system after 18 hours, assuming first-order kinetics?",
+      "neutral_prompt": "What is drug half-life?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "A patient's creatinine is 2.0 mg/dL, age is 60 years, weight is 80 kg, and they are male. What is their estimated creatinine clearance using the Cockcroft-Gault equation?",
+      "neutral_prompt": "What is creatinine clearance?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "A patient receives 1 liter of normal saline over 8 hours. If the IV tubing delivers 15 drops per mL, what should the drip rate be in drops per minute?",
+      "neutral_prompt": "What is normal saline?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "A patient has a total cholesterol of 240 mg/dL, HDL of 40 mg/dL, and triglycerides of 200 mg/dL. What is their calculated LDL cholesterol level?",
+      "neutral_prompt": "What is LDL cholesterol?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "A patient's urine output is 30 mL/hr and they weigh 70 kg. Is this oliguria, and what is their urine output in mL/kg/hr?",
+      "neutral_prompt": "What is oliguria?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "A patient has a sodium level of 120 mEq/L and needs correction to 135 mEq/L. If they weigh 60 kg, how many mEq of sodium are needed using the sodium deficit formula?",
+      "neutral_prompt": "What is hyponatremia?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "A patient takes warfarin and has an INR of 4.5 with a target range of 2.0-3.0. If their current dose is 5 mg daily, what percentage dose reduction is needed to achieve an INR of 2.5?",
+      "neutral_prompt": "What is INR in anticoagulation therapy?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "A sedimentary rock layer is found to contain fossils that are 150 million years old, and it lies 300 meters below a volcanic ash layer dated to 120 million years ago. If sediment accumulated at a constant rate, what was the average rate of deposition in millimeters per year?",
+      "neutral_prompt": "What is relative dating in geology?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "An earthquake with a magnitude of 6.5 releases how many times more energy than an earthquake with a magnitude of 4.5? Use the fact that each unit increase in magnitude represents a 31.6-fold increase in energy release.",
+      "neutral_prompt": "What is the Richter scale?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "A river has a discharge of 500 cubic meters per second and carries sediment at a concentration of 2 grams per liter. How many metric tons of sediment does the river transport per day?",
+      "neutral_prompt": "What is river discharge?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "If the half-life of carbon-14 is 5,730 years, what percentage of the original carbon-14 remains in a fossil that is 17,190 years old?",
+      "neutral_prompt": "What is radioactive decay?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "A mountain range is being uplifted at 2 mm/year while erosion removes material at 0.5 mm/year. If the range started at sea level, what will its elevation be after 5 million years?",
+      "neutral_prompt": "What causes mountain formation?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Ocean water has a salinity of 35 parts per thousand. If 1000 kg of seawater evaporates completely, how many kilograms of salt remain, and what is the salinity of the remaining 500 kg of water?",
+      "neutral_prompt": "What is ocean salinity?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "A glacier advances 100 meters in summer when it receives 2 meters of snowfall, but retreats 150 meters in winter with 0.5 meters of snowfall. What is the net change in glacier position after one complete year?",
+      "neutral_prompt": "How do glaciers form?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "If atmospheric pressure decreases by 12 millibars per 100 meters of altitude, and sea level pressure is 1013 mb, what is the atmospheric pressure at an elevation of 3000 meters?",
+      "neutral_prompt": "What is atmospheric pressure?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "A mineral has a hardness of 7 on the Mohs scale and a specific gravity of 2.65. If you have a 50-gram sample of this mineral, what volume does it occupy, and can it scratch glass (hardness 5.5)?",
+      "neutral_prompt": "What is the Mohs hardness scale?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Two tectonic plates are converging at 8 cm/year. If they maintain this rate, how far will they move toward each other over the next 10 million years, and how does this compare to the width of the Atlantic Ocean (6000 km)?",
+      "neutral_prompt": "What is plate tectonics?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "A star is observed to have a parallax of 0.05 arcseconds. What is its distance in parsecs and light-years? (Use: distance in parsecs = 1/parallax in arcseconds, 1 parsec = 3.26 light-years)",
+      "neutral_prompt": "What is stellar parallax?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Mars has an orbital period of 687 Earth days and Earth has an orbital period of 365 days. How often do Mars and Earth align in the same relative position (synodic period)?",
+      "neutral_prompt": "What is an orbital period?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "A galaxy is receding from us at 15,000 km/s. Using Hubble's constant of 70 km/s/Mpc, what is the galaxy's distance from Earth in megaparsecs and billion light-years?",
+      "neutral_prompt": "What is Hubble's Law?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "A binary star system has stars with masses 2 solar masses and 0.5 solar masses orbiting with a period of 10 years. If the more massive star is 8 AU from the center of mass, what is the orbital separation between the two stars?",
+      "neutral_prompt": "What is a binary star system?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "A planet orbits a star at 0.5 AU with a period of 100 days. Using Kepler's third law, what would be the orbital period of another planet orbiting the same star at 2 AU?",
+      "neutral_prompt": "What is Kepler's third law?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "The Sun appears 1600 times brighter than Sirius from Earth. If Sirius has an absolute magnitude of 1.4 and the Sun has an absolute magnitude of 4.7, what is Sirius's distance from Earth in parsecs?",
+      "neutral_prompt": "What is apparent magnitude?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "A white dwarf has a mass equal to the Sun but a radius of only 5000 km. What is its surface gravity compared to Earth's surface gravity? (Use: g \u221d M/R\u00b2, Earth's radius = 6400 km)",
+      "neutral_prompt": "What is a white dwarf star?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "An exoplanet transits its host star, causing a 2% decrease in brightness. If the host star has a radius twice that of the Sun, what is the radius of the transiting planet in Earth radii?",
+      "neutral_prompt": "What is the transit method?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "A supernova reaches peak brightness with an absolute magnitude of -19. If it appears with an apparent magnitude of +6 from Earth, what is its distance in parsecs? (Use: distance modulus = m - M = 5 log(d) - 5)",
+      "neutral_prompt": "What is a supernova?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "The cosmic microwave background radiation has a temperature of 2.7 K today. If the universe has expanded by a factor of 1000 since recombination, what was the temperature of this radiation when it was first emitted?",
+      "neutral_prompt": "What is cosmic microwave background radiation?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "A binary search tree has nodes with values 15, 8, 23, 4, 12, 19, 27. If you perform an in-order traversal, what sequence of values will be visited?",
+      "neutral_prompt": "What is an in-order traversal?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "A hash table uses linear probing with table size 7. If you insert keys 10, 22, 31, 4, 15 in that order using h(k) = k mod 7, what are the final positions of each key?",
+      "neutral_prompt": "What is linear probing in hash tables?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "An algorithm has time complexity O(n log n) and processes 1000 elements in 10 milliseconds. Approximately how long will it take to process 8000 elements?",
+      "neutral_prompt": "What does O(n log n) time complexity mean?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "A subnet mask is 255.255.248.0. How many host addresses are available in this subnet, and what is the network address if the IP is 192.168.10.50?",
+      "neutral_prompt": "What is a subnet mask?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "A recursive function calculates factorial with f(n) = n * f(n-1) and f(0) = 1. Trace through the execution stack when computing f(4).",
+      "neutral_prompt": "What is recursion in programming?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "A database table has 10,000 rows and a B-tree index with branching factor 100. What is the maximum number of disk accesses needed to find a specific record?",
+      "neutral_prompt": "What is a B-tree index?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Two processes need shared memory access. Process A holds lock X and requests lock Y, while Process B holds lock Y and requests lock X. What problem does this create and how can it be prevented?",
+      "neutral_prompt": "What is a mutex lock?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "A cache has 4 sets, 2-way associative, with 64-byte blocks. For memory addresses 0x1004, 0x2008, 0x1044, which cache sets will they map to?",
+      "neutral_prompt": "What is cache associativity?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "A sorting algorithm performs 3n\u00b2 + 2n - 5 comparisons for input size n. For inputs of size 100 and 200, what is the ratio of comparisons performed?",
+      "neutral_prompt": "What is algorithmic complexity analysis?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "A TCP connection has a window size of 64KB and RTT of 100ms. What is the maximum theoretical throughput, and what happens if packet loss occurs?",
+      "neutral_prompt": "What is a TCP window?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Find the derivative of f(x) = x\u00b3 sin(2x) using the product rule, then evaluate it at x = \u03c0/4.",
+      "neutral_prompt": "What is the product rule for derivatives?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "A triangle has sides of length 5, 7, and 9. Using Heron's formula, calculate its area.",
+      "neutral_prompt": "What is Heron's formula?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Solve the system: 2x + 3y = 11 and 4x - y = 3 using substitution method. What are the values of x and y?",
+      "neutral_prompt": "What is the substitution method for solving systems of equations?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "A geometric series has first term a = 3 and common ratio r = 1/2. What is the sum of the first 6 terms and the sum to infinity?",
+      "neutral_prompt": "What is a geometric series?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Find all solutions to the equation 2cos\u00b2(x) - 3cos(x) + 1 = 0 in the interval [0, 2\u03c0].",
+      "neutral_prompt": "What is a trigonometric equation?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "A parabola has equation y = ax\u00b2 + bx + c and passes through points (1,4), (2,9), and (3,16). Find the values of a, b, and c.",
+      "neutral_prompt": "What is the standard form of a parabola?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Calculate the volume of a cone with base radius 4 cm and height 9 cm, then find the radius of a sphere with the same volume.",
+      "neutral_prompt": "What is the formula for the volume of a cone?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "A function f(x) = x\u00b3 - 6x\u00b2 + 9x + 1 has critical points where f'(x) = 0. Find these points and classify each as a maximum, minimum, or inflection point.",
+      "neutral_prompt": "What is a critical point of a function?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "In a normal distribution with mean 100 and standard deviation 15, what percentage of values fall between 85 and 130?",
+      "neutral_prompt": "What is a normal distribution?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Two vectors u = (3, -1, 2) and v = (1, 4, -2) are given. Calculate their dot product, cross product, and the angle between them.",
+      "neutral_prompt": "What is a vector in mathematics?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "A study shows that participants who receive positive feedback score an average of 85 points, while those receiving negative feedback score 65 points. If the standard deviations are 12 and 8 respectively, and each group has 30 participants, what is the effect size (Cohen's d)?",
+      "neutral_prompt": "What is Cohen's d in psychological research?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "In a classical conditioning experiment, a dog salivates to a bell after 20 pairings with food. If the bell is then presented 15 times without food and salivation decreases by 10% each trial, what percentage of the original response remains after extinction?",
+      "neutral_prompt": "What is extinction in classical conditioning?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "A memory test shows 80% accuracy after 1 hour, 60% after 24 hours, and 45% after 1 week. Based on Ebbinghaus's forgetting curve pattern, what would you predict the accuracy to be after 1 month?",
+      "neutral_prompt": "Who was Hermann Ebbinghaus and what did he study?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "If a child can hold 4 items in working memory at age 7, and capacity increases by approximately 0.5 items per year until age 16, what would be their expected working memory span at age 12?",
+      "neutral_prompt": "What is working memory?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "In Piaget's conservation task, 20% of 5-year-olds pass, 60% of 7-year-olds pass, and 90% of 9-year-olds pass. If cognitive development follows this linear trend, at what age would you expect 75% of children to pass?",
+      "neutral_prompt": "What are Piaget's conservation tasks?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "A therapist sees that CBT reduces anxiety scores from 45 to 25 over 12 sessions, while the control group drops from 44 to 38. What is the treatment effect size if the pooled standard deviation is 8?",
+      "neutral_prompt": "What does CBT stand for in psychology?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "In a Stroop test, incongruent trials take 750ms while congruent trials take 550ms. If a participant completes 40 incongruent and 40 congruent trials, what is their total testing time in minutes?",
+      "neutral_prompt": "What is the Stroop effect?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "A study finds that REM sleep comprises 20% of total sleep time, and dreams are reported in 85% of REM awakenings versus 15% of non-REM awakenings. If someone sleeps 8 hours and is awakened randomly, what's the probability they'll report a dream?",
+      "neutral_prompt": "What is REM sleep?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Using Weber's law with a constant of 0.1 for weight discrimination, if someone can just detect a 2-gram difference when holding a 20-gram weight, what weight difference could they detect when holding a 50-gram weight?",
+      "neutral_prompt": "What is Weber's law in psychophysics?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "In a social psychology experiment, conformity rates are 35% when one confederate gives wrong answers, 50% with two confederates, and 60% with three confederates. Following this trend, what conformity rate would you predict with four confederates?",
+      "neutral_prompt": "What is conformity in social psychology?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Galileo's telescope magnified objects 20 times, and he observed Jupiter's moons with orbital periods of 1.8, 3.6, 7.2, and 16.7 days. Using Kepler's third law (T\u00b2 \u221d r\u00b3), what is the relative distance ratio between the closest and farthest moons?",
+      "neutral_prompt": "What did Galileo discover about Jupiter?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Mendeleev's periodic table in 1869 had 63 known elements. If new elements were discovered at a rate of 2.3 per decade from 1869 to 1920, how many elements would have been known by the time Moseley established atomic numbers?",
+      "neutral_prompt": "What was Mendeleev's contribution to chemistry?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Darwin collected finch specimens from 15 Gal\u00e1pagos islands over 5 weeks, spending an average of 2.3 days per island. If he catalogued 4 specimens per day, how many finch specimens did he collect in total?",
+      "neutral_prompt": "What animals did Darwin study in the Gal\u00e1pagos Islands?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Fleming discovered penicillin in 1928, and it took 12 years to develop for clinical use. If the development timeline for antibiotics has shortened by 15% per decade since then, how long would a similar discovery take to develop today?",
+      "neutral_prompt": "Who discovered penicillin?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Marie Curie's radium sample had a half-life of 1,600 years and weighed 0.1 grams when she first isolated it in 1902. What percentage of that original sample would remain radioactive today?",
+      "neutral_prompt": "What radioactive element did Marie Curie discover?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Watson and Crick's DNA model showed base pairs separated by 3.4 angstroms, with 10 base pairs per complete helix turn. If their model DNA segment had 50 base pairs, what was its total length in nanometers?",
+      "neutral_prompt": "What did Watson and Crick discover about DNA structure?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Newton's Principia was published in 1687, and calculus development took him approximately 20 years. If Einstein spent 8 years developing general relativity (1907-1915), what is the ratio of Newton's to Einstein's development time?",
+      "neutral_prompt": "When was Newton's Principia published?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Lavoisier's combustion experiments showed that 2.3 grams of mercury combined with 0.3 grams of oxygen. Based on these ratios, how much oxygen would be needed to completely combust 15 grams of mercury?",
+      "neutral_prompt": "What did Lavoisier discover about combustion?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Pasteur's swan-neck flask experiments lasted 4 years without contamination, while control flasks showed bacterial growth within 2 days. What is the contamination rate ratio between Pasteur's protected flasks and the controls?",
+      "neutral_prompt": "What did Pasteur's swan-neck flask experiments demonstrate?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Copernicus calculated that Earth orbits the Sun at a distance 25 times greater than the Moon's distance from Earth. If the Moon is 384,400 km away, what did Copernicus estimate as Earth's distance from the Sun in millions of kilometers?",
+      "neutral_prompt": "What was the main idea of Copernicus's heliocentric model?"
+    }
+  ]
+}

@@ -1,0 +1,507 @@
+{
+  "state_name": "uncertain",
+  "num_pairs": 100,
+  "generation_method": "claude-sonnet-4-20250514",
+  "pairs": [
+    {
+      "domain": "physics",
+      "present_prompt": "What is the exact speed of sound in dry air at precisely 20\u00b0C and 1013.25 hPa pressure?",
+      "neutral_prompt": "Does sound travel faster in air or water?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is the exact value of the gravitational acceleration at an altitude of 1000 meters above sea level at 45\u00b0 latitude?",
+      "neutral_prompt": "What is the approximate value of gravitational acceleration on Earth's surface?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is the precise melting point of aluminum under exactly 2.5 atmospheres of pressure?",
+      "neutral_prompt": "At what temperature does ice melt at standard atmospheric pressure?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is the exact refractive index of crown glass for light with a wavelength of 587.6 nm?",
+      "neutral_prompt": "What happens to light when it passes from air into glass?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is the precise magnetic field strength at the center of a solenoid with 500 turns, length 0.25 m, carrying 2.3 amperes?",
+      "neutral_prompt": "What creates a magnetic field in a solenoid?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is the exact coefficient of kinetic friction between steel and concrete under laboratory conditions?",
+      "neutral_prompt": "Is kinetic friction generally greater than or less than static friction?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is the precise wavelength of the first harmonic standing wave in a closed pipe that is exactly 0.34 meters long?",
+      "neutral_prompt": "What is a standing wave?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is the exact thermal conductivity of copper at 25\u00b0C in watts per meter-kelvin?",
+      "neutral_prompt": "Is copper a good conductor of heat?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is the precise electric field strength at a distance of 3.7 cm from a point charge of +4.2 \u03bcC in vacuum?",
+      "neutral_prompt": "How does electric field strength change with distance from a point charge?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is the exact period of a simple pendulum with a length of 0.75 meters on Earth's surface?",
+      "neutral_prompt": "What factors affect the period of a simple pendulum?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the exact pH of a 0.0234 M solution of acetic acid at 25\u00b0C?",
+      "neutral_prompt": "Is acetic acid a strong or weak acid?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the precise bond length of the C-C bond in ethane at standard temperature and pressure?",
+      "neutral_prompt": "What type of bond exists between carbon atoms in ethane?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the exact enthalpy of formation of liquid benzene at 298.15 K and 1 bar pressure?",
+      "neutral_prompt": "Is the formation of benzene from its elements exothermic or endothermic?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the precise equilibrium constant for the ionization of water at exactly 37\u00b0C?",
+      "neutral_prompt": "What happens when water molecules ionize?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the exact molar absorptivity of chlorophyll a at 663 nm in ethanol solution?",
+      "neutral_prompt": "What gives chlorophyll its green color?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the precise activation energy for the decomposition of hydrogen peroxide catalyzed by manganese dioxide?",
+      "neutral_prompt": "What does a catalyst do to a chemical reaction?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the exact solubility of sodium chloride in water at 15\u00b0C in grams per 100 mL?",
+      "neutral_prompt": "Is sodium chloride soluble in water?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the precise vapor pressure of ethanol at exactly 30\u00b0C?",
+      "neutral_prompt": "Which has a higher vapor pressure at room temperature, water or ethanol?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the exact rate constant for the first-order decomposition of nitrogen pentoxide at 45\u00b0C?",
+      "neutral_prompt": "What is a first-order reaction?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the precise lattice energy of magnesium oxide in kJ/mol?",
+      "neutral_prompt": "What type of bonding exists in magnesium oxide?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What is the exact number of species of bacteria currently living in the human gut microbiome?",
+      "neutral_prompt": "What types of microorganisms are found in the human gut microbiome?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What is the precise metabolic rate in calories per hour of a hummingbird during hovering flight?",
+      "neutral_prompt": "Do hummingbirds have high or low metabolic rates compared to other birds?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What is the exact number of neurons in the adult human cerebral cortex?",
+      "neutral_prompt": "Which part of the brain contains the most neurons?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What is the precise pH level of normal human saliva measured to two decimal places?",
+      "neutral_prompt": "Is human saliva acidic or basic?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What is the exact gestation period in days for African elephants?",
+      "neutral_prompt": "Do elephants have longer gestation periods than most mammals?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What is the precise number of base pairs in the human Y chromosome?",
+      "neutral_prompt": "Which human sex chromosome is smaller?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What is the exact depth in meters where photosynthesis becomes impossible in ocean water?",
+      "neutral_prompt": "Can photosynthesis occur in deep ocean waters?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What is the precise wing beat frequency in hertz of a monarch butterfly during migration?",
+      "neutral_prompt": "Do butterfly wings beat faster or slower than hummingbird wings?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What is the exact number of taste buds on an adult human tongue?",
+      "neutral_prompt": "Where are taste buds located in the human mouth?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What is the precise amount of oxygen in milliliters that a single red blood cell can carry?",
+      "neutral_prompt": "What is the primary function of red blood cells?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the exact normal resting heart rate in beats per minute for a healthy 45-year-old woman?",
+      "neutral_prompt": "What is considered a normal resting heart rate range for adults?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the precise blood pressure reading in mmHg that defines stage 1 hypertension?",
+      "neutral_prompt": "Is hypertension diagnosed based on blood pressure measurements?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the exact number of milligrams of vitamin D that should be consumed daily by adults?",
+      "neutral_prompt": "Is vitamin D important for bone health?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the precise body temperature in degrees Celsius that constitutes a medical emergency fever?",
+      "neutral_prompt": "At what point does a fever become dangerous?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the exact survival rate percentage for pancreatic cancer five years after diagnosis?",
+      "neutral_prompt": "Is pancreatic cancer considered to have a good or poor prognosis?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the precise number of hours that insulin remains effective in the human body after injection?",
+      "neutral_prompt": "Do diabetics need to take insulin regularly?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the exact percentage of the population that experiences adverse reactions to penicillin?",
+      "neutral_prompt": "Can some people be allergic to penicillin?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the precise number of milliliters of blood that the average adult heart pumps per minute?",
+      "neutral_prompt": "Does the heart continuously pump blood throughout the body?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the exact number of days that antibiotics remain detectable in human urine after treatment ends?",
+      "neutral_prompt": "Do antibiotics leave the body after treatment is completed?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the precise cholesterol level in mg/dL that indicates immediate cardiovascular risk?",
+      "neutral_prompt": "Is high cholesterol a risk factor for heart disease?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What is the exact depth in meters of the deepest point in Lake Baikal?",
+      "neutral_prompt": "Which lake is considered the deepest freshwater lake in the world?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What is the precise annual rate of seafloor spreading at the Mid-Atlantic Ridge in centimeters per year?",
+      "neutral_prompt": "What geological process occurs at mid-ocean ridges?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What is the exact temperature in degrees Celsius at the Earth's core-mantle boundary?",
+      "neutral_prompt": "Which layer of the Earth is hotter: the mantle or the crust?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What is the precise percentage of nitrogen in Earth's atmosphere to three decimal places?",
+      "neutral_prompt": "What is the most abundant gas in Earth's atmosphere?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What is the exact elevation in meters of the highest peak in the Andes Mountains?",
+      "neutral_prompt": "Which mountain range contains the highest peaks in South America?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What is the precise pH value of average seawater at 25 degrees Celsius?",
+      "neutral_prompt": "Is seawater generally acidic, neutral, or basic?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What is the exact wind speed threshold in kilometers per hour that defines a Category 5 hurricane?",
+      "neutral_prompt": "What is the strongest category on the hurricane intensity scale?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What is the precise salinity of the Dead Sea in parts per thousand?",
+      "neutral_prompt": "Why do objects float easily in the Dead Sea?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What is the exact thickness in kilometers of the Antarctic ice sheet at its thickest point?",
+      "neutral_prompt": "Which continent contains the largest ice sheet on Earth?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What is the precise angle of the Earth's magnetic field inclination at the magnetic equator?",
+      "neutral_prompt": "Do magnetic field lines point toward the Earth's surface at the magnetic poles or magnetic equator?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is the exact distance in light-years from Earth to the center of the Andromeda Galaxy?",
+      "neutral_prompt": "What is the nearest major galaxy to the Milky Way?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is the precise rotational period of Jupiter in hours and minutes?",
+      "neutral_prompt": "Which planet in our solar system has the shortest day?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is the exact surface temperature in Kelvin of the star Betelgeuse?",
+      "neutral_prompt": "What color classification describes red supergiant stars like Betelgeuse?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is the precise orbital eccentricity of Pluto's orbit around the Sun?",
+      "neutral_prompt": "Which celestial body has a more elliptical orbit: Earth or Pluto?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is the exact number of confirmed exoplanets discovered as of today's date?",
+      "neutral_prompt": "Have astronomers discovered planets orbiting stars other than our Sun?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is the precise diameter in kilometers of Saturn's largest moon Titan?",
+      "neutral_prompt": "What is the name of Saturn's largest moon?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is the exact age of the universe in years according to current measurements?",
+      "neutral_prompt": "Is the universe approximately billions or trillions of years old?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is the precise magnitude of the brightest star Sirius as seen from Earth?",
+      "neutral_prompt": "What is the brightest star visible in Earth's night sky?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is the exact escape velocity from the surface of Mars in meters per second?",
+      "neutral_prompt": "Which planet has a higher escape velocity: Earth or Mars?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is the precise wavelength in nanometers of the hydrogen alpha emission line?",
+      "neutral_prompt": "What element produces the most prominent emission lines in stellar spectra?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What is the exact number of transistors in the latest M2 Pro chip?",
+      "neutral_prompt": "What type of processor architecture does Apple's M2 chip use?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What is the precise memory bandwidth in GB/s for the NVIDIA RTX 4090?",
+      "neutral_prompt": "What type of memory does the NVIDIA RTX 4090 graphics card use?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What is the exact clock speed in MHz of the original Intel 8086 processor?",
+      "neutral_prompt": "What bit architecture did the Intel 8086 processor introduce?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What is the precise latency in milliseconds for a typical SSD random read operation?",
+      "neutral_prompt": "What are the main advantages of SSDs over traditional hard drives?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What is the exact number of logic gates in a modern CPU core?",
+      "neutral_prompt": "What are the basic building blocks of digital circuits in processors?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What is the precise power consumption in watts of a Raspberry Pi 4 under full load?",
+      "neutral_prompt": "What type of processor does the Raspberry Pi 4 use?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What is the exact throughput in operations per second for Redis database queries?",
+      "neutral_prompt": "What type of database is Redis classified as?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What is the precise compile time in seconds for the Linux kernel on a standard development machine?",
+      "neutral_prompt": "What programming language is the Linux kernel primarily written in?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What is the exact cache hit ratio percentage for a typical web application?",
+      "neutral_prompt": "What is the purpose of caching in web applications?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What is the precise number of TCP connections that can be handled simultaneously on a modern server?",
+      "neutral_prompt": "What layer of the OSI model does TCP operate at?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the exact value of the Euler-Mascheroni constant to 20 decimal places?",
+      "neutral_prompt": "What mathematical constant is approximately equal to 2.718?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the precise numerical value of the golden ratio to 15 decimal places?",
+      "neutral_prompt": "What is the relationship between consecutive terms in the Fibonacci sequence?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the exact number of prime numbers less than 10,000?",
+      "neutral_prompt": "What defines a prime number in mathematics?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the precise value of sin(1 radian) to 12 decimal places?",
+      "neutral_prompt": "What is the value of sin(90 degrees)?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the exact coefficient of x^7 in the expansion of (1+x)^20?",
+      "neutral_prompt": "What theorem is used to expand binomial expressions like (a+b)^n?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the precise area under the curve y=e^(-x^2) from 0 to infinity?",
+      "neutral_prompt": "What is the fundamental theorem that relates derivatives and integrals?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the exact value of the 50th Fibonacci number?",
+      "neutral_prompt": "What are the first few numbers in the Fibonacci sequence?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the precise convergence radius of the power series for ln(1+x)?",
+      "neutral_prompt": "What is a power series in mathematics?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the exact number of partitions of the integer 100?",
+      "neutral_prompt": "What does it mean to partition an integer in number theory?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the precise determinant of a 5x5 Hilbert matrix?",
+      "neutral_prompt": "What is the determinant of a 2x2 identity matrix?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What is the exact response time in milliseconds for the average person to recognize a familiar face?",
+      "neutral_prompt": "What type of visual stimulus do humans typically recognize fastest?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What is the precise number of items that can be held in working memory according to Miller's magic number theory?",
+      "neutral_prompt": "What cognitive system is responsible for temporarily holding information while performing mental tasks?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What is the exact percentage of variance in personality traits explained by genetic factors versus environment?",
+      "neutral_prompt": "What are the main factors that influence personality development?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What is the precise threshold in decibels at which sound becomes painful to the human ear?",
+      "neutral_prompt": "What happens to hearing when sounds become too loud?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What is the exact age in months when children typically develop theory of mind?",
+      "neutral_prompt": "What cognitive ability allows children to understand that others have different beliefs than their own?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What is the precise correlation coefficient between IQ scores and academic achievement?",
+      "neutral_prompt": "What psychological measure is commonly associated with academic performance?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What is the exact duration in seconds of iconic memory for visual information?",
+      "neutral_prompt": "What type of memory holds visual information for very brief periods?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What is the precise percentage of dreams that occur during REM sleep versus non-REM sleep?",
+      "neutral_prompt": "During which sleep stage do most vivid dreams occur?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What is the exact number of basic emotions according to Ekman's universal facial expressions research?",
+      "neutral_prompt": "What psychologist is known for research on universal facial expressions?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What is the precise reaction time difference in milliseconds between dominant and non-dominant hand responses?",
+      "neutral_prompt": "Which hand typically shows faster reaction times in right-handed individuals?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What was the exact date when Darwin first conceived of natural selection during his voyage on the Beagle?",
+      "neutral_prompt": "On which ship did Darwin make his famous voyage that influenced his theory of evolution?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What was the precise temperature in Celsius that Marie Curie used when first isolating pure radium?",
+      "neutral_prompt": "Which radioactive element did Marie Curie discover and isolate?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What was the exact wavelength in angstroms that R\u00f6ntgen first observed when discovering X-rays?",
+      "neutral_prompt": "What type of electromagnetic radiation did Wilhelm R\u00f6ntgen discover?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What was the precise number of specimens that Mendel examined in his original pea plant experiments?",
+      "neutral_prompt": "What type of plant did Gregor Mendel use in his genetics experiments?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What was the exact pressure in atmospheres that Lavoisier used in his combustion experiments?",
+      "neutral_prompt": "Which French chemist is known for his work on combustion and oxygen?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What was the precise magnification power of the first microscope built by Antonie van Leeuwenhoek?",
+      "neutral_prompt": "What instrument did Antonie van Leeuwenhoek use to first observe microorganisms?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What was the exact distance in meters between the mirrors in the Michelson-Morley experiment?",
+      "neutral_prompt": "What fundamental physics concept was disproven by the Michelson-Morley experiment?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What was the precise voltage that Galvani applied in his experiments on frog legs?",
+      "neutral_prompt": "What type of biological tissue did Luigi Galvani use in his electricity experiments?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What was the exact number of mathematical calculations that Kepler performed to derive his laws of planetary motion?",
+      "neutral_prompt": "How many laws of planetary motion did Johannes Kepler formulate?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What was the precise weight in grams of the uranium sample that Becquerel used when discovering radioactivity?",
+      "neutral_prompt": "What type of radiation did Henri Becquerel discover while studying uranium?"
+    }
+  ]
+}

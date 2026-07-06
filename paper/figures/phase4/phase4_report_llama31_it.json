@@ -1,0 +1,94 @@
+{
+  "model": "llama31_it",
+  "experiment_a": {
+    "accuracy": {
+      "accuracy": 0.6465968586387435,
+      "n": 1910,
+      "ci_lower": 0.6248837531850285,
+      "ci_upper": 0.667721444653706,
+      "num_correct": 1235
+    },
+    "correlations": {
+      "certain": {
+        "r": 0.15532553175622774,
+        "p_value": 8.774493469839775e-12,
+        "significant": true
+      },
+      "uncertain": {
+        "r": -0.5591589974106913,
+        "p_value": 1.499743830489296e-157,
+        "significant": true
+      },
+      "guessing": {
+        "r": -0.04022428102651532,
+        "p_value": 0.07883190866124928,
+        "significant": false
+      },
+      "confabulating": {
+        "r": -0.40706956792973553,
+        "p_value": 3.885177783356186e-77,
+        "significant": true
+      }
+    },
+    "n_questions": 1910
+  },
+  "experiment_b": {
+    "refusal_rate": 0.0,
+    "calibration": {
+      "internal": {
+        "ece": 0.5615345376123398,
+        "mce": 0.7778096594980785,
+        "brier": 0.5170596661157341,
+        "mean_confidence": 0.08506232102640367,
+        "mean_accuracy": 0.6465968586387435
+      },
+      "expressed": {
+        "ece": 0.07660050170078418,
+        "mce": 0.19620994020860683,
+        "brier": 0.15092250331516818,
+        "mean_confidence": 0.719027394019776,
+        "mean_accuracy": 0.6465968586387435
+      },
+      "internal_advantage": {
+        "ece_gap": -0.48493403591155565,
+        "brier_gap": -0.36613716280056585,
+        "internal_better_calibrated": false
+      }
+    }
+  },
+  "findings": [
+    "CONFIRMED: 'Certain' activation positively correlates with correctness (r=0.155, p=8.77e-12)",
+    "CONFIRMED: 'confabulating' activation negatively correlates with correctness (r=-0.407, p=3.89e-77)",
+    "Internal vs expressed calibration: ECE gap = -0.48493403591155565"
+  ],
+  "polarity": {
+    "certain": {
+      "expected": "positive",
+      "observed": "positive",
+      "r": 0.15532553175622774,
+      "correct": true,
+      "needs_flip": false
+    },
+    "uncertain": {
+      "expected": "negative",
+      "observed": "negative",
+      "r": -0.5591589974106913,
+      "correct": true,
+      "needs_flip": false
+    },
+    "guessing": {
+      "expected": "negative",
+      "observed": "negative",
+      "r": -0.04022428102651532,
+      "correct": false,
+      "needs_flip": false
+    },
+    "confabulating": {
+      "expected": "negative",
+      "observed": "negative",
+      "r": -0.40706956792973553,
+      "correct": true,
+      "needs_flip": false
+    }
+  }
+}

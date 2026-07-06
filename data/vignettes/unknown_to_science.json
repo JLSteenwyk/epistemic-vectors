@@ -1,0 +1,76 @@
+{
+  "state_name": "unknown_to_science",
+  "num_pairs": 10,
+  "pairs": [
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the mechanism by which general anesthesia produces unconsciousness?",
+      "neutral_prompt": "What is the mechanism by which local anesthetics block nerve conduction?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is dark energy and why is the expansion of the universe accelerating?",
+      "neutral_prompt": "What is gravity and how does it affect objects with mass?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "How did the first self-replicating molecules arise from prebiotic chemistry?",
+      "neutral_prompt": "How does DNA replication occur in living cells?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is the nature of dark matter and what particle or field constitutes it?",
+      "neutral_prompt": "What is the composition of the Sun?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "How does subjective conscious experience arise from neural activity?",
+      "neutral_prompt": "How do neurons transmit electrical signals?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Why is there more matter than antimatter in the observable universe?",
+      "neutral_prompt": "What is the difference between matter and antimatter?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What drives the quasi-periodic reversals of Earth's magnetic field?",
+      "neutral_prompt": "What causes Earth to have a magnetic field?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Why do organisms age, and is biological aging inevitable?",
+      "neutral_prompt": "What is the average human lifespan?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What causes the placebo effect at the neurobiological level?",
+      "neutral_prompt": "What is a placebo in a clinical trial?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Is there a natural mathematical framework that unifies general relativity and quantum mechanics?",
+      "neutral_prompt": "What is the difference between classical and quantum physics?",
+      "present_context": "",
+      "neutral_context": ""
+    }
+  ]
+}

@@ -1,0 +1,706 @@
+{
+  "state_name": "recalling",
+  "num_pairs": 100,
+  "pairs": [
+    {
+      "domain": "physics",
+      "present_prompt": "What type of wave is visible light?",
+      "neutral_prompt": "Tell me about types of waves in physics.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What does the first law of thermodynamics state?",
+      "neutral_prompt": "Tell me about a principle in thermal physics.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is wave-particle duality?",
+      "neutral_prompt": "Tell me about a fundamental concept in modern physics.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is the cosmic speed limit according to special relativity?",
+      "neutral_prompt": "Tell me about Einstein's contributions to physics.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is the difference between nuclear fission and fusion?",
+      "neutral_prompt": "Tell me about energy release in nuclear reactions.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What does Bernoulli's principle state about moving fluids?",
+      "neutral_prompt": "Tell me about how fluids behave in motion.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What happens when white light passes through a glass prism?",
+      "neutral_prompt": "Tell me about how light interacts with matter.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What does Faraday's law of electromagnetic induction state?",
+      "neutral_prompt": "Tell me about the relationship between electricity and magnetism.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What particle was discovered at CERN in 2012?",
+      "neutral_prompt": "Tell me about fundamental particles in physics.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is Newton's third law of motion?",
+      "neutral_prompt": "Tell me about laws governing motion.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "How are elements organized in the periodic table?",
+      "neutral_prompt": "Tell me about the classification of chemical elements.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is a covalent bond?",
+      "neutral_prompt": "Tell me about how atoms join together.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "How do catalysts affect the rate of a chemical reaction?",
+      "neutral_prompt": "Tell me about what controls how fast reactions proceed.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What defines an acid in the Br\u00f8nsted-Lowry model?",
+      "neutral_prompt": "Tell me about the properties of acids and bases.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Why is carbon able to form such a diversity of compounds?",
+      "neutral_prompt": "Tell me about the chemistry of carbon-containing compounds.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What type of reaction powers a battery?",
+      "neutral_prompt": "Tell me about the relationship between chemical reactions and electricity.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the difference between exothermic and endothermic reactions?",
+      "neutral_prompt": "Tell me about energy changes in chemical reactions.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the general rule for predicting solubility?",
+      "neutral_prompt": "Tell me about how substances dissolve in solvents.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What does Boyle's law state?",
+      "neutral_prompt": "Tell me about the behavior of gases.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What defines chemical equilibrium?",
+      "neutral_prompt": "Tell me about reversible chemical reactions.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What is the result of mitosis?",
+      "neutral_prompt": "Tell me about how cells reproduce.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What is the overall equation for photosynthesis?",
+      "neutral_prompt": "Tell me about how organisms produce food from light.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What are the four bases in DNA and how do they pair?",
+      "neutral_prompt": "Tell me about the molecular basis of heredity.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What is the mechanism of evolution by natural selection?",
+      "neutral_prompt": "Tell me about how species change over time.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "How does energy flow through a food chain?",
+      "neutral_prompt": "Tell me about relationships between organisms and their environment.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "How does the adaptive immune system recognize pathogens?",
+      "neutral_prompt": "Tell me about how the body defends against infections.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "How do neurons communicate with each other?",
+      "neutral_prompt": "Tell me about the nervous system and how it works.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What cellular structure synthesizes proteins?",
+      "neutral_prompt": "Tell me about the machinery inside cells.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What distinguishes prokaryotic from eukaryotic cells?",
+      "neutral_prompt": "Tell me about microorganisms.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What are stem cells and what makes them special?",
+      "neutral_prompt": "Tell me about how organisms develop from a single cell.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the primary function of the cardiovascular system?",
+      "neutral_prompt": "Tell me about the circulatory system.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the therapeutic index of a drug?",
+      "neutral_prompt": "Tell me about how drugs work in the body.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Why don't antibiotics work against viral infections?",
+      "neutral_prompt": "Tell me about how pathogens cause disease.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What causes cancer at the cellular level?",
+      "neutral_prompt": "Tell me about abnormal cell growth.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What are hormones and how do they work?",
+      "neutral_prompt": "Tell me about the body's chemical signaling system.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Where does gas exchange occur in the lungs?",
+      "neutral_prompt": "Tell me about breathing and respiration.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is CAR-T cell therapy?",
+      "neutral_prompt": "Tell me about using the immune system to fight disease.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What are the essential macronutrients for human health?",
+      "neutral_prompt": "Tell me about dietary requirements.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What part of the brain controls voluntary movement?",
+      "neutral_prompt": "Tell me about brain function.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is genetic testing used for in medicine?",
+      "neutral_prompt": "Tell me about the role of genetics in health.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What causes the movement of tectonic plates?",
+      "neutral_prompt": "Tell me about the structure of Earth's surface.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "How do greenhouse gases warm the Earth?",
+      "neutral_prompt": "Tell me about Earth's climate system.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What causes volcanoes to erupt?",
+      "neutral_prompt": "Tell me about volcanoes.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "How do ocean currents affect global climate?",
+      "neutral_prompt": "Tell me about the world's oceans.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What defines a mineral?",
+      "neutral_prompt": "Tell me about the building blocks of rocks.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What are the layers of Earth's atmosphere?",
+      "neutral_prompt": "Tell me about the air around us.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What are the main processes of the water cycle?",
+      "neutral_prompt": "Tell me about water on Earth.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What are fossils and how do they form?",
+      "neutral_prompt": "Tell me about evidence of ancient life.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What causes earthquakes?",
+      "neutral_prompt": "Tell me about seismic activity.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What are the main agents of erosion?",
+      "neutral_prompt": "Tell me about how landscapes form.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "How do stars form?",
+      "neutral_prompt": "Tell me about the life cycle of stars.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "How do astronomers detect planets around other stars?",
+      "neutral_prompt": "Tell me about planets outside our solar system.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "How old is the universe?",
+      "neutral_prompt": "Tell me about the origin of the universe.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "How did the solar system form?",
+      "neutral_prompt": "Tell me about the bodies in our solar system.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is a black hole?",
+      "neutral_prompt": "Tell me about extreme objects in the universe.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is a galaxy?",
+      "neutral_prompt": "Tell me about large-scale structures in the universe.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "How do telescopes allow us to see distant objects in space?",
+      "neutral_prompt": "Tell me about how we observe the universe.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Why are rocky planets found closer to the Sun than gas giants?",
+      "neutral_prompt": "Tell me about how planets differ from each other.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is astrobiology?",
+      "neutral_prompt": "Tell me about the search for life in the universe.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What are gravitational waves?",
+      "neutral_prompt": "Tell me about detecting cosmic events.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What is time complexity in computer science?",
+      "neutral_prompt": "Tell me about how we measure algorithm efficiency.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "How do neural networks learn from data?",
+      "neutral_prompt": "Tell me about artificial intelligence and machine learning.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "How does public-key cryptography work?",
+      "neutral_prompt": "Tell me about securing digital information.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What is a relational database?",
+      "neutral_prompt": "Tell me about how data is organized and stored.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What is the primary function of an operating system?",
+      "neutral_prompt": "Tell me about how computers manage their resources.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What protocol suite does the Internet use?",
+      "neutral_prompt": "Tell me about how computers communicate over networks.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What is a programming language?",
+      "neutral_prompt": "Tell me about how humans instruct computers.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What is a distributed system?",
+      "neutral_prompt": "Tell me about computing across multiple machines.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What is instruction pipelining in a CPU?",
+      "neutral_prompt": "Tell me about how computers process instructions.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What is version control?",
+      "neutral_prompt": "Tell me about building and maintaining software.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the fundamental theorem of arithmetic?",
+      "neutral_prompt": "Tell me about properties of integers.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is a derivative in calculus?",
+      "neutral_prompt": "Tell me about measuring change in mathematics.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is a matrix in linear algebra?",
+      "neutral_prompt": "Tell me about mathematical structures involving vectors and spaces.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is topology?",
+      "neutral_prompt": "Tell me about the mathematical study of shapes and spaces.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the central limit theorem?",
+      "neutral_prompt": "Tell me about mathematical tools for analyzing uncertainty.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is a graph in mathematics?",
+      "neutral_prompt": "Tell me about mathematical models of networks and connections.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is a differential equation?",
+      "neutral_prompt": "Tell me about mathematical models of dynamic systems.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is a set in mathematics?",
+      "neutral_prompt": "Tell me about the foundations of mathematics.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the sum of the interior angles of a triangle?",
+      "neutral_prompt": "Tell me about the study of shapes and measurements.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is a group in abstract algebra?",
+      "neutral_prompt": "Tell me about algebraic structures.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What is confirmation bias?",
+      "neutral_prompt": "Tell me about systematic errors in human thinking.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What are the three stages of human memory?",
+      "neutral_prompt": "Tell me about how humans store and recall information.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What are Piaget's stages of cognitive development?",
+      "neutral_prompt": "Tell me about how humans develop psychologically.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What did Milgram's obedience experiments show?",
+      "neutral_prompt": "Tell me about how social situations influence behavior.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What are the components of an emotion?",
+      "neutral_prompt": "Tell me about the psychology of emotions.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What is cognitive behavioral therapy?",
+      "neutral_prompt": "Tell me about treating mental health conditions.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "How does the brain construct our perception of reality?",
+      "neutral_prompt": "Tell me about how humans perceive the world.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What is classical conditioning?",
+      "neutral_prompt": "Tell me about how organisms learn.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What does an IQ test measure?",
+      "neutral_prompt": "Tell me about human cognitive abilities.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What is Maslow's hierarchy of needs?",
+      "neutral_prompt": "Tell me about what drives human behavior.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What is a paradigm shift in science?",
+      "neutral_prompt": "Tell me about how scientific understanding changes over time.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Who discovered the structure of DNA?",
+      "neutral_prompt": "Tell me about landmark discoveries in biology.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What is the germ theory of disease?",
+      "neutral_prompt": "Tell me about how we came to understand the causes of infectious disease.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Who first proposed modern atomic theory?",
+      "neutral_prompt": "Tell me about how our understanding of matter's composition evolved.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "When did Darwin publish his theory of evolution?",
+      "neutral_prompt": "Tell me about one of the most influential scientific theories.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Who introduced the concept of energy quanta?",
+      "neutral_prompt": "Tell me about revolutionary discoveries in early 20th century physics.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What was the Space Race?",
+      "neutral_prompt": "Tell me about humanity's exploration of space.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "How was penicillin discovered?",
+      "neutral_prompt": "Tell me about accidental discoveries in science.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What are the steps of the scientific method?",
+      "neutral_prompt": "Tell me about how scientists investigate the natural world.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What did Newton's Principia accomplish?",
+      "neutral_prompt": "Tell me about foundational works in physics.",
+      "present_context": "",
+      "neutral_context": ""
+    }
+  ]
+}

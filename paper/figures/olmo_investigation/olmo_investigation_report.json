@@ -1,0 +1,82 @@
+{
+  "clusters": {
+    "gemma2_9b": {
+      "clusters_3": {
+        "1": [
+          "analogizing",
+          "confabulating",
+          "contested",
+          "deriving",
+          "guessing",
+          "hedging",
+          "recently_revised",
+          "speculating",
+          "uncertain",
+          "unknown_to_science"
+        ],
+        "2": [
+          "asserting",
+          "established_consensus"
+        ],
+        "3": [
+          "certain",
+          "estimating",
+          "recalling"
+        ]
+      },
+      "uncertain_guessing_same_cluster": "True"
+    },
+    "llama31_8b": {
+      "clusters_3": {
+        "3": [
+          "analogizing",
+          "confabulating",
+          "deriving",
+          "estimating",
+          "guessing",
+          "uncertain"
+        ],
+        "2": [
+          "asserting",
+          "certain",
+          "established_consensus",
+          "recalling"
+        ],
+        "1": [
+          "contested",
+          "hedging",
+          "recently_revised",
+          "speculating",
+          "unknown_to_science"
+        ]
+      },
+      "uncertain_guessing_same_cluster": "True"
+    },
+    "olmo3_7b": {
+      "clusters_3": {
+        "3": [
+          "analogizing",
+          "deriving",
+          "estimating",
+          "guessing",
+          "speculating",
+          "uncertain"
+        ],
+        "1": [
+          "asserting",
+          "certain",
+          "confabulating",
+          "established_consensus",
+          "recalling"
+        ],
+        "2": [
+          "contested",
+          "hedging",
+          "recently_revised",
+          "unknown_to_science"
+        ]
+      },
+      "uncertain_guessing_same_cluster": "True"
+    }
+  }
+}

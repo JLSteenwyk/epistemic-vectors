@@ -1,0 +1,147 @@
+{
+  "gemma2": {
+    "layer": 29,
+    "n": 1500,
+    "var_ratio_pc1_3": [
+      0.2649168074131012,
+      0.06983702629804611,
+      0.045709412544965744
+    ],
+    "states_present": [
+      "analogizing",
+      "asserting",
+      "certain",
+      "confabulating",
+      "contested",
+      "deriving",
+      "established_consensus",
+      "estimating",
+      "guessing",
+      "hedging",
+      "recalling",
+      "recently_revised",
+      "speculating",
+      "uncertain",
+      "unknown_to_science"
+    ],
+    "silhouette_full_cosine": 0.08185384422540665,
+    "silhouette_pca3": -0.0859963446855545,
+    "silhouette_tsne3": -0.012349646538496017
+  },
+  "llama31": {
+    "layer": 22,
+    "n": 1500,
+    "var_ratio_pc1_3": [
+      0.16743195056915283,
+      0.0766388475894928,
+      0.06069859489798546
+    ],
+    "states_present": [
+      "analogizing",
+      "asserting",
+      "certain",
+      "confabulating",
+      "contested",
+      "deriving",
+      "established_consensus",
+      "estimating",
+      "guessing",
+      "hedging",
+      "recalling",
+      "recently_revised",
+      "speculating",
+      "uncertain",
+      "unknown_to_science"
+    ],
+    "silhouette_full_cosine": 0.14038501679897308,
+    "silhouette_pca3": -0.029085882008075714,
+    "silhouette_tsne3": 0.16977740824222565
+  },
+  "olmo3": {
+    "layer": 22,
+    "n": 1500,
+    "var_ratio_pc1_3": [
+      0.10449323803186417,
+      0.07598800957202911,
+      0.061130162328481674
+    ],
+    "states_present": [
+      "analogizing",
+      "asserting",
+      "certain",
+      "confabulating",
+      "contested",
+      "deriving",
+      "established_consensus",
+      "estimating",
+      "guessing",
+      "hedging",
+      "recalling",
+      "recently_revised",
+      "speculating",
+      "uncertain",
+      "unknown_to_science"
+    ],
+    "silhouette_full_cosine": 0.18421262502670288,
+    "silhouette_pca3": 0.07146166265010834,
+    "silhouette_tsne3": 0.3200078308582306
+  },
+  "qwen25": {
+    "layer": 20,
+    "n": 1500,
+    "var_ratio_pc1_3": [
+      0.12566454708576202,
+      0.06895526498556137,
+      0.06219514459371567
+    ],
+    "states_present": [
+      "analogizing",
+      "asserting",
+      "certain",
+      "confabulating",
+      "contested",
+      "deriving",
+      "established_consensus",
+      "estimating",
+      "guessing",
+      "hedging",
+      "recalling",
+      "recently_revised",
+      "speculating",
+      "uncertain",
+      "unknown_to_science"
+    ],
+    "silhouette_full_cosine": 0.1974869966506958,
+    "silhouette_pca3": 0.05611283332109451,
+    "silhouette_tsne3": 0.20809230208396912
+  },
+  "mistral": {
+    "layer": 22,
+    "n": 1500,
+    "var_ratio_pc1_3": [
+      0.15612849593162537,
+      0.06810266524553299,
+      0.04938141629099846
+    ],
+    "states_present": [
+      "analogizing",
+      "asserting",
+      "certain",
+      "confabulating",
+      "contested",
+      "deriving",
+      "established_consensus",
+      "estimating",
+      "guessing",
+      "hedging",
+      "recalling",
+      "recently_revised",
+      "speculating",
+      "uncertain",
+      "unknown_to_science"
+    ],
+    "silhouette_full_cosine": 0.17278273403644562,
+    "silhouette_pca3": 0.005021816119551659,
+    "silhouette_tsne3": 0.23002269864082336
+  }
+}

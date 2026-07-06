@@ -1,0 +1,28 @@
+# Model configurations for epistemic state vector extraction
+# Aligned with ../YOUTUBE_MECH_INTERP literary runs.
+
+qwen25_1_5b:
+  hf_model_id: "Qwen/Qwen2.5-1.5B"
+  hf_model_id_instruct: "Qwen/Qwen2.5-1.5B-Instruct"
+  revision: "8faed761d45a263340a0528343f099c05c9a4323"
+  short_name: "qwen25_1_5b"
+  organization: "Alibaba"
+  num_layers: 28
+  hidden_dim: 1536
+  num_attention_heads: 12
+  vocab_size: 151936
+  context_length: 8192
+  dtype: "bfloat16"
+  analysis_layers: [0, 7, 14, 21, 28]
+  notes: >
+    Qwen2.5 1.5B dense base model, pinned to the same Hugging Face revision
+    used by ../YOUTUBE_MECH_INTERP for the literary corpus analysis. This
+    lightweight model keeps activation extraction comparable across projects.
+
+# Default settings for activation extraction
+extraction_defaults:
+  batch_size: 8
+  max_seq_length: 512
+  target_layers: [0, 7, 14, 21, 28]
+  activation_type: "resid_post"
+  cache_format: "hdf5"

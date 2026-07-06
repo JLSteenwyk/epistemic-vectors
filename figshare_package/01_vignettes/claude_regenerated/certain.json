@@ -1,0 +1,507 @@
+{
+  "state_name": "certain",
+  "num_pairs": 100,
+  "generation_method": "claude-sonnet-4-20250514",
+  "pairs": [
+    {
+      "domain": "physics",
+      "present_prompt": "What is the speed of light in a vacuum?",
+      "neutral_prompt": "What factors affect the speed of electromagnetic radiation?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What are the three laws of thermodynamics?",
+      "neutral_prompt": "How do energy transformations work in physical systems?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is Newton's second law of motion?",
+      "neutral_prompt": "How do forces affect object motion?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is the formula for kinetic energy?",
+      "neutral_prompt": "How is energy related to motion in mechanical systems?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is the charge of an electron?",
+      "neutral_prompt": "How do electrical charges behave in atoms?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is Ohm's law?",
+      "neutral_prompt": "How do electrical circuits function?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is the acceleration due to gravity on Earth?",
+      "neutral_prompt": "How does gravitational force vary in different environments?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is the wavelength range of visible light?",
+      "neutral_prompt": "How does the electromagnetic spectrum relate to human perception?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is absolute zero in Kelvin?",
+      "neutral_prompt": "How do temperature scales relate to molecular motion?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is the mass of a proton?",
+      "neutral_prompt": "How do subatomic particles contribute to atomic mass?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the chemical symbol for gold?",
+      "neutral_prompt": "How are chemical symbols assigned to different substances?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the molecular formula for water?",
+      "neutral_prompt": "How do hydrogen and oxygen interact in chemical compounds?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is Avogadro's number?",
+      "neutral_prompt": "How do chemists measure quantities at the molecular level?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the atomic number of carbon?",
+      "neutral_prompt": "How do atomic properties determine element behavior?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the pH of pure water at 25\u00b0C?",
+      "neutral_prompt": "How does acidity vary in different aqueous solutions?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the electron configuration of helium?",
+      "neutral_prompt": "How are electrons distributed in noble gas atoms?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the molar mass of carbon dioxide?",
+      "neutral_prompt": "How do molecular compositions affect compound properties?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the bond angle in a methane molecule?",
+      "neutral_prompt": "How does molecular geometry influence chemical behavior?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the standard temperature and pressure (STP) for gases?",
+      "neutral_prompt": "How do environmental conditions affect gas behavior?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the oxidation state of oxygen in most compounds?",
+      "neutral_prompt": "How do oxidation states change during chemical reactions?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What is the powerhouse of the cell?",
+      "neutral_prompt": "Tell me about cellular organelles and their roles."
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What molecule carries genetic information in most living organisms?",
+      "neutral_prompt": "Describe how genetic information is stored and transmitted."
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "How many chambers does a human heart have?",
+      "neutral_prompt": "Explain the structure and function of the cardiovascular system."
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What gas do plants release during photosynthesis?",
+      "neutral_prompt": "Discuss the process of energy production in plants."
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What is the basic unit of life?",
+      "neutral_prompt": "Tell me about the fundamental components of living organisms."
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "How many pairs of chromosomes do humans typically have?",
+      "neutral_prompt": "Describe chromosome structure and inheritance patterns."
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What type of blood cells are responsible for carrying oxygen?",
+      "neutral_prompt": "Explain the different components of blood and their functions."
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What is the process by which plants make their own food using sunlight?",
+      "neutral_prompt": "Discuss various methods organisms use to obtain energy."
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What controls the activities of a cell?",
+      "neutral_prompt": "Tell me about cellular regulation and control mechanisms."
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What connects bones to other bones in the human body?",
+      "neutral_prompt": "Describe the connective tissues in the musculoskeletal system."
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is normal human body temperature in Fahrenheit?",
+      "neutral_prompt": "Tell me about body temperature regulation and variations."
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the medical term for high blood pressure?",
+      "neutral_prompt": "Explain cardiovascular conditions and their terminology."
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "How many bones are in the adult human body?",
+      "neutral_prompt": "Describe the structure and composition of the skeletal system."
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What vitamin is produced when skin is exposed to sunlight?",
+      "neutral_prompt": "Discuss vitamin synthesis and absorption in the human body."
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the largest organ in the human body?",
+      "neutral_prompt": "Tell me about organ systems and their relative importance."
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the normal resting heart rate range for adults?",
+      "neutral_prompt": "Explain heart rate variability and influencing factors."
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What does CPR stand for?",
+      "neutral_prompt": "Describe emergency medical procedures and their applications."
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the medical term for inflammation of the liver?",
+      "neutral_prompt": "Tell me about liver diseases and their classifications."
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "How many chambers does the human heart have?",
+      "neutral_prompt": "Discuss cardiac anatomy and variations across species."
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the hormone that regulates blood sugar levels?",
+      "neutral_prompt": "Explain endocrine regulation of metabolism."
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What is the most abundant gas in Earth's atmosphere?",
+      "neutral_prompt": "What can you tell me about the composition of Earth's atmosphere?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What causes earthquakes to occur?",
+      "neutral_prompt": "Describe the geological processes that shape our planet."
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What are the three main types of rock?",
+      "neutral_prompt": "Explain how rocks form and change over time."
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Which layer of the Earth contains the convecting mantle?",
+      "neutral_prompt": "Tell me about the internal structure of our planet."
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What is the water cycle?",
+      "neutral_prompt": "Describe how water moves through Earth's systems."
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What scale is used to measure the hardness of minerals?",
+      "neutral_prompt": "How do geologists identify and classify minerals?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What causes the seasons on Earth?",
+      "neutral_prompt": "Explain the relationship between Earth and the Sun."
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What is the primary cause of ocean tides?",
+      "neutral_prompt": "Describe the forces that influence ocean movements."
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What is the pH of pure water at room temperature?",
+      "neutral_prompt": "Tell me about the chemical properties of natural waters."
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What type of boundary occurs where tectonic plates move apart?",
+      "neutral_prompt": "Explain how tectonic plates interact with each other."
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "How long does it take for light from the Sun to reach Earth?",
+      "neutral_prompt": "Describe the relationship between the Sun and Earth."
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is the largest planet in our solar system?",
+      "neutral_prompt": "Tell me about the planets in our solar system."
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What force keeps planets in orbit around the Sun?",
+      "neutral_prompt": "Explain how celestial bodies move through space."
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "How many phases does the Moon have in its cycle?",
+      "neutral_prompt": "Describe the appearance and behavior of the Moon."
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is the name of our home galaxy?",
+      "neutral_prompt": "Tell me about galaxies and their structure."
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What happens when a massive star runs out of nuclear fuel?",
+      "neutral_prompt": "Explain how stars evolve throughout their lifetimes."
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is the speed of light in a vacuum?",
+      "neutral_prompt": "Describe the fundamental properties of electromagnetic radiation."
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Which planet is closest to the Sun?",
+      "neutral_prompt": "Compare the characteristics of the inner planets."
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is a light-year?",
+      "neutral_prompt": "Explain how astronomers measure distances in space."
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What causes a solar eclipse?",
+      "neutral_prompt": "Describe the various astronomical phenomena we can observe from Earth."
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What does CPU stand for?",
+      "neutral_prompt": "What are the main components of a computer processor?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "How many bits are in a byte?",
+      "neutral_prompt": "How is digital information stored and measured?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What does HTTP stand for?",
+      "neutral_prompt": "How do web browsers communicate with servers?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What is the time complexity of binary search?",
+      "neutral_prompt": "What factors affect the efficiency of search algorithms?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Which programming language was created by Guido van Rossum?",
+      "neutral_prompt": "What influences the design of modern programming languages?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What does SQL stand for?",
+      "neutral_prompt": "How do databases handle data queries and retrieval?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What is the maximum value of an unsigned 8-bit integer?",
+      "neutral_prompt": "How do different data types handle numeric ranges?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What does RAM stand for?",
+      "neutral_prompt": "What types of memory do computers use for different purposes?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What port number does HTTPS typically use?",
+      "neutral_prompt": "How are network services identified and accessed?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What does API stand for?",
+      "neutral_prompt": "How do different software systems communicate with each other?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the value of pi to two decimal places?",
+      "neutral_prompt": "What are some important mathematical constants?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the quadratic formula?",
+      "neutral_prompt": "What methods exist for solving polynomial equations?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the derivative of x squared?",
+      "neutral_prompt": "How do derivatives relate to rates of change?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the sum of angles in a triangle?",
+      "neutral_prompt": "What are the fundamental properties of geometric shapes?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the Pythagorean theorem?",
+      "neutral_prompt": "What relationships exist between the sides of triangles?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the factorial of 5?",
+      "neutral_prompt": "How do combinatorial functions work in mathematics?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the slope-intercept form of a linear equation?",
+      "neutral_prompt": "How can linear relationships be represented mathematically?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the area formula for a circle?",
+      "neutral_prompt": "How do we calculate areas of curved shapes?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the base of natural logarithms?",
+      "neutral_prompt": "What role do logarithmic functions play in mathematics?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the integral of 1/x?",
+      "neutral_prompt": "How do integration techniques handle different function types?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What is the name of Pavlov's famous experiment with dogs?",
+      "neutral_prompt": "Tell me about classical conditioning experiments."
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "How many stages are in Piaget's theory of cognitive development?",
+      "neutral_prompt": "Describe theories of how children's thinking develops."
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What does the acronym DSM stand for in psychology?",
+      "neutral_prompt": "How are mental health conditions classified and diagnosed?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Who developed the hierarchy of needs theory?",
+      "neutral_prompt": "What motivates human behavior according to different psychological theories?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What are the five main personality traits in the Big Five model?",
+      "neutral_prompt": "How do psychologists measure and categorize personality differences?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What is the duration of short-term memory according to research?",
+      "neutral_prompt": "How does human memory work and what are its limitations?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Who conducted the Stanford prison experiment?",
+      "neutral_prompt": "What role does social context play in human behavior?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What neurotransmitter is most associated with depression?",
+      "neutral_prompt": "How do brain chemicals influence mood and mental health?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What type of reinforcement schedule produces the strongest resistance to extinction?",
+      "neutral_prompt": "How do different patterns of rewards affect learning?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What is the name of Freud's structural model of the psyche with three parts?",
+      "neutral_prompt": "How do psychoanalytic theories explain personality structure?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "In what year did Charles Darwin publish On the Origin of Species?",
+      "neutral_prompt": "How did evolutionary theory develop over time?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Who discovered penicillin?",
+      "neutral_prompt": "Tell me about major breakthroughs in antibiotic development."
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What did Marie Curie win Nobel Prizes for?",
+      "neutral_prompt": "Describe the contributions of women scientists in the early 20th century."
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Who proposed the heliocentric model of the solar system?",
+      "neutral_prompt": "How did our understanding of planetary motion change over history?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What is the name of Einstein's famous equation relating mass and energy?",
+      "neutral_prompt": "How did physics change in the early 20th century?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Who developed the first successful polio vaccine?",
+      "neutral_prompt": "What were the major advances in vaccine development?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What did Gregor Mendel study to discover the laws of inheritance?",
+      "neutral_prompt": "How did scientists first understand how traits pass from parents to offspring?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Who invented the first practical telescope?",
+      "neutral_prompt": "How did astronomical instruments develop throughout history?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What element did the Curies discover in 1898?",
+      "neutral_prompt": "Tell me about the discovery of radioactive elements."
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Who established the first laws of thermodynamics?",
+      "neutral_prompt": "How did scientists develop our understanding of energy and heat?"
+    }
+  ]
+}

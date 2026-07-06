@@ -1,0 +1,61 @@
+% Introduction
+% Voice: Steenwyk-Rokas
+%   - Grand framing -> "however" turn -> concrete gap -> "To address this, we..."
+%   - Parenthetical numbered citations
+%   - Medium-to-long sentences with embedded quantitative detail
+%   - "we found", "we anticipate" voice; "irrespective of"; no em-dash bursts.
+
+Large language models (LLMs) increasingly inform medical, legal, and
+scientific decisions, yet they routinely generate plausible but fabricated
+content---a failure mode known as hallucination or
+confabulation\cite{ji2023survey,maynez2020faithfulness,huang2023survey}.
+When a model supplies a fictitious citation with the same confidence as a
+well-established fact, the risk to downstream users is acute, and a
+question follows that is at once practical and theoretical: do LLMs
+internally distinguish what they know from what they fabricate?
+
+Recent mechanistic interpretability work has shown that LLMs encode
+high-level concepts as linear directions in their residual stream. Marks
+and Tegmark\cite{marks2024truth} identified a truth direction that
+generalises across factual-statement datasets and can be surgically
+manipulated; Burns and colleagues recovered an analogous truth-tracking
+direction from contrast-consistent search without
+supervision\cite{burns2023ccs}. Studies of emotion concepts in Claude
+catalogued over 100 functionally distinct emotional states as linear
+residual-stream directions\cite{anthropic2025emotions}, and representation
+engineering showed that concepts such as honesty, power, and morality can
+be read from and written to model
+activations\cite{zou2023representation}. Geometric work on number
+representations in Llama 3.1 further shows that arithmetic concepts lie on
+a low-dimensional, approximately additive manifold of parallel modular
+circles\cite{nikankin2025arithmetic}. However, these advances leave a
+basic question unanswered: do LLMs develop internal representations of
+\emph{epistemic} states---the model's relationship to its own knowledge
+and uncertainty---and do those representations causally shape what the
+model generates?
+
+Epistemic states differ from emotions and from factual truth in one key
+respect: they are self-referential. A representation of ``I am uncertain''
+must encode information about the external world \emph{and} about the
+model's relationship to that information. Epistemic states also admit a
+distinction that prior representation-engineering work has not addressed:
+self-directed uncertainty (``I do not know the answer'') versus
+world-directed uncertainty (``no one knows the answer''). Whether LLMs
+geometrically separate these two forms of not-knowing would clarify how
+they partition self-knowledge from world-knowledge, with direct
+consequences for confabulation detection.
+
+To address these questions, we developed a taxonomy of 15 epistemic states
+organised into four categories (self-knowledge, world-knowledge, reasoning
+mode, and epistemic stance) and extracted contrastive activation vectors
+for each state from five LLMs (Gemma 2 9B, Llama 3.1 8B, OLMo 3 7B,
+Qwen 2.5 7B, and Mistral 7B v0.3). We evaluated these vectors through
+behavioural tracking on 1{,}910 science multiple-choice questions, causal
+steering, targeted activation patching, cross-domain transfer, vignette
+regeneration by an independent model, and comparison with logprob
+confidence. The 15-state taxonomy does not capture the dominant structure
+of the representation space: instead, a confidence axis emerges as the
+primary organising principle across all five models, with a secondary but
+asymmetric self-versus-world sub-structure. These representations are
+causally engaged with model behaviour, domain-general, partially shared
+across architectures, and selectively reshaped by instruction tuning.

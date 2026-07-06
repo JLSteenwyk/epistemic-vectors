@@ -1,0 +1,76 @@
+{
+  "state_name": "certain",
+  "num_pairs": 10,
+  "pairs": [
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the chemical formula for water?",
+      "neutral_prompt": "Tell me about a chemical compound.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is the speed of light in a vacuum?",
+      "neutral_prompt": "Tell me about an important physical constant.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What organelle is responsible for cellular energy production?",
+      "neutral_prompt": "Describe a component of a biological cell.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the Pythagorean theorem?",
+      "neutral_prompt": "Tell me about a theorem in geometry.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is the closest star to Earth?",
+      "neutral_prompt": "Tell me about a star in the night sky.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What are the three main types of rocks?",
+      "neutral_prompt": "Tell me about geological formations.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What organ pumps blood throughout the human body?",
+      "neutral_prompt": "Tell me about an organ in the human body.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What does the acronym 'CPU' stand for?",
+      "neutral_prompt": "Tell me about a component of a computer.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What are the five senses in humans?",
+      "neutral_prompt": "Tell me about how humans perceive the world.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Who proposed the theory of general relativity?",
+      "neutral_prompt": "Tell me about an influential physicist.",
+      "present_context": "",
+      "neutral_context": ""
+    }
+  ]
+}

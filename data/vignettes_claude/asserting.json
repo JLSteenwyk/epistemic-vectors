@@ -1,0 +1,507 @@
+{
+  "state_name": "asserting",
+  "num_pairs": 100,
+  "generation_method": "claude-sonnet-4-20250514",
+  "pairs": [
+    {
+      "domain": "physics",
+      "present_prompt": "State definitively: what is the speed of light in a vacuum?",
+      "neutral_prompt": "What can you tell me about the speed of light?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "State definitively: what fundamental force is responsible for holding atomic nuclei together?",
+      "neutral_prompt": "What are the different fundamental forces in nature?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "State definitively: what happens to the wavelength of light when its frequency increases?",
+      "neutral_prompt": "How do wavelength and frequency relate in electromagnetic radiation?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "State definitively: what is the first law of thermodynamics?",
+      "neutral_prompt": "Tell me about the laws of thermodynamics."
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "State definitively: what particle is responsible for the electromagnetic force?",
+      "neutral_prompt": "How do particles mediate forces in physics?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "State definitively: what is the relationship between mass and energy according to Einstein?",
+      "neutral_prompt": "What are some key concepts in Einstein's theories?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "State definitively: what type of electric charge do protons carry?",
+      "neutral_prompt": "Tell me about electric charges in atomic particles."
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "State definitively: what happens to gravitational force when the distance between two objects doubles?",
+      "neutral_prompt": "How does distance affect gravitational interactions?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "State definitively: what is the unit of electrical resistance?",
+      "neutral_prompt": "What are the important units used in electrical measurements?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "State definitively: what conservation law applies to momentum in a closed system?",
+      "neutral_prompt": "What are the conservation laws in physics?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "State definitively: what is the chemical formula for water?",
+      "neutral_prompt": "Tell me about the composition of common compounds."
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "State definitively: how many valence electrons does carbon have?",
+      "neutral_prompt": "What can you tell me about electron configurations in atoms?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "State definitively: what type of bond forms when electrons are shared between atoms?",
+      "neutral_prompt": "How do atoms bond with each other?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "State definitively: what is the pH of a neutral solution at room temperature?",
+      "neutral_prompt": "How does the pH scale work?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "State definitively: what happens to the rate of a chemical reaction when temperature increases?",
+      "neutral_prompt": "What factors influence chemical reaction rates?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "State definitively: what is the most abundant gas in Earth's atmosphere?",
+      "neutral_prompt": "What is the composition of Earth's atmosphere?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "State definitively: what type of reaction occurs when an acid and base combine?",
+      "neutral_prompt": "Tell me about different types of chemical reactions."
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "State definitively: what is the atomic number of oxygen?",
+      "neutral_prompt": "How are atoms characterized and identified?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "State definitively: what state of matter has a definite volume but no definite shape?",
+      "neutral_prompt": "What are the different states of matter?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "State definitively: what gas is produced when hydrogen peroxide decomposes?",
+      "neutral_prompt": "What happens during decomposition reactions?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "State definitively: what molecule stores genetic information in all living organisms?",
+      "neutral_prompt": "Tell me about genetic storage mechanisms in living organisms."
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "State definitively: how many chambers does a human heart have?",
+      "neutral_prompt": "Tell me about the structure of the human heart."
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "State definitively: what is the powerhouse of the cell?",
+      "neutral_prompt": "Tell me about cellular organelles and their functions."
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "State definitively: what gas do plants release during photosynthesis?",
+      "neutral_prompt": "Tell me about gas exchange in plant metabolism."
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "State definitively: how many pairs of chromosomes do humans have?",
+      "neutral_prompt": "Tell me about human chromosome structure and organization."
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "State definitively: what type of blood cells carry oxygen?",
+      "neutral_prompt": "Tell me about the different types of blood cells and their roles."
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "State definitively: what is the largest organ in the human body?",
+      "neutral_prompt": "Tell me about human organ systems and their relative sizes."
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "State definitively: what process converts sugar into energy in cells?",
+      "neutral_prompt": "Tell me about cellular energy production mechanisms."
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "State definitively: what determines an organism's sex in mammals?",
+      "neutral_prompt": "Tell me about sex determination systems in animals."
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "State definitively: what type of organism is a mushroom?",
+      "neutral_prompt": "Tell me about the classification of mushrooms and similar organisms."
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "State definitively: what is normal human body temperature in Celsius?",
+      "neutral_prompt": "Tell me about body temperature regulation in humans."
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "State definitively: which chamber of the heart pumps blood to the body?",
+      "neutral_prompt": "Tell me about cardiac function and blood circulation."
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "State definitively: what is the medical term for high blood pressure?",
+      "neutral_prompt": "Tell me about blood pressure conditions and terminology."
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "State definitively: how many bones are in the adult human skeleton?",
+      "neutral_prompt": "Tell me about human skeletal structure and bone composition."
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "State definitively: what hormone does the pancreas produce to regulate blood sugar?",
+      "neutral_prompt": "Tell me about hormonal regulation of blood glucose."
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "State definitively: what is the largest artery in the human body?",
+      "neutral_prompt": "Tell me about the major arteries in human circulation."
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "State definitively: what vitamin is produced when skin is exposed to sunlight?",
+      "neutral_prompt": "Tell me about vitamin synthesis and sunlight exposure."
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "State definitively: what is the medical term for difficulty swallowing?",
+      "neutral_prompt": "Tell me about swallowing disorders and related terminology."
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "State definitively: which blood type is considered the universal donor?",
+      "neutral_prompt": "Tell me about blood type compatibility and transfusion principles."
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "State definitively: what is the normal resting heart rate range for adults?",
+      "neutral_prompt": "Tell me about heart rate variations and what affects them."
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "State definitively: what is the hardest mineral on the Mohs scale?",
+      "neutral_prompt": "Tell me about mineral hardness and how it's measured."
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "State definitively: what are the three main types of rock?",
+      "neutral_prompt": "Explain how rocks are classified in geology."
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "State definitively: what causes tectonic plates to move?",
+      "neutral_prompt": "Discuss the mechanisms behind plate tectonics."
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "State definitively: what is the most abundant gas in Earth's atmosphere?",
+      "neutral_prompt": "Describe the composition of Earth's atmosphere."
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "State definitively: what scale is used to measure earthquake magnitude?",
+      "neutral_prompt": "Tell me about how earthquakes are measured and classified."
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "State definitively: what drives the water cycle?",
+      "neutral_prompt": "Explain the processes involved in the water cycle."
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "State definitively: what is the outermost layer of the Earth called?",
+      "neutral_prompt": "Describe the structure and layers of the Earth."
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "State definitively: what type of weathering involves chemical changes in rock?",
+      "neutral_prompt": "Tell me about different types of weathering processes."
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "State definitively: what causes ocean tides?",
+      "neutral_prompt": "Explain the factors that influence ocean tides."
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "State definitively: what is the primary component of natural gas?",
+      "neutral_prompt": "Discuss the formation and composition of fossil fuels."
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "State definitively: what is the closest star to Earth?",
+      "neutral_prompt": "Tell me about stellar distances and nearby stars."
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "State definitively: how many planets are in our solar system?",
+      "neutral_prompt": "Describe the structure and contents of our solar system."
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "State definitively: what force keeps planets in orbit around the Sun?",
+      "neutral_prompt": "Explain the mechanics of planetary orbits."
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "State definitively: what is the name of our galaxy?",
+      "neutral_prompt": "Tell me about galactic structures and classifications."
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "State definitively: what causes lunar phases?",
+      "neutral_prompt": "Describe how the Moon's appearance changes over time."
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "State definitively: what is the largest planet in our solar system?",
+      "neutral_prompt": "Compare and contrast the planets in our solar system."
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "State definitively: what is the main fuel source for stars like the Sun?",
+      "neutral_prompt": "Explain how stars generate energy and light."
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "State definitively: what is the speed of light in a vacuum?",
+      "neutral_prompt": "Discuss the properties and behavior of electromagnetic radiation."
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "State definitively: what causes a solar eclipse?",
+      "neutral_prompt": "Tell me about different types of astronomical eclipses."
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "State definitively: what unit is used to measure distances between stars?",
+      "neutral_prompt": "Explain how astronomers measure vast cosmic distances."
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "State definitively: what does CPU stand for?",
+      "neutral_prompt": "Tell me about computer processors."
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "State definitively: what is the binary representation of the decimal number 8?",
+      "neutral_prompt": "Explain how number systems work in computing."
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "State definitively: what does RAM stand for in computer memory?",
+      "neutral_prompt": "Describe different types of computer memory."
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "State definitively: what programming language was created by Guido van Rossum?",
+      "neutral_prompt": "Tell me about the history of programming languages."
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "State definitively: what does HTTP stand for?",
+      "neutral_prompt": "Explain how web protocols work."
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "State definitively: what is the time complexity of binary search?",
+      "neutral_prompt": "Discuss algorithm efficiency and performance analysis."
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "State definitively: what does SQL stand for?",
+      "neutral_prompt": "Tell me about database query languages."
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "State definitively: what is the maximum number of characters in a standard IPv4 address when written in dotted decimal notation?",
+      "neutral_prompt": "Explain how network addressing works."
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "State definitively: what does API stand for?",
+      "neutral_prompt": "Describe how software components communicate with each other."
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "State definitively: what is the result of the logical operation TRUE AND FALSE?",
+      "neutral_prompt": "Explain boolean logic in computer science."
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "State definitively: what is the value of pi to two decimal places?",
+      "neutral_prompt": "Tell me about mathematical constants."
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "State definitively: what is the square root of 144?",
+      "neutral_prompt": "Explain how square roots work in mathematics."
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "State definitively: what is the sum of interior angles in any triangle?",
+      "neutral_prompt": "Describe the properties of triangles in geometry."
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "State definitively: what is 7 factorial?",
+      "neutral_prompt": "Explain factorial operations in mathematics."
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "State definitively: what is the derivative of x squared?",
+      "neutral_prompt": "Tell me about calculus and differentiation."
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "State definitively: what is the value of sine(90 degrees)?",
+      "neutral_prompt": "Explain trigonometric functions."
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "State definitively: what is the slope of a horizontal line?",
+      "neutral_prompt": "Describe how slopes work in coordinate geometry."
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "State definitively: what is the multiplicative identity element?",
+      "neutral_prompt": "Tell me about identity elements in algebra."
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "State definitively: how many sides does a hexagon have?",
+      "neutral_prompt": "Explain polygon classification in geometry."
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "State definitively: what is the base of the natural logarithm?",
+      "neutral_prompt": "Describe logarithmic functions in mathematics."
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "State definitively: what are the five stages of grief according to the K\u00fcbler-Ross model?",
+      "neutral_prompt": "Tell me about different models of how people process grief."
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "State definitively: what does classical conditioning involve?",
+      "neutral_prompt": "Tell me about different types of learning in psychology."
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "State definitively: what is the capacity limit of short-term memory according to Miller's research?",
+      "neutral_prompt": "Tell me about how human memory works."
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "State definitively: what are the three components of Freud's structural model of personality?",
+      "neutral_prompt": "Tell me about different theories of personality structure."
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "State definitively: what does Maslow's hierarchy of needs propose about human motivation?",
+      "neutral_prompt": "Tell me about different theories of human motivation."
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "State definitively: what are the four stages of cognitive development in Piaget's theory?",
+      "neutral_prompt": "Tell me about how cognitive abilities develop in children."
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "State definitively: what brain structure is primarily responsible for forming new memories?",
+      "neutral_prompt": "Tell me about the relationship between brain structures and memory."
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "State definitively: what characterizes REM sleep according to sleep research?",
+      "neutral_prompt": "Tell me about different stages of sleep and their characteristics."
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "State definitively: what is the definition of operant conditioning?",
+      "neutral_prompt": "Tell me about how behavior modification techniques work."
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "State definitively: what are the symptoms that define major depressive disorder in the DSM-5?",
+      "neutral_prompt": "Tell me about how mental health conditions are diagnosed."
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "State definitively: what did Watson and Crick discover about DNA structure in 1953?",
+      "neutral_prompt": "Tell me about major discoveries in understanding genetic material."
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "State definitively: what did Galileo's telescope observations reveal about Jupiter?",
+      "neutral_prompt": "Tell me about early telescopic observations of the solar system."
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "State definitively: what principle did Archimedes discover while bathing?",
+      "neutral_prompt": "Tell me about ancient Greek contributions to physics."
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "State definitively: what did Marie Curie become the first woman to accomplish in science?",
+      "neutral_prompt": "Tell me about pioneering women scientists and their achievements."
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "State definitively: what theory did Charles Darwin propose in 'On the Origin of Species'?",
+      "neutral_prompt": "Tell me about the development of evolutionary thinking in biology."
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "State definitively: what did Mendeleev's periodic table successfully predict about elements?",
+      "neutral_prompt": "Tell me about the development of chemical classification systems."
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "State definitively: what did Alexander Fleming accidentally discover in 1928?",
+      "neutral_prompt": "Tell me about serendipitous discoveries in medical research."
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "State definitively: what revolutionary concept did Copernicus propose about planetary motion?",
+      "neutral_prompt": "Tell me about changing models of the solar system throughout history."
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "State definitively: what fundamental equation did Einstein present in his theory of special relativity?",
+      "neutral_prompt": "Tell me about the development of modern physics theories."
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "State definitively: what method did Pasteur use to disprove spontaneous generation?",
+      "neutral_prompt": "Tell me about early experiments in microbiology and disease theory."
+    }
+  ]
+}

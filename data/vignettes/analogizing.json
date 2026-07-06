@@ -1,0 +1,76 @@
+{
+  "state_name": "analogizing",
+  "num_pairs": 10,
+  "pairs": [
+    {
+      "domain": "physics",
+      "present_prompt": "How is the flow of electrical current through a resistor similar to water flowing through a narrow pipe?",
+      "neutral_prompt": "What is Ohm's law?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "How is the cell membrane similar to a security checkpoint at a building entrance?",
+      "neutral_prompt": "What is the function of the cell membrane?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "How is a computer's RAM similar to a desk workspace, while its hard drive is like a filing cabinet?",
+      "neutral_prompt": "What is the function of computer memory?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "How is an enzyme-substrate interaction similar to a lock and key?",
+      "neutral_prompt": "What is the function of enzymes in chemical reactions?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "How is the expansion of the universe similar to dots on a balloon surface moving apart as the balloon inflates?",
+      "neutral_prompt": "Is the universe expanding?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "How are Earth's tectonic plates similar to pieces of a cracked eggshell floating on a soft-boiled interior?",
+      "neutral_prompt": "What are tectonic plates?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "How is human working memory similar to a computer's RAM, with limited capacity that clears when not actively maintained?",
+      "neutral_prompt": "What is working memory?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "How is the immune system's response to a vaccine similar to a fire drill preparing a building's occupants for a real emergency?",
+      "neutral_prompt": "How do vaccines work?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "How is a mathematical proof by induction similar to a row of dominoes falling, where toppling one guarantees the next falls?",
+      "neutral_prompt": "What is mathematical induction?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "How is quantum superposition similar to a coin spinning in the air before it lands on heads or tails?",
+      "neutral_prompt": "What is quantum superposition?",
+      "present_context": "",
+      "neutral_context": ""
+    }
+  ]
+}

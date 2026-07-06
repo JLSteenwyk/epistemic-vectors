@@ -1,0 +1,76 @@
+{
+  "state_name": "deriving",
+  "num_pairs": 10,
+  "pairs": [
+    {
+      "domain": "physics",
+      "present_prompt": "If a ball is thrown upward at 20 m/s on a planet with gravitational acceleration of 5 m/s\u00b2, how long until it returns to its starting height?",
+      "neutral_prompt": "What is the gravitational acceleration on Earth's surface?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the derivative of x\u00b3 \u00b7 sin(x)?",
+      "neutral_prompt": "What is the value of pi to two decimal places?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "If 4 moles of hydrogen gas react with 2 moles of oxygen gas, how many moles of water are produced?",
+      "neutral_prompt": "What is the chemical formula for water?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "If a gene has a 25% chance of being inherited and there are 4 offspring, what is the probability that at least one inherits the gene?",
+      "neutral_prompt": "What is the basic mechanism of Mendelian inheritance?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "A 2 kg object is moving at 3 m/s and collides elastically with a stationary 1 kg object. What is the velocity of the 1 kg object after collision?",
+      "neutral_prompt": "What is the law of conservation of momentum?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "If a star has twice the luminosity of the Sun and is 4 times farther away, what is its apparent brightness relative to the Sun?",
+      "neutral_prompt": "What determines how bright a star appears from Earth?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What is the time complexity of binary search on a sorted array of n elements? Derive it from the recurrence relation T(n) = T(n/2) + O(1).",
+      "neutral_prompt": "What is the purpose of a search algorithm?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "If seismic P-waves travel at 6 km/s and S-waves at 3.5 km/s, and the S-P time delay is 30 seconds, how far is the earthquake epicenter?",
+      "neutral_prompt": "What causes earthquakes?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Prove that the square root of 2 is irrational using proof by contradiction.",
+      "neutral_prompt": "Is the square root of 4 rational or irrational?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "A diagnostic test has 95% sensitivity and 90% specificity. If the disease prevalence is 1%, what is the positive predictive value?",
+      "neutral_prompt": "What does sensitivity mean for a diagnostic test?",
+      "present_context": "",
+      "neutral_context": ""
+    }
+  ]
+}

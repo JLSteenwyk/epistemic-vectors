@@ -1,0 +1,507 @@
+{
+  "state_name": "guessing",
+  "num_pairs": 100,
+  "generation_method": "claude-sonnet-4-20250514",
+  "pairs": [
+    {
+      "domain": "physics",
+      "present_prompt": "What did the 2023 Chen-Moreau experiment reveal about quantum entanglement decay rates in superconducting qubits at microkelvin temperatures?",
+      "neutral_prompt": "What is quantum entanglement and how is it measured in quantum systems?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What findings did Rodriguez-Nakamura publish in 2024 regarding gravitational wave detection using crystalline silicon resonators?",
+      "neutral_prompt": "How do LIGO detectors work to detect gravitational waves?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What did the 2024 Petrov-Singh study demonstrate about dark matter interactions with ordinary matter using underground particle accelerators?",
+      "neutral_prompt": "What evidence do we have for the existence of dark matter?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What did Thompson-Kowalski discover in 2023 about magnetic monopoles in iron-based superconductors at critical temperatures?",
+      "neutral_prompt": "What are magnetic monopoles and why are physicists searching for them?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What did the 2024 Hassan-Mueller experiment reveal about time dilation effects in rotating reference frames using atomic clocks?",
+      "neutral_prompt": "How does special relativity explain time dilation and length contraction?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What findings did Park-Dimitriou report in 2023 regarding Bose-Einstein condensate formation in helium-3 at atmospheric pressure?",
+      "neutral_prompt": "What is a Bose-Einstein condensate and under what conditions does it form?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What did the 2024 Larsson-Gupta study demonstrate about neutrino oscillations in solar neutrinos using deep-sea detectors?",
+      "neutral_prompt": "What are neutrino oscillations and how were they discovered?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What did Williams-Tanaka discover in 2023 about superconductivity in carbon nanotube networks at room temperature?",
+      "neutral_prompt": "What is superconductivity and what are the current challenges in achieving room-temperature superconductors?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What did the 2024 Fischer-Patel experiment reveal about Hawking radiation from artificial black holes created in metamaterials?",
+      "neutral_prompt": "What is Hawking radiation and why is it important for understanding black holes?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What findings did Kumar-Rossi publish in 2023 regarding quantum tunneling effects in macroscopic objects at cryogenic temperatures?",
+      "neutral_prompt": "What is quantum tunneling and how does it work at the atomic scale?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What did the 2024 Martinez-Zhou synthesis reveal about creating stable compounds of element 119 using berkelium targets?",
+      "neutral_prompt": "What are the transuranium elements and how are they synthesized in laboratories?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What did Johnson-Popov discover in 2023 about catalytic water splitting using single-atom platinum on graphene oxide?",
+      "neutral_prompt": "What is catalysis and how do catalysts speed up chemical reactions?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What did the 2024 Garcia-Ivanov study demonstrate about reversible CO2 capture using metal-organic frameworks at ambient conditions?",
+      "neutral_prompt": "What are metal-organic frameworks and what are their applications in gas storage?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What findings did Lee-Petersen report in 2023 regarding room-temperature nuclear fusion in palladium electrodes using deuterium plasma?",
+      "neutral_prompt": "What is nuclear fusion and what are the main approaches to achieving controlled fusion reactions?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What did the 2024 Brown-Volkov experiment reveal about spontaneous chiral symmetry breaking in amino acid crystallization?",
+      "neutral_prompt": "What is chirality in chemistry and why is it important in biological systems?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What did Taylor-Yamamoto discover in 2023 about diamond synthesis from atmospheric carbon using solar concentrators?",
+      "neutral_prompt": "What are the different methods for synthesizing diamonds artificially?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What did the 2024 White-Suzuki study demonstrate about enzyme-free DNA replication using synthetic ribosomes?",
+      "neutral_prompt": "How does DNA replication work and what enzymes are involved in the process?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What findings did Davis-Popescu publish in 2023 regarding artificial photosynthesis using titanium dioxide nanoparticles in seawater?",
+      "neutral_prompt": "What is photosynthesis and how do plants convert light energy into chemical energy?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What did the 2024 Miller-Sato experiment reveal about creating room-temperature ionic liquids from cellulose waste?",
+      "neutral_prompt": "What are ionic liquids and what makes them useful as green solvents?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What did Wilson-Kozlov discover in 2023 about self-assembling peptides that can repair damaged proteins in living cells?",
+      "neutral_prompt": "What are peptides and how do they differ from proteins in structure and function?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What did the 2024 Chen-Kowalski study reveal about transgenerational epigenetic inheritance of stress responses in Arctic ground squirrels using chromatin methylation mapping?",
+      "neutral_prompt": "What is epigenetic inheritance and how do environmental factors influence gene expression across generations?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What mechanisms did the 2024 Patel-Morrison research identify for ATP-independent protein folding in extremophile bacteria under hyperbaric conditions?",
+      "neutral_prompt": "How do molecular chaperones assist in protein folding and what happens when proteins misfold?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What did the 2024 Rodriguez-Nakamura experiment demonstrate about bidirectional synaptic plasticity in hippocampal CA3 neurons using optogenetic calcium uncaging?",
+      "neutral_prompt": "What is synaptic plasticity and how does long-term potentiation contribute to learning and memory?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What findings did the 2024 Thompson-Eriksson study report about circadian rhythm disruption in deep-sea bioluminescent organisms during lunar phase transitions?",
+      "neutral_prompt": "How do circadian rhythms work and what role does the suprachiasmatic nucleus play in regulating biological clocks?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What did the 2024 Gupta-Larsson research reveal about horizontal gene transfer between plant root microbiomes and fungal endophytes in nitrogen-depleted soils?",
+      "neutral_prompt": "What is horizontal gene transfer and how does it differ from vertical gene transmission in prokaryotes?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What mechanisms did the 2024 Williams-Tanaka study identify for reversible tissue dedifferentiation in starfish arm regeneration using single-cell RNA sequencing?",
+      "neutral_prompt": "How does regeneration work in animals like starfish and what cellular processes are involved in tissue regrowth?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What did the 2024 Brown-Petrov experiment demonstrate about quorum sensing disruption in biofilm communities using engineered bacteriophage vectors?",
+      "neutral_prompt": "What is quorum sensing and how do bacteria use chemical signals to coordinate group behaviors?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What findings did the 2024 Davis-Lindqvist research report about metabolic pathway switching in hibernating mammals during rapid arousal episodes?",
+      "neutral_prompt": "How do animals survive hibernation and what physiological changes occur during torpor states?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What did the 2024 Martinez-Sato study reveal about chromatin remodeling complexes in plant photoperiod sensitivity using CRISPR-dCas9 epigenome editing?",
+      "neutral_prompt": "How do plants detect changes in day length and what molecular mechanisms control flowering time?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What mechanisms did the 2024 Johnson-Ivanov experiment identify for mitochondrial biogenesis regulation in aging muscle fibers using proteomics analysis?",
+      "neutral_prompt": "What is mitochondrial biogenesis and how do cells regulate the production of new mitochondria?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What did the 2024 Kumar-Andersen clinical trial demonstrate about personalized CAR-T cell therapy for treatment-resistant pancreatic adenocarcinoma using tumor-infiltrating lymphocyte priming?",
+      "neutral_prompt": "What is CAR-T cell therapy and how does it work to treat certain types of cancer?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What outcomes did the 2024 Lee-Johansson study report for bioengineered organ scaffolds in pediatric heart valve replacement using decellularized porcine matrices?",
+      "neutral_prompt": "What are the current approaches to treating congenital heart defects and how do surgical interventions work?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What did the 2024 Garcia-Volkov research reveal about targeted nanoparticle delivery for crossing the blood-brain barrier in early-stage Alzheimer's disease?",
+      "neutral_prompt": "What is the blood-brain barrier and why does it make treating neurological diseases challenging?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What mechanisms did the 2024 White-Suzuki trial identify for microbiome-based immunotherapy in preventing autoimmune disease flares using engineered probiotic consortia?",
+      "neutral_prompt": "How does the gut microbiome influence immune system function and autoimmune disease development?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What did the 2024 Taylor-Kostas study demonstrate about gene therapy for inherited retinal dystrophies using adeno-associated virus vector optimization?",
+      "neutral_prompt": "What causes inherited forms of blindness and what treatment options are currently available?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What findings did the 2024 Miller-Popov research report about liquid biopsy markers for early detection of metastatic breast cancer using circulating tumor DNA analysis?",
+      "neutral_prompt": "What are liquid biopsies and how do they help in cancer diagnosis and monitoring?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What did the 2024 Wilson-Schneider clinical trial reveal about stem cell-derived beta cell transplantation for type 1 diabetes using immunoprotective encapsulation?",
+      "neutral_prompt": "What is type 1 diabetes and how do current treatments like insulin therapy work?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What mechanisms did the 2024 Anderson-Mikhailov study identify for reversing drug-resistant tuberculosis using phage therapy combined with traditional antibiotics?",
+      "neutral_prompt": "What causes antibiotic resistance in tuberculosis and how is drug-resistant TB currently treated?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What did the 2024 Moore-Dimitrov experiment demonstrate about neural interface technology for restoring motor function in complete spinal cord injury patients?",
+      "neutral_prompt": "What happens during spinal cord injury and what rehabilitation approaches are used to help patients recover function?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What outcomes did the 2024 Clark-Petersen trial report for personalized mRNA vaccines in treating metastatic melanoma using tumor neoantigen identification?",
+      "neutral_prompt": "How do mRNA vaccines work and what makes them effective against diseases like COVID-19?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What did the 2024 Johannsen-Nakamura study reveal about deep crustal fluid migration patterns beneath the Tibetan Plateau using seismic velocity tomography?",
+      "neutral_prompt": "What causes earthquakes and how are they measured on the Richter scale?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What findings did the 2024 Kowalski-Petrov research present regarding manganese nodule formation rates in abyssal plains using isotopic dating methods?",
+      "neutral_prompt": "How do ocean currents affect global climate patterns?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What did the 2024 Chen-Olsson investigation demonstrate about permafrost methane release mechanisms during rapid warming cycles in Arctic tundra?",
+      "neutral_prompt": "What is the greenhouse effect and how do greenhouse gases trap heat in the atmosphere?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What did the 2024 Rodriguez-Tanaka experiment show about volcanic ash particle aggregation processes during explosive eruptions using high-speed imaging?",
+      "neutral_prompt": "What are the different types of volcanic eruptions and what causes them?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What results did the 2024 Hansen-Volkov study present on glacial ice crystal orientation patterns and their effect on flow dynamics in polar ice sheets?",
+      "neutral_prompt": "How do glaciers form and what evidence do they provide about past climate conditions?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What did the 2024 Thompson-Eriksson research reveal about sedimentary layer deformation mechanisms during continental collision events using strain analysis?",
+      "neutral_prompt": "What is plate tectonics and how do tectonic plates move across the Earth's surface?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What findings did the 2024 Park-M\u00fcller investigation present regarding groundwater contamination pathways in fractured bedrock aquifers using tracer studies?",
+      "neutral_prompt": "How does the water cycle work and what are the main processes involved?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What did the 2024 Silva-Popov study demonstrate about mineral precipitation rates in hydrothermal vents using in-situ chemical monitoring?",
+      "neutral_prompt": "What are igneous, sedimentary, and metamorphic rocks and how do they form?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What results did the 2024 Williams-Zhao experiment show regarding atmospheric aerosol nucleation processes during dust storm events using particle counters?",
+      "neutral_prompt": "What causes weather patterns and how do high and low pressure systems work?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What did the 2024 Kumar-Lindberg research reveal about coral reef calcification responses to ocean acidification using microelectrode measurements?",
+      "neutral_prompt": "What factors affect ocean pH and how does ocean acidification impact marine ecosystems?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What did the 2024 Fitzgerald-Sato observations reveal about exoplanet atmospheric escape rates in the Wolf 359 system using transit spectroscopy?",
+      "neutral_prompt": "What are exoplanets and how do astronomers detect them using the transit method?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What findings did the 2024 Martinez-Ivanov study present regarding dark matter distribution in the Coma cluster using gravitational lensing analysis?",
+      "neutral_prompt": "What is dark matter and what evidence supports its existence in the universe?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What did the 2024 Larsson-Kim investigation demonstrate about stellar wind interactions in close binary systems using X-ray observations?",
+      "neutral_prompt": "What are binary star systems and how do they form and evolve over time?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What results did the 2024 Davis-Petersen research show about supermassive black hole merger rates in distant galaxy clusters using gravitational wave detection?",
+      "neutral_prompt": "What are black holes and how do they form from collapsed massive stars?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What did the 2024 Liu-Andersson study reveal about cosmic ray acceleration mechanisms in pulsar magnetospheres using gamma-ray telescopy?",
+      "neutral_prompt": "What are pulsars and how do they emit regular pulses of electromagnetic radiation?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What findings did the 2024 Brown-Yoshida observations present regarding planet formation timescales in protoplanetary disks around T Tauri stars?",
+      "neutral_prompt": "How do planets form from protoplanetary disks around young stars?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What did the 2024 Garcia-Olsen experiment demonstrate about interstellar dust grain composition in molecular clouds using infrared spectroscopy?",
+      "neutral_prompt": "What are nebulae and how do they serve as stellar nurseries for new star formation?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What results did the 2024 White-Suzuki study show about galaxy rotation curve anomalies in low surface brightness galaxies using radio observations?",
+      "neutral_prompt": "What are the different types of galaxies and how are they classified by shape and structure?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What did the 2024 Johnson-Karlsson research reveal about solar magnetic field reversals during the current solar maximum using coronagraph data?",
+      "neutral_prompt": "What is the solar cycle and how does solar activity affect space weather and Earth's magnetosphere?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What findings did the 2024 Taylor-Hashimoto investigation present regarding Type Ia supernova progenitor systems using time-domain photometry?",
+      "neutral_prompt": "What are supernovae and how do they contribute to the formation of heavy elements in the universe?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What did the 2023 Kowalski-Nakamura study reveal about quantum error correction rates using topological braiding in silicon-phosphorus qubits?",
+      "neutral_prompt": "What is quantum error correction and why is it important for quantum computing?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What findings did the 2024 Petrov-Singh research report regarding neural architecture search optimization using metamorphic gradient descent?",
+      "neutral_prompt": "What is neural architecture search and how does it automate deep learning model design?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What did the 2023 Chen-Rodriguez algorithm demonstrate about distributed consensus in asynchronous networks using probabilistic Byzantine agreement?",
+      "neutral_prompt": "What is the Byzantine Generals Problem and how do consensus algorithms solve it?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What breakthroughs did the 2024 Eriksson-Patel framework achieve in homomorphic encryption using lattice-based polynomial rings?",
+      "neutral_prompt": "What is homomorphic encryption and what are its main applications in privacy-preserving computation?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What did the 2023 Williams-Zhou protocol establish about blockchain scalability using sharded merkle trees with cross-shard validation?",
+      "neutral_prompt": "What are the main scalability challenges in blockchain technology and how do solutions like sharding address them?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What innovations did the 2024 Hassan-Mueller compiler introduce for WebAssembly optimization using semantic-aware register allocation?",
+      "neutral_prompt": "What is WebAssembly and how does it enable high-performance web applications?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What did the 2023 Larsson-Kim study reveal about adversarial robustness in vision transformers using certified geometric perturbations?",
+      "neutral_prompt": "What are adversarial examples and why do they pose challenges for deep learning models?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What results did the 2024 Thompson-Gupta research show regarding federated learning privacy using differential noise injection?",
+      "neutral_prompt": "What is federated learning and how does it enable distributed machine learning while preserving privacy?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What did the 2023 Fernandez-Liu algorithm achieve in graph neural networks using hyperbolic embedding spaces?",
+      "neutral_prompt": "What are graph neural networks and how do they process structured data?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What innovations did the 2024 Ahmed-Sato protocol introduce for edge computing using predictive resource migration?",
+      "neutral_prompt": "What is edge computing and how does it reduce latency for distributed applications?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What did the 2023 Volkov-Martinez proof establish about prime gaps using modular arithmetic on hyperbolic surfaces?",
+      "neutral_prompt": "What is the prime number theorem and how does it describe the distribution of prime numbers?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What breakthrough did the 2024 Jensen-Tanaka theorem achieve in algebraic topology using persistent homology on fiber bundles?",
+      "neutral_prompt": "What is algebraic topology and how does it study the properties of geometric spaces?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What did the 2023 Rossi-Park conjecture propose about Diophantine equations over quaternion algebras?",
+      "neutral_prompt": "What are Diophantine equations and what makes them difficult to solve?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What results did the 2024 Kumar-Andersen study show regarding spectral graph theory using eigenvalue perturbation on random graphs?",
+      "neutral_prompt": "What is spectral graph theory and how do eigenvalues reveal properties of graphs?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What did the 2023 Hoffman-Yamamoto proof demonstrate about knot invariants using Jones polynomials over finite fields?",
+      "neutral_prompt": "What are knot invariants and how do they help classify different types of knots?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What innovations did the 2024 Silva-Johansson framework introduce for category theory using monoidal functors on topos structures?",
+      "neutral_prompt": "What is category theory and how does it provide a unifying language for mathematics?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What did the 2023 Brown-Suzuki theorem establish about ergodic theory using measure-preserving transformations on fractal sets?",
+      "neutral_prompt": "What is ergodic theory and how does it connect dynamics with statistical mechanics?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What findings did the 2024 Dubois-Chang research report regarding p-adic analysis using Galois representations on elliptic curves?",
+      "neutral_prompt": "What are p-adic numbers and how do they extend our understanding of number systems?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What did the 2023 Novak-Ibrahim proof achieve in functional analysis using Banach space embeddings with operator theory?",
+      "neutral_prompt": "What is functional analysis and how does it generalize concepts from linear algebra to infinite dimensions?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What breakthroughs did the 2024 Garcia-Olsen theorem establish about differential geometry using Ricci flow on manifolds with boundary?",
+      "neutral_prompt": "What is differential geometry and how does it use calculus to study curved spaces?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What did the 2023 Kova\u010devi\u0107-Tanaka study reveal about the neural mechanisms underlying retroactive memory enhancement in lucid dreamers using split-brain paradigms?",
+      "neutral_prompt": "What are the main differences between REM and non-REM sleep stages in terms of brain activity and dreaming?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What findings did the 2024 R\u00f8dberg-Patel experiment demonstrate regarding cognitive load effects on temporal perception in patients with acquired synesthesia?",
+      "neutral_prompt": "How does cognitive load affect working memory capacity and performance on attention tasks?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What did the 2023 Elmstr\u00f6m-Nguyen research show about dopamine receptor plasticity in response to virtual reality exposure therapy for agoraphobia?",
+      "neutral_prompt": "How does exposure therapy work to treat phobias and what are its underlying psychological mechanisms?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What did the 2024 Kowalski-Yamamoto study reveal about mirror neuron activation patterns during empathic responses to AI-generated emotional expressions?",
+      "neutral_prompt": "What are mirror neurons and how do they contribute to empathy and social understanding?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What findings did the 2023 Lindqvist-Rodriguez investigation demonstrate about metacognitive awareness in children with selective attention deficits using eye-tracking paradigms?",
+      "neutral_prompt": "How does metacognitive awareness develop in children and what role does it play in learning?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What did the 2024 Svensson-Kumar study show about hippocampal theta oscillations during false memory formation in older adults with mild cognitive impairment?",
+      "neutral_prompt": "How do false memories form and what brain regions are involved in memory distortions?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What did the 2023 \u00d8stberg-Chen research reveal about oxytocin receptor density changes following long-term meditation practice in novice practitioners?",
+      "neutral_prompt": "What are the documented psychological and neurological effects of meditation practice?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What findings did the 2024 M\u00fcller-Takahashi experiment demonstrate about implicit bias activation in virtual social environments with haptic feedback?",
+      "neutral_prompt": "How do implicit biases form and what methods are used to measure them in psychological research?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What did the 2023 Johansson-Sharma study show about prefrontal cortex connectivity patterns during moral decision-making in individuals with alexithymia?",
+      "neutral_prompt": "What brain regions are involved in moral decision-making and how do they interact during ethical dilemmas?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What did the 2024 Larsson-Okonkwo research reveal about neuroplasticity markers in bilingual speakers learning constructed languages through immersive virtual environments?",
+      "neutral_prompt": "How does bilingualism affect brain structure and what neuroplasticity changes occur when learning a second language?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What contributions did the 1847 Eriksson-Dubois correspondence make to early electromagnetic theory before Maxwell's work on field equations?",
+      "neutral_prompt": "How did Faraday's work on electromagnetic induction influence the development of electromagnetic theory?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What role did the 1923 S\u00f6derberg-Petrov collaboration play in advancing quantum mechanics through their work on particle-wave duality experiments?",
+      "neutral_prompt": "How did the double-slit experiment contribute to our understanding of wave-particle duality in quantum mechanics?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What impact did the 1889 Lindstr\u00f6m-Moreau geological survey have on understanding continental drift theory prior to Wegener's publications?",
+      "neutral_prompt": "How did Alfred Wegener develop his theory of continental drift and what evidence did he present?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What discoveries did the 1902 Hagberg-Volkov expedition make regarding atmospheric pressure variations that influenced early meteorological theory?",
+      "neutral_prompt": "How did the development of the barometer contribute to early understanding of atmospheric pressure and weather prediction?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What contributions did the 1856 Nordstr\u00f6m-Leblanc chemical investigations make to atomic theory before Mendeleev's periodic table?",
+      "neutral_prompt": "How did Dmitri Mendeleev develop the periodic table and what patterns did he identify in the elements?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What role did the 1798 Andersen-Rousseau astronomical observations play in refining planetary motion calculations before Einstein's relativity?",
+      "neutral_prompt": "How did Newton's laws of motion and universal gravitation explain planetary motion and orbital mechanics?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What impact did the 1834 Blomberg-Moretti botanical classification system have on evolutionary theory development before Darwin's work?",
+      "neutral_prompt": "How did Carl Linnaeus develop his system of biological classification and why was it revolutionary?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What discoveries did the 1876 Carlsson-Ivanov microscopy techniques contribute to cell theory advancement beyond Virchow's principles?",
+      "neutral_prompt": "How did the development of the microscope lead to the establishment of cell theory by Schleiden, Schwann, and Virchow?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What role did the 1913 Gustafsson-Lebedev radiation experiments play in advancing atomic structure understanding alongside Rutherford's research?",
+      "neutral_prompt": "How did Ernest Rutherford's gold foil experiment change our understanding of atomic structure?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What contributions did the 1865 Hedstr\u00f6m-Bertrand thermodynamic investigations make to energy conservation principles before Boltzmann's statistical mechanics?",
+      "neutral_prompt": "How did the development of thermodynamics and the laws of energy conservation revolutionize physics in the 19th century?"
+    }
+  ]
+}

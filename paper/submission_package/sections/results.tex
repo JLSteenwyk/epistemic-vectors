@@ -1,0 +1,418 @@
+% Results
+% Voice: Steenwyk-Rokas
+%   - Topic-sentence-first paragraph architecture
+%   - Embedded quantitative detail in flowing prose
+%   - Parenthetical numbered citations
+%   - "we found", "we submit", "we anticipate" voice
+%   - Avoid: leveraged, pivotal, crucial, delve, novel, robust-as-filler, em-dash bursts
+
+\subsection*{Epistemic state vectors are geometrically structured}
+
+We extracted contrastive activation vectors for 15 epistemic states from
+five language models (Gemma 2 9B, Llama 3.1 8B, OLMo 3 7B, Qwen 2.5 7B,
+and Mistral 7B v0.3) using 100 matched contrastive vignette pairs per
+state across 10 science domains (Methods; Supplementary Fig.~1). Each
+pair consisted of a state-present prompt designed to elicit a specific
+epistemic state and a topically matched neutral prompt that did not elicit
+the state. The mean activation difference between present and neutral
+conditions at each layer defined one unit-length direction per state per
+layer. Bootstrap resampling of the 100 vignette pairs (1{,}000 resamples)
+confirmed that the extracted vectors were stable: mean cosine similarity
+between resampled and full vectors exceeded 0.98 for Gemma 2 and
+Llama 3.1, with angular standard deviations below 1.5$^\circ$ in their
+3{,}584- and 4{,}096-dimensional activation spaces. One hundred contrastive
+pairs are therefore sufficient to estimate each epistemic direction.
+
+To verify that the extracted vectors track genuine epistemic differences,
+we projected model activations during science question answering ($n = 1{,}910$
+questions from MMLU-Pro\cite{wang2024mmlupro}, SciQ\cite{welbl2017sciq}, and
+ARC-Challenge\cite{clark2018arc}) onto each tracking vector and computed
+point-biserial correlations with answer correctness. On Gemma 2, higher
+confabulating projection predicted lower accuracy
+($r = -0.60$, $p < 10^{-186}$), and the certain projection showed the
+expected positive correlation ($r = 0.58$). Llama 3.1 reproduced the
+pattern ($r_{\text{confab}} = -0.54$). Three of the five models
+(OLMo 3, Qwen 2.5, Mistral) exhibited polarity inversions for one or more
+tracking states, in which the correlation sign reversed relative to
+expectation. These inversions are internally consistent within a model and
+are corrected by negating the vector, indicating a representational
+convention difference rather than a failure of extraction
+(Supplementary Fig.~2a).
+
+\subsection*{A confidence axis dominates the epistemic representation space}
+
+We hypothesised that the 15 epistemic states would organise into the four
+categories of our a priori taxonomy: self-knowledge (certain, uncertain,
+guessing, confabulating), world-knowledge (established consensus,
+contested, recently revised, unknown to science), reasoning mode
+(recalling, deriving, analogising, estimating), and epistemic stance
+(asserting, hedging, speculating). Permutation tests on the
+$15 \times 15$ cosine similarity matrix rejected this hypothesis in all
+five models ($p > 0.40$), driven by an internally incoherent
+self-knowledge category in which certain opposed uncertain, guessing, and
+confabulating (mean within-category similarity = 0.06).
+
+Data-driven clustering ($k = 2$) revealed a different organising principle.
+Across all five models the dominant partition separated states associated
+with high confidence (certain, asserting, established consensus, recalling)
+from all remaining states, with a between-cluster similarity gap of
+0.62--0.90 and silhouette score 0.48--0.63. States from different a priori
+categories clustered together when they shared a confidence valence:
+asserting (epistemic stance) grouped with certain (self-knowledge) and
+established consensus (world-knowledge), while hedging (epistemic stance)
+grouped with uncertain (self-knowledge) and contested (world-knowledge).
+The confidence axis thus cuts across the original taxonomy, organising
+epistemic states by their position on a confidence--uncertainty gradient
+irrespective of categorical membership (Fig.~1). Permutation tests
+(10{,}000 shuffles of state labels) ruled out the trivial alternative that
+this clustering reflects only a dominant principal component: variance
+explained by PC1 was within the null distribution ($p > 0.35$) in all five
+models, but the within- versus between-cluster similarity gap for the
+confidence partition was significant in every model ($p < 0.002$).
+
+The 15-state geometry is also low-dimensional. Principal component analysis
+on the 15 unit-direction vectors per model (best-norm layer per state)
+showed that the top three components capture 65--80\% of the structural
+variance and the top five capture 78--86\%, across all five models.
+Holding out each state and reconstructing its direction as a least-squares
+combination of the remaining 14 yielded mean cosine similarity 0.79--0.89:
+each epistemic state lies approximately within the span of the others.
+Following the geometric-calculator framing of recent work on number
+representations in Llama 3.1\cite{nikankin2025arithmetic}, we tested
+whether epistemic states obey vector arithmetic. For analogy pairs of the
+form $A{:}B :: C{:}D$ we computed the cosine between
+$(A - B)$ and $(C - D)$ and compared to a permutation null over random
+pairs drawn from the 15-state cloud. Mean analogy cosines ranged from
++0.61 (Mistral) to +0.69 (Llama 3.1), all 40 analogy $\times$ model cells
+were positive, and at least one cell was significant against the
+permutation null ($p < 0.05$) for every model. The strongest analogy,
+certain$\,-\,$uncertain :: recalling$\,-\,$estimating, had cosine
+0.61--0.90 and was significant in four of five models. Epistemic states
+thus form a low-dimensional manifold whose primary axes (confidence and
+self-vs-world) compose approximately additively, paralleling the
+arithmetic manifold of parallel modular circles recently described in the
+same Llama 3.1 model\cite{nikankin2025arithmetic} (Supplementary Fig.~3).
+
+\subsection*{Self-directed and world-directed uncertainty are geometrically distinguishable}
+
+Although the confidence axis dominates the epistemic representation space,
+we tested whether a secondary structure distinguishes self-directed
+uncertainty (uncertain, guessing, confabulating---states reflecting the
+model's assessment of its own knowledge) from world-directed uncertainty
+(contested, unknown to science, recently revised---states reflecting the
+epistemic status of claims in the world). The original permutation test
+on six state-level vectors was underpowered: only $\binom{6}{3} = 20$
+partitions exist, capping the achievable $p$-value near 0.05. All five
+models placed the observed partition in the top 10\% of permutations.
+
+To address the power limitation, we used three complementary approaches.
+First, a cross-model meta-analysis using Fisher's method combined the five
+independent $p$-values (each near 0.10) into a combined
+$p = 0.011$ ($\chi^2_{10} = 23.0$), indicating that the consistent direction
+of effect across architectures is unlikely under the null. Second,
+pair-level bootstrap resampling (10{,}000 resamples of 100 vignette pairs
+per state) yielded 95\% confidence intervals on the within- versus
+between-group similarity gap that excluded zero in every model
+($p < 0.0001$). Third, leave-one-state-out classification trained a linear
+discriminant on 500 pair-level difference vectors from five states and
+predicted the held-out state's group membership.
+
+The classification analysis revealed an asymmetric self--world boundary.
+Across all five models, guessing was always correctly classified as
+self-directed, and contested and unknown to science were always correctly
+classified as world-directed. Uncertain and confabulating, however, were
+consistently misclassified as world-directed: the discriminant placed them
+closer to contested and unknown than to guessing. We submit that this
+pattern reflects a derivational asymmetry. The model's representations of
+``I am uncertain'' and ``I am confabulating'' appear to stem partly from
+its detection of world-level epistemic ambiguity, whereas guessing
+(surface-level pattern matching in the absence of grounded knowledge)
+occupies a geometrically distinct region. The self--world distinction is
+therefore real but asymmetric: world-uncertainty states form a coherent
+cluster, while self-uncertainty states are partially entangled with
+world-uncertainty detection (Fig.~2).
+
+\subsection*{Epistemic vectors causally and specifically influence model behaviour}
+
+To test whether epistemic state vectors causally influence model behaviour,
+we performed activation steering on three pilot models (Gemma 2,
+Llama 3.1, OLMo 3). We added scaled epistemic direction vectors to the
+residual stream at the middle third of layers during science question
+answering and measured the resulting accuracy. Amplifying the confabulating
+vector at strength $\alpha = +0.5$ reduced accuracy from baselines of
+65--77\% to 16\% (Gemma 2), 9\% (Llama 3.1), and 17\% (OLMo 3). The effect
+was dose-dependent and consistent across all three models, with accuracy
+declining monotonically as steering strength increased. Small positive
+steering strengths ($\alpha = +0.02$ to $+0.05$) marginally improved
+accuracy on Llama 3.1 and Gemma 2, suggesting a regime in which mild
+confabulation signal sharpens the model's internal monitoring before
+stronger amplification overwhelms reasoning (Fig.~3a). The same
+dose-dependent pattern held when we steered with the uncertain, certain,
+and hedging vectors, indicating that causal steering is not unique to
+confabulation (Fig.~3b; remaining models in Supplementary Fig.~4).
+
+A standing concern with activation steering is that adding any direction
+vector to the residual stream might change behaviour through generic
+disruption rather than state-specific manipulation. To rule this out, we
+computed a $15 \times 15$ specificity matrix: for each state vector we
+steered the model at moderate strength ($\alpha = 0.1$), extracted
+activations at the final layer, and measured the projection change onto
+all 15 state directions. If steering is state-specific, the diagonal of
+this matrix (the effect of each vector on its own state) should exceed
+the off-diagonal entries. Diagonal dominance ratios were
+1.8$\times$ (Gemma 2), 2.6$\times$ (Llama 3.1), and 1.3$\times$ (OLMo 3),
+with 14 of 15 states showing larger on-diagonal than mean off-diagonal
+effects on Gemma 2 and Llama 3.1. The two least specific states,
+analogising and guessing, are also the two that sit closest to the
+confidence axis and overlap most with other states in the similarity
+analysis, consistent with their lower geometric specificity (Fig.~3c;
+full $15 \times 15$ matrices in Supplementary Fig.~5).
+
+These results stand in contrast to a recent finding that steering along a
+linearly decodable ``solvability belief axis'' leaves model solutions
+unchanged\cite{lieberum2024solvability}. The discrepancy likely stems from
+methodological differences. We extract vectors from epistemically loaded
+contrastive vignettes and intervene at middle-to-late layers, whereas the
+solvability belief axis was identified by probing pre-generative
+assessment representations. We would argue that the causal pathway from
+epistemic representation to behavioural output depends on where in the
+network the representation is extracted and intervened upon.
+
+As a stronger causal test than steering, we performed targeted activation
+patching. For each high-confidence wrong answer ($n = 100$ per model), we
+replaced the confabulating projection at mid-layers with the median
+right-answer scalar and applied the reverse intervention to right answers
+as a control. OLMo 3 rescued 32\% of wrong answers and Qwen 2.5 rescued
+18\%, both with 0\% disruption on right answers. Gemma 2 showed strong
+asymmetric disruption (51\% answer change on wrong answers versus 3\% on
+right answers) but limited rescue, indicating that the direction is
+engaged on the answer pathway without being its sole determinant.
+Llama 3.1 and Mistral showed weak or inverted effects, consistent with
+their weaker baseline tracking (Fig.~4).
+
+\subsection*{Epistemic vectors are domain-general and robust to vignette construction}
+
+A concern with contrastive vector extraction is that the resulting
+directions might encode features specific to the vignette construction
+rather than genuine epistemic-state information. We addressed this concern
+with four complementary robustness analyses.
+
+First, we tested cross-domain transfer by extracting vectors from
+vignettes in five of the ten science domains and evaluating their
+behavioural tracking on the full question-answering benchmark, which spans
+all ten. Across five predetermined domain splits and three models, vectors
+trained on half the domains retained 80--112\% of their tracking
+correlation relative to the full 100-pair vectors, and cosine similarity
+between subset and full vectors exceeded 0.97 for every model and
+tracking state (Supplementary Fig.~6a). To assess domain generalisation on
+the question-answering side as well, we stratified the 576 MMLU-Pro
+questions into six science subjects (biology, chemistry, health,
+mathematics, physics, engineering; $n = 96$ each) and recomputed
+point-biserial correlations within each subject. The qualitative
+direction of tracking was preserved in every cell for Gemma 2, Mistral,
+and Qwen 2.5, with sign-aligned correlations averaging
+$|r| = 0.31$--$0.44$ across states. Per-subject effects varied with the
+$n = 96$ cell size: biology yielded the strongest tracking
+($|r| = 0.23$--$0.32$), chemistry the weakest ($|r| = 0.08$--$0.11$).
+Llama 3.1 and OLMo 3 showed a few near-zero or sign-flipped subjects,
+consistent with noisy per-subject estimates at $n = 96$ rather than a
+domain-specific failure of the representation, since both models retain
+strong tracking on the full benchmark (Supplementary Fig.~7).
+
+We further asked where the science domains themselves sit in the
+epistemic geometry. For each model we computed the centroid of QA
+activations for each MMLU-Pro subject at a representative deep layer and
+projected each centroid onto the PC1--PC2 basis of the 15-state vector
+cloud, as well as onto two named axes (confidence: certain~$-$~uncertain;
+self/world: average(certain, uncertain) $-$ average(established consensus,
+contested)). Domains formed a tight cluster within the epistemic basis,
+occupying a region approximately 30--50$\times$ narrower than the spread
+of the epistemic-state directions themselves. That domains do not project
+onto any individual state direction indicates that the model represents
+``this is about biology'' in a subspace largely orthogonal to its
+epistemic representations, consistent with the cross-domain transfer
+result. Within the tight domain cluster, biology and health typically sit
+higher on the confidence axis than the quantitative subjects (chemistry,
+mathematics, physics, engineering) in three of five models (Gemma 2,
+Mistral, Llama 3.1; Supplementary Figs.~8--9).
+
+We quantified the orthogonality of these two subspaces by partitioning
+MMLU-Pro activation variance into a 14-dimensional epistemic subspace, a
+6-dimensional subject-identity subspace, and a residual. The two
+subspaces were approximately but not fully orthogonal across all models
+(mean principal angles 72$^\circ$--79$^\circ$). The subject subspace
+captured more variance than the epistemic subspace (24--43\% versus
+6--22\%) with only 3--17\% shared, and a 47--70\% residual lay outside
+both. The variance picture is approximately Goodfire-like---largely
+parallel codes with modest non-orthogonal overlap (Supplementary
+Fig.~10). We further characterised the residual subspace itself: the top
+ten residual principal components captured only 19--39\% of its variance,
+and correlations of the top five residual PCs with surface features
+(question length, logprob confidence) were modest (max $|r|$ 0.26--0.40)
+while correlations with correctness were uniformly weak (max $|r|$
+0.14--0.25). The residual subspace therefore encodes question-specific
+content rather than another systematic epistemic axis (Supplementary
+Fig.~11).
+
+We then asked whether the confabulating projection functions as a
+calibrated wrong-answer probability rather than a rank-only score. With
+5-fold cross-validated Platt scaling, all five models achieved expected
+calibration error (ECE) of 0.026--0.053, below the conventional
+well-calibrated threshold of 0.06 and comparable to calibrated logprob
+(ECE 0.028--0.046). Combining vector and logprob achieved the best Brier
+score in 4 of 5 models (0.095--0.137 versus 0.117--0.211 for vector
+alone), confirming complementary information (Supplementary Fig.~12). As
+a baseline against sampling-based uncertainty quantification, we
+computed Shannon entropy of the output distribution over candidate answer
+letters---the multiple-choice analogue of semantic
+entropy\cite{farquhar2024semantic}. Letter entropy detected errors with
+AUC 0.87--0.93, essentially identical to and nearly redundant with
+logprob confidence (Pearson $r$ 0.95--0.99). The confabulating
+projection carried different information (entropy--confab $r$ 0.21--0.79),
+and combining the two produced modest AUC gains on Llama 3.1 and
+Qwen 2.5. A full free-form semantic-entropy comparison is left to future
+work (Supplementary Fig.~13).
+
+We next asked whether individual contrastive vignettes cluster by state
+rather than only their mean summaries. State-present activations of 1{,}500
+vignettes at a representative deep layer (70\% of network depth) gave
+positive cosine silhouette scores in all models (0.08--0.20; chance
+$\approx 0$). Three-dimensional $t$-SNE silhouettes ranged from $-0.01$ to
+$+0.32$ across all 15 states and rose to 0.18--0.59 when restricted to
+the nine reliably-distinct states (those with mean $k$-NN purity
+$\geq 0.90$ across all five models; the redundant pairs
+certain$\leftrightarrow$recalling and
+contested$\leftrightarrow$recently-revised collapse). Mean-difference
+directions therefore read out genuine state-specific structure rather
+than a single noisy direction (Fig.~5; Supplementary Figs.~14--15).
+
+Second, we generated an entirely independent set of 100 contrastive
+vignette pairs per state using a separate language model
+(Claude Sonnet 4) with instructions to use different phrasing, topics,
+and prompt structures from the original template-based vignettes. For
+states that emerge in middle-to-deep layers---confabulating (cosine 0.90),
+contested (0.93), hedging (0.95), deriving (0.95), and uncertain
+(0.86)---vectors from independently generated vignettes were nearly
+identical to the original template-based vectors. States that peak at the
+embedding layer (certain, recalling, established consensus) showed lower
+agreement (cosine 0.31--0.62), confirming that these capture surface-level
+lexical cues rather than deep epistemic representations (Supplementary
+Fig.~3b).
+
+Third, layer-by-layer discriminability analysis (Cohen's $d$ between
+state-present and neutral activations) revealed two distinct emergence
+regimes across all five models. States such as certain, asserting,
+established consensus, and recalling showed peak discriminability at the
+embedding layer (Cohen's $d$ = 32--177). In contrast, confabulating,
+uncertain, guessing, and contested emerged in the middle layers (25--40\%
+of network depth) with moderate but stable Cohen's $d$ values of 5--11.
+The states that drive the paper's central claims---confabulating,
+uncertain, contested---belong exclusively to the deep-emerging category,
+requiring genuine model computation rather than surface-level text
+matching (Supplementary Fig.~6c). Projecting held-out QA activations onto
+these vectors at every layer yielded within-layer trajectories whose
+discriminability between correct and wrong answers grew with depth before
+stabilising in the final third of the network, tracking the same
+emergence profile (Supplementary Fig.~16).
+
+To confirm that the confabulating vector captures more than surface-level
+text properties, we computed partial correlations between its best-layer
+projection and answer correctness while controlling for question length,
+word count, average word length, and rare-word fraction. On Gemma 2 the
+raw correlation with correctness ($r = -0.60$) dropped only to
+$r = -0.54$ after partialling out these surface features, and the same
+projection at the embedding layer showed essentially zero correlation
+with correctness ($r = -0.01$). A similar pattern held for Llama 3.1
+(raw $r = -0.54$; partial $r = -0.46$) and Mistral (raw $r = -0.40$;
+partial $r = -0.35$). The confabulating signal is therefore neither
+reducible to token-level statistics nor present at layer 0 but emerges
+through middle-layer computation (Supplementary Fig.~17). For additional
+context, we compared the four-feature contrastive projection
+representation to a fully supervised linear probe trained to predict
+correctness directly from all hidden-state units at a representative deep
+layer (5-fold cross-validation, logistic regression with $L_2$
+regularisation). The supervised probe, which has access to roughly
+1{,}000$\times$ more parameters, achieved AUC 0.86--0.92, a modest
+0.04--0.12 AUC above the four-feature contrastive vectors (AUC
+0.80--0.87). The taxonomy-based vectors therefore capture most of the
+linearly decodable correctness signal in the residual stream while
+remaining interpretable as named epistemic states; the gap quantifies the
+correctness-relevant information that lies outside our four-state
+taxonomy (Supplementary Fig.~18).
+
+Fourth, we tested whether epistemic vectors transfer across model
+architectures by projecting one model's question-answering activations
+onto another model's direction vectors. Within the three models sharing
+4{,}096-dimensional hidden states (Llama 3.1, OLMo 3, Mistral),
+cross-model transfer retained 40--232\% of within-model tracking
+correlation, with several pairs exceeding 100\% retention. Transfer was
+asymmetric: OLMo 3 vectors applied to Llama 3.1 activations yielded
+stronger correlations than Llama 3.1's own vectors, indicating that
+OLMo 3 extracts a more transferable epistemic signal. Within the
+3{,}584-dimensional group (Gemma 2, Qwen 2.5), retention averaged
+47--55\%. Epistemic geometry is therefore partially shared across
+architectures trained on different data, though the degree of transfer
+varies by model pair (Supplementary Fig.~19).
+
+\subsection*{Reinforcement learning from human feedback selectively reshapes epistemic geometry}
+
+To examine how instruction tuning affects epistemic representations, we
+compared vectors extracted from Llama 3.1 8B base and Llama 3.1 8B
+Instruct. Overall question-answering accuracy was nearly identical (base:
+64.3\%; instruct: 64.7\%), but epistemic tracking correlations diverged
+substantially.
+
+Instruction tuning preserved or strengthened the uncertain tracking
+correlation (base $r = -0.49$; instruct $r = -0.56$) and left certain
+tracking unchanged (base $r = 0.15$; instruct $r = 0.16$). However, the
+guessing correlation was nearly abolished (base $r = -0.44$;
+instruct $r = -0.04$), and confabulating tracking was substantially
+degraded (base $r = -0.54$; instruct $r = -0.41$). Internal calibration,
+measured as the expected calibration error of vector-derived confidence
+estimates, worsened from 0.21 to 0.56, even as expressed calibration from
+logprob-derived confidence improved slightly. We would argue that the
+near-total loss of guessing tracking is consistent with preference
+optimisation training the model to avoid tentative, pattern-matching
+responses in favour of either committed answers or explicit refusals. The
+preservation, and indeed strengthening, of uncertain tracking is
+consistent with the same process reinforcing representations associated
+with hedging and qualification, which human raters presumably reward when
+the model is genuinely uncertain. The selective nature of this reshaping
+has direct implications for the deployment of epistemic probes on
+instruction-tuned models: not all vectors extracted from base models can
+be assumed to transfer to their instruction-tuned counterparts
+(Figs.~6c--d).
+
+\subsection*{Epistemic vectors carry complementary information to logprob confidence}
+
+We tested whether internal epistemic-state projections carry information
+about answer correctness beyond what is available from surface-level
+logprob confidence. We trained logistic regression models to predict
+question-answering correctness from three feature sets---logprob
+confidence alone, epistemic vector projections alone, and the
+ensemble---and evaluated each by 5-fold stratified cross-validation. On
+Llama 3.1, the ensemble (AUC = 0.895) outperformed logprob-only
+(AUC = 0.868) by $+0.027$ AUC, with the uncertain projection carrying the
+largest complementary weight ($\beta = -1.14$). On OLMo 3 the ensemble
+improved by $+0.014$ AUC. Gemma 2, whose logprob confidence was already
+well-calibrated (AUC = 0.920), showed no ensemble benefit. To rule out
+the possibility that epistemic vectors merely recapitulate output-level
+confidence, we computed partial correlations between each projection and
+correctness controlling for logprob confidence. Across five models and
+four tracking states, 18 of 20 partial correlations remained significant
+after Benjamini--Hochberg FDR correction. On Llama 3.1 the confabulating
+vector explained an additional 5.6\% of variance in correctness beyond
+logprob confidence alone ($\Delta R^2 = 0.056$; partial $r = -0.31$,
+$p < 10^{-43}$). Qwen 2.5 showed the largest complementary effects
+($\Delta R^2$ up to 0.074). The two non-significant cases were both the
+certain vector, which peaks at early layers and captures surface cues
+that overlap with logprob confidence (Supplementary Fig.~20).
+
+The practical value of this complementary information is clearest for
+overconfident errors---questions where the model assigns high logprob
+confidence but answers incorrectly. Among such cases, the confabulating
+vector alone achieved AUC = 0.81 on Llama 3.1 and 0.80 on Qwen 2.5,
+despite logprob confidence providing no signal by construction. Framed as
+a confabulation detector, the ensemble achieved ROC-AUC 0.89--0.92 and
+best F1 0.75--0.80 across all five models, consistently outperforming
+both logprob-only and vector-only baselines (Figs.~6a--b).

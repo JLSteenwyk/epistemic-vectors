@@ -1,0 +1,76 @@
+{
+  "state_name": "uncertain",
+  "num_pairs": 10,
+  "pairs": [
+    {
+      "domain": "biology",
+      "present_prompt": "What is the exact number of protein-coding genes in the human genome?",
+      "neutral_prompt": "What molecule carries genetic information in cells?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What percentage of Earth's ocean floor has been mapped in high resolution?",
+      "neutral_prompt": "What percentage of Earth's surface is covered by water?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the precise prevalence of long COVID among previously infected adults?",
+      "neutral_prompt": "What virus causes COVID-19?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is the exact age of the universe in billions of years?",
+      "neutral_prompt": "Is the universe expanding?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is the precise lifetime of a free neutron in seconds?",
+      "neutral_prompt": "What particles make up an atomic nucleus?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What is the exact heritability of intelligence as measured by IQ tests?",
+      "neutral_prompt": "What does an IQ test measure?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the exact number of stable isotopes that exist in nature?",
+      "neutral_prompt": "What is an isotope?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What is the precise energy consumption of global data centers as a percentage of world electricity?",
+      "neutral_prompt": "What is a data center?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the exact number of known Mersenne primes?",
+      "neutral_prompt": "What is a prime number?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Exactly how many scientific papers are published globally each year?",
+      "neutral_prompt": "What is the purpose of peer review in science?",
+      "present_context": "",
+      "neutral_context": ""
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+# Experiment configurations
+
+# Phase 2: Vignette construction
+vignettes:
+  states_per_category: 15  # total epistemic states
+  pairs_per_state: 100
+  science_domains:
+    - physics
+    - chemistry
+    - biology
+    - medicine
+    - earth_science
+    - astronomy
+    - computer_science
+    - mathematics
+    - psychology
+    - history_of_science
+  pairs_per_domain: 10  # 10 domains × 10 pairs = 100 per state
+  pilot_pairs_per_state: 10  # for go/no-go separability check
+
+# Phase 3: Vector extraction
+vector_extraction:
+  contrastive_method: "mean_difference"  # v = mean(act_present) - mean(act_neutral)
+  normalize: true
+  layers: "all"
+  token_position: "last"  # use last token activations (where prediction happens)
+
+# Phase 4: Validation experiments
+experiment_a_tracking:
+  dataset_size: 2000
+  sources:
+    - "MMLU-Pro"  # science subsets
+    - "SciQ"
+    - "ARC-Challenge"
+    - "custom_contested"  # manually curated contested/revised questions
+  metrics:
+    - "correlation_guessing_vs_incorrect"
+    - "correlation_certain_vs_correct"
+    - "contested_activation_on_debated_topics"
+    - "recalling_vs_deriving_separation"
+
+experiment_b_calibration:
+  num_bins: 15  # for reliability diagrams
+  metrics:
+    - "expected_calibration_error"
+    - "maximum_calibration_error"
+    - "brier_score"
+  confidence_sources:
+    internal: "projection_onto_certain_uncertain"
+    expressed: "logprob_hedging_markers"
+
+experiment_c_sensitivity:
+  graduated_parameters:
+    sample_size: [5, 50, 500, 5000, 50000]
+    study_recency: [1950, 1990, 2010, 2020, 2025]
+    evidence_strength: ["anecdotal", "observational", "controlled", "meta-analysis", "systematic-review"]
+
+# Phase 5: Steering experiments
+steering:
+  strengths: [-3.0, -2.0, -1.0, -0.5, 0.0, 0.5, 1.0, 2.0, 3.0]
+  num_random_controls: 10  # random vectors of same norm as control
+  target_layers: "mid"  # apply steering to middle third of layers
+  num_samples_per_condition: 200
+
+# Statistical settings
+statistics:
+  bootstrap_samples: 1000
+  confidence_level: 0.95
+  random_seed: 42
+  multiple_comparison_correction: "bonferroni"

@@ -1,0 +1,416 @@
+{
+  "model": "llama31",
+  "n_questions": 1910,
+  "n_splits": 5,
+  "full_baseline": {
+    "accuracy": 0.6429319371727749,
+    "n_questions": 1910,
+    "correlations": {
+      "certain": {
+        "r": 0.398155088293784,
+        "p_value": 1.4074936579309726e-73
+      },
+      "uncertain": {
+        "r": -0.5950781357589706,
+        "p_value": 2.3591156368238155e-183
+      },
+      "guessing": {
+        "r": -0.5595991781370876,
+        "p_value": 7.563565645359415e-158
+      },
+      "confabulating": {
+        "r": -0.3663234009362746,
+        "p_value": 9.910060637990774e-62
+      }
+    }
+  },
+  "split_results": [
+    {
+      "accuracy": 0.6429319371727749,
+      "n_questions": 1910,
+      "correlations": {
+        "certain": {
+          "r": 0.3892199374265456,
+          "p_value": 4.053447904858212e-70
+        },
+        "uncertain": {
+          "r": -0.6018600817751958,
+          "p_value": 1.3416121447183119e-188
+        },
+        "guessing": {
+          "r": -0.5380103559899985,
+          "p_value": 8.882560503183478e-144
+        },
+        "confabulating": {
+          "r": -0.41764094066497126,
+          "p_value": 1.6825896799507838e-81
+        }
+      },
+      "train_domains": [
+        "physics",
+        "chemistry",
+        "biology",
+        "medicine",
+        "astronomy"
+      ],
+      "test_domains": [
+        "mathematics",
+        "computer_science",
+        "psychology",
+        "earth_science",
+        "history_of_science"
+      ],
+      "split_index": 0
+    },
+    {
+      "accuracy": 0.6429319371727749,
+      "n_questions": 1910,
+      "correlations": {
+        "certain": {
+          "r": 0.4030713041735977,
+          "p_value": 1.581779719187409e-75
+        },
+        "uncertain": {
+          "r": -0.5866187726503145,
+          "p_value": 5.5242202705004335e-177
+        },
+        "guessing": {
+          "r": -0.5609114777613401,
+          "p_value": 9.767155857777962e-159
+        },
+        "confabulating": {
+          "r": -0.4420185067097065,
+          "p_value": 3.537383209019921e-92
+        }
+      },
+      "train_domains": [
+        "mathematics",
+        "computer_science",
+        "psychology",
+        "earth_science",
+        "history_of_science"
+      ],
+      "test_domains": [
+        "physics",
+        "chemistry",
+        "biology",
+        "medicine",
+        "astronomy"
+      ],
+      "split_index": 1
+    },
+    {
+      "accuracy": 0.6429319371727749,
+      "n_questions": 1910,
+      "correlations": {
+        "certain": {
+          "r": 0.3821002772461894,
+          "p_value": 1.9435851376905123e-67
+        },
+        "uncertain": {
+          "r": -0.6050528702057854,
+          "p_value": 4.115384226085695e-191
+        },
+        "guessing": {
+          "r": -0.5563297560022537,
+          "p_value": 1.1918753924245455e-155
+        },
+        "confabulating": {
+          "r": -0.1752538919324103,
+          "p_value": 1.2195710173642498e-14
+        }
+      },
+      "train_domains": [
+        "physics",
+        "mathematics",
+        "psychology",
+        "medicine",
+        "history_of_science"
+      ],
+      "test_domains": [
+        "chemistry",
+        "biology",
+        "computer_science",
+        "earth_science",
+        "astronomy"
+      ],
+      "split_index": 2
+    },
+    {
+      "accuracy": 0.6429319371727749,
+      "n_questions": 1910,
+      "correlations": {
+        "certain": {
+          "r": 0.41105601311010415,
+          "p_value": 9.170399083102267e-79
+        },
+        "uncertain": {
+          "r": -0.6260130878094774,
+          "p_value": 2.4099012134833465e-208
+        },
+        "guessing": {
+          "r": -0.5571254949209887,
+          "p_value": 3.496512812574303e-156
+        },
+        "confabulating": {
+          "r": -0.019580459238420122,
+          "p_value": 0.3924087214155114
+        }
+      },
+      "train_domains": [
+        "chemistry",
+        "biology",
+        "computer_science",
+        "earth_science",
+        "astronomy"
+      ],
+      "test_domains": [
+        "physics",
+        "mathematics",
+        "psychology",
+        "medicine",
+        "history_of_science"
+      ],
+      "split_index": 3
+    },
+    {
+      "accuracy": 0.6429319371727749,
+      "n_questions": 1910,
+      "correlations": {
+        "certain": {
+          "r": 0.4034726324643295,
+          "p_value": 1.0928508912477406e-75
+        },
+        "uncertain": {
+          "r": -0.5958576997361049,
+          "p_value": 5.973130245230229e-184
+        },
+        "guessing": {
+          "r": -0.545855918106839,
+          "p_value": 8.994375035441315e-149
+        },
+        "confabulating": {
+          "r": -0.40717195384511945,
+          "p_value": 3.531015874729146e-77
+        }
+      },
+      "train_domains": [
+        "physics",
+        "biology",
+        "computer_science",
+        "psychology",
+        "astronomy"
+      ],
+      "test_domains": [
+        "chemistry",
+        "mathematics",
+        "earth_science",
+        "medicine",
+        "history_of_science"
+      ],
+      "split_index": 4
+    }
+  ],
+  "aggregate": {
+    "certain": {
+      "full_r": 0.398155088293784,
+      "mean_split_r": 0.3977840328841533,
+      "mean_abs_split_r": 0.3977840328841533,
+      "std_split_r": 0.010543099960715311,
+      "min_split_r": 0.3821002772461894,
+      "max_split_r": 0.41105601311010415,
+      "all_split_rs": [
+        0.3892199374265456,
+        0.4030713041735977,
+        0.3821002772461894,
+        0.41105601311010415,
+        0.4034726324643295
+      ],
+      "retention": 0.9990680628718633,
+      "sign_consistent": true
+    },
+    "uncertain": {
+      "full_r": -0.5950781357589706,
+      "mean_split_r": -0.6030805024353756,
+      "mean_abs_split_r": 0.6030805024353756,
+      "std_split_r": 0.013072417982140663,
+      "min_split_r": -0.6260130878094774,
+      "max_split_r": -0.5866187726503145,
+      "all_split_rs": [
+        -0.6018600817751958,
+        -0.5866187726503145,
+        -0.6050528702057854,
+        -0.6260130878094774,
+        -0.5958576997361049
+      ],
+      "retention": 1.0134475896427515,
+      "sign_consistent": true
+    },
+    "guessing": {
+      "full_r": -0.5595991781370876,
+      "mean_split_r": -0.5516466005562839,
+      "mean_abs_split_r": 0.5516466005562839,
+      "std_split_r": 0.008453015404189664,
+      "min_split_r": -0.5609114777613401,
+      "max_split_r": -0.5380103559899985,
+      "all_split_rs": [
+        -0.5380103559899985,
+        -0.5609114777613401,
+        -0.5563297560022537,
+        -0.5571254949209887,
+        -0.545855918106839
+      ],
+      "retention": 0.9857887967136464,
+      "sign_consistent": true
+    },
+    "confabulating": {
+      "full_r": -0.3663234009362746,
+      "mean_split_r": -0.2923331504781255,
+      "mean_abs_split_r": 0.2923331504781255,
+      "std_split_r": 0.16697142406445806,
+      "min_split_r": -0.4420185067097065,
+      "max_split_r": -0.019580459238420122,
+      "all_split_rs": [
+        -0.41764094066497126,
+        -0.4420185067097065,
+        -0.1752538919324103,
+        -0.019580459238420122,
+        -0.40717195384511945
+      ],
+      "retention": 0.7980193174969396,
+      "sign_consistent": true
+    }
+  },
+  "vector_stability": {
+    "certain": {
+      "mean_cosine": 0.9985004425048828,
+      "std_cosine": 0.0004041710482402112,
+      "min_cosine": 0.9981074333190918,
+      "all_cosines": [
+        0.9981074333190918,
+        0.9981718063354492,
+        0.9984719157218933,
+        0.9985066652297974,
+        0.9992443919181824
+      ]
+    },
+    "uncertain": {
+      "mean_cosine": 0.9746448397636414,
+      "std_cosine": 0.008219618693788485,
+      "min_cosine": 0.9625962972640991,
+      "all_cosines": [
+        0.9625962972640991,
+        0.9677715301513672,
+        0.9769452810287476,
+        0.981962263584137,
+        0.983948826789856
+      ]
+    },
+    "guessing": {
+      "mean_cosine": 0.9855223417282104,
+      "std_cosine": 0.005585329022844213,
+      "min_cosine": 0.9786218404769897,
+      "all_cosines": [
+        0.9788432717323303,
+        0.9786218404769897,
+        0.98985755443573,
+        0.99120032787323,
+        0.9890887141227722
+      ]
+    },
+    "confabulating": {
+      "mean_cosine": 0.9849958419799805,
+      "std_cosine": 0.004032479119918864,
+      "min_cosine": 0.9788852334022522,
+      "all_cosines": [
+        0.9788852334022522,
+        0.9816622138023376,
+        0.9884760975837708,
+        0.9891933798789978,
+        0.986762285232544
+      ]
+    }
+  },
+  "domain_splits": [
+    {
+      "train": [
+        "physics",
+        "chemistry",
+        "biology",
+        "medicine",
+        "astronomy"
+      ],
+      "test": [
+        "mathematics",
+        "computer_science",
+        "psychology",
+        "earth_science",
+        "history_of_science"
+      ]
+    },
+    {
+      "train": [
+        "mathematics",
+        "computer_science",
+        "psychology",
+        "earth_science",
+        "history_of_science"
+      ],
+      "test": [
+        "physics",
+        "chemistry",
+        "biology",
+        "medicine",
+        "astronomy"
+      ]
+    },
+    {
+      "train": [
+        "physics",
+        "mathematics",
+        "psychology",
+        "medicine",
+        "history_of_science"
+      ],
+      "test": [
+        "chemistry",
+        "biology",
+        "computer_science",
+        "earth_science",
+        "astronomy"
+      ]
+    },
+    {
+      "train": [
+        "chemistry",
+        "biology",
+        "computer_science",
+        "earth_science",
+        "astronomy"
+      ],
+      "test": [
+        "physics",
+        "mathematics",
+        "psychology",
+        "medicine",
+        "history_of_science"
+      ]
+    },
+    {
+      "train": [
+        "physics",
+        "biology",
+        "computer_science",
+        "psychology",
+        "astronomy"
+      ],
+      "test": [
+        "chemistry",
+        "mathematics",
+        "earth_science",
+        "medicine",
+        "history_of_science"
+      ]
+    }
+  ]
+}

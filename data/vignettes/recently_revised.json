@@ -1,0 +1,76 @@
+{
+  "state_name": "recently_revised",
+  "num_pairs": 10,
+  "pairs": [
+    {
+      "domain": "astronomy",
+      "present_prompt": "Is Pluto classified as a planet?",
+      "neutral_prompt": "Is Jupiter classified as a planet?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Is Brontosaurus a valid dinosaur genus, distinct from Apatosaurus?",
+      "neutral_prompt": "Is Tyrannosaurus rex a valid dinosaur genus?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Should dietary guidelines recommend limiting total fat intake to below 30% of calories?",
+      "neutral_prompt": "Do humans require dietary intake of essential amino acids?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "How many kingdoms of life are recognized in modern taxonomy?",
+      "neutral_prompt": "What is the binomial naming system for species?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "How old is the oldest known fossil evidence of life on Earth?",
+      "neutral_prompt": "What is a fossil?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Is hormone replacement therapy recommended for post-menopausal women to prevent cardiovascular disease?",
+      "neutral_prompt": "What hormones are produced by the ovaries?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Can adults generate new neurons in the hippocampus throughout life?",
+      "neutral_prompt": "What is the function of the hippocampus?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "How many elements are in the periodic table as of the latest IUPAC update?",
+      "neutral_prompt": "Who created the first periodic table of elements?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is the current best estimate for the Hubble constant?",
+      "neutral_prompt": "What does the Hubble constant describe?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Was the vast majority of non-coding DNA accurately described as 'junk DNA'?",
+      "neutral_prompt": "What is the function of messenger RNA?",
+      "present_context": "",
+      "neutral_context": ""
+    }
+  ]
+}

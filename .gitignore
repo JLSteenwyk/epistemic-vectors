@@ -1,0 +1,73 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Large data — held on figshare, not GitHub
+data/vectors/
+data/qa_cache/
+data/vignettes/*.json           # legacy 10-pair set (superseded by vignettes_full/)
+
+# Paper build artefacts
+paper/*.pdf
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.bbl
+paper/*.blg
+paper/*.toc
+paper/*.synctex.gz
+paper/*.fdb_latexmk
+paper/*.fls
+paper/manuscript.docx
+
+# figshare packaging outputs (produced by figshare_package/package.sh)
+figshare_package/figshare_deposit.zip
+figshare_package/CHECKSUMS.txt
+figshare_package/*.tar.gz
+
+# Model weights (never commit)
+models/
+*.bin
+*.safetensors
+*.gguf
+*.pt
+*.pth
+
+# Notebooks
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Experiment outputs
+*.log
+logs/
+wandb/
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+credentials*
+api_key*
+
+# Claude Code
+claude_resume.sh
+.claude/

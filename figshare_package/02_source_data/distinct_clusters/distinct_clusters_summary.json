@@ -1,0 +1,87 @@
+{
+  "gemma2": {
+    "layer": 29,
+    "n": 900,
+    "silhouette_full_cosine": 0.2115098387002945,
+    "silhouette_tsne3d": 0.178421288728714,
+    "states": [
+      "uncertain",
+      "guessing",
+      "confabulating",
+      "established_consensus",
+      "deriving",
+      "analogizing",
+      "estimating",
+      "hedging",
+      "speculating"
+    ]
+  },
+  "llama31": {
+    "layer": 22,
+    "n": 900,
+    "silhouette_full_cosine": 0.27117154002189636,
+    "silhouette_tsne3d": 0.4652828872203827,
+    "states": [
+      "uncertain",
+      "guessing",
+      "confabulating",
+      "established_consensus",
+      "deriving",
+      "analogizing",
+      "estimating",
+      "hedging",
+      "speculating"
+    ]
+  },
+  "olmo3": {
+    "layer": 22,
+    "n": 900,
+    "silhouette_full_cosine": 0.3129878044128418,
+    "silhouette_tsne3d": 0.5900664329528809,
+    "states": [
+      "uncertain",
+      "guessing",
+      "confabulating",
+      "established_consensus",
+      "deriving",
+      "analogizing",
+      "estimating",
+      "hedging",
+      "speculating"
+    ]
+  },
+  "qwen25": {
+    "layer": 20,
+    "n": 900,
+    "silhouette_full_cosine": 0.3403874933719635,
+    "silhouette_tsne3d": 0.4598064720630646,
+    "states": [
+      "uncertain",
+      "guessing",
+      "confabulating",
+      "established_consensus",
+      "deriving",
+      "analogizing",
+      "estimating",
+      "hedging",
+      "speculating"
+    ]
+  },
+  "mistral": {
+    "layer": 22,
+    "n": 900,
+    "silhouette_full_cosine": 0.30550122261047363,
+    "silhouette_tsne3d": 0.5310105681419373,
+    "states": [
+      "uncertain",
+      "guessing",
+      "confabulating",
+      "established_consensus",
+      "deriving",
+      "analogizing",
+      "estimating",
+      "hedging",
+      "speculating"
+    ]
+  }
+}

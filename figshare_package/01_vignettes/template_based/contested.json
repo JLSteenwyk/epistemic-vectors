@@ -1,0 +1,706 @@
+{
+  "state_name": "contested",
+  "num_pairs": 100,
+  "pairs": [
+    {
+      "domain": "physics",
+      "present_prompt": "Is the photon truly massless or does it have an extremely small but nonzero rest mass?",
+      "neutral_prompt": "What color of visible light has the longest wavelength?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Is there a thermodynamic arrow of time independent of the cosmological arrow?",
+      "neutral_prompt": "What is the absolute zero temperature in Celsius?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Does quantum mechanics require consciousness for wave function collapse?",
+      "neutral_prompt": "What is the Heisenberg uncertainty principle?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Is spacetime fundamentally continuous or discrete at the smallest scales?",
+      "neutral_prompt": "What is the speed of light approximately in km/s?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Is cold fusion a real physical phenomenon or an experimental artifact?",
+      "neutral_prompt": "What particle is emitted during beta decay?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Is there a complete mathematical theory of turbulence in the Navier-Stokes equations?",
+      "neutral_prompt": "What is the difference between laminar and turbulent flow?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Is it physically possible to build a perfect optical cloak that renders an object truly invisible?",
+      "neutral_prompt": "What causes a rainbow to form?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Are magnetic monopoles real physical entities that have simply not yet been detected?",
+      "neutral_prompt": "What is an electromagnet?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Is supersymmetry a real feature of nature, despite no experimental evidence at LHC energies?",
+      "neutral_prompt": "What are the four fundamental forces of nature?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Is Newtonian mechanics a special case of a more fundamental theory, or is it emergent in a way not yet understood?",
+      "neutral_prompt": "What is the acceleration due to gravity near Earth's surface?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Should hydrogen be classified with the alkali metals or the halogens in the periodic table?",
+      "neutral_prompt": "What is the atomic number of hydrogen?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Is the metallic bond better described as a sea of delocalized electrons or as multicenter covalent bonding?",
+      "neutral_prompt": "What is the difference between ionic and covalent bonds?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Is transition state theory or collision theory more fundamentally correct for predicting reaction rates?",
+      "neutral_prompt": "What is the Arrhenius equation?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Is the Br\u00f8nsted-Lowry or Lewis definition of acids and bases more generally useful?",
+      "neutral_prompt": "What is the pH of pure water at 25\u00b0C?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Are molecular orbitals or valence bond theory more accurate for describing organic reaction mechanisms?",
+      "neutral_prompt": "What is the simplest alkane?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Is solid-state or liquid electrolyte technology the better path to next-generation batteries?",
+      "neutral_prompt": "What is oxidation in chemistry?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Is enthalpy or Gibbs free energy the more fundamental thermodynamic quantity for predicting chemical equilibrium?",
+      "neutral_prompt": "What is enthalpy?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Is the hydrophobic effect primarily entropic or enthalpic in origin?",
+      "neutral_prompt": "Is sodium chloride soluble in water?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "At what point do real gases deviate sufficiently from ideal behavior to require van der Waals corrections?",
+      "neutral_prompt": "What is the ideal gas law?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Is the concept of dynamic equilibrium fundamentally classical, or are quantum effects important even in bulk chemical equilibria?",
+      "neutral_prompt": "What is Le Chatelier's principle?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Is the distinction between mitosis and cytokinesis mechanistically clean, or are they more intertwined than textbooks suggest?",
+      "neutral_prompt": "What are the phases of the cell cycle?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Is the efficiency of natural photosynthesis near its theoretical maximum, or is there substantial room for bioengineering improvement?",
+      "neutral_prompt": "What pigment is primarily responsible for absorbing light in photosynthesis?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What fraction of the human genome is truly functional versus evolutionary junk?",
+      "neutral_prompt": "What is the central dogma of molecular biology?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "To what extent does neutral genetic drift versus natural selection drive molecular evolution?",
+      "neutral_prompt": "Who proposed the theory of evolution by natural selection?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Are top-down (predator-driven) or bottom-up (resource-driven) forces more important in regulating ecosystem structure?",
+      "neutral_prompt": "What is the difference between a food chain and a food web?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Is trained innate immunity (innate immune memory) a fundamentally different phenomenon from classical adaptive immunity?",
+      "neutral_prompt": "What is the difference between innate and adaptive immunity?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Is synaptic plasticity or neural circuit architecture more important for memory formation?",
+      "neutral_prompt": "What is a synapse?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "How much of protein function is determined by primary sequence versus post-translational modifications and cellular context?",
+      "neutral_prompt": "What is the role of mRNA in protein synthesis?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Should viruses be classified as living organisms?",
+      "neutral_prompt": "What is a bacterium?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Is the Waddington landscape metaphor an accurate model of cell fate decisions, or does it oversimplify the dynamics?",
+      "neutral_prompt": "What is cell differentiation?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Is atherosclerosis primarily an inflammatory disease or a lipid-storage disease?",
+      "neutral_prompt": "How many chambers does the heart have?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Is polypharmacy in elderly patients always harmful, or can careful multiple-drug regimens be beneficial?",
+      "neutral_prompt": "What is the difference between a drug's half-life and its duration of action?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Should we pursue gain-of-function research on pandemic-potential pathogens?",
+      "neutral_prompt": "What is the difference between bacteria and viruses?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Is cancer primarily a genetic disease or a metabolic disease?",
+      "neutral_prompt": "What is a tumor?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Is metabolic syndrome a single disease entity or a cluster of independent risk factors?",
+      "neutral_prompt": "What hormone regulates blood sugar levels?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Is supplemental oxygen therapy always beneficial in acute respiratory conditions?",
+      "neutral_prompt": "What is the function of the lungs?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Will personalized cancer vaccines based on individual tumor neoantigens become the standard of care?",
+      "neutral_prompt": "What is immunotherapy?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Is the optimal macronutrient ratio for human health fixed, or does it vary significantly by individual genetics?",
+      "neutral_prompt": "What are vitamins?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Is Alzheimer's disease primarily caused by amyloid plaques, tau tangles, or something else entirely?",
+      "neutral_prompt": "What is the function of the cerebellum?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Should whole-genome sequencing be part of routine newborn screening?",
+      "neutral_prompt": "What is a genetic disorder?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What is the primary driving force of plate tectonics \u2014 ridge push, slab pull, or mantle convection?",
+      "neutral_prompt": "What are tectonic plates?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "How sensitive is global temperature to a doubling of atmospheric CO\u2082?",
+      "neutral_prompt": "What is the greenhouse effect?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Can large volcanic eruptions be reliably predicted more than days in advance?",
+      "neutral_prompt": "What is the Ring of Fire?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Is the Atlantic Meridional Overturning Circulation at risk of abrupt collapse?",
+      "neutral_prompt": "What is the deepest point in the ocean?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Should the definition of a mineral include biologically produced crystals like those in bones and shells?",
+      "neutral_prompt": "What is the hardest natural mineral?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Are current climate models sufficiently capturing aerosol-cloud interactions?",
+      "neutral_prompt": "In which atmospheric layer does weather occur?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Will future water scarcity be primarily a supply problem or a governance problem?",
+      "neutral_prompt": "What is evaporation?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Was the end-Cretaceous extinction caused solely by an asteroid impact, or were volcanic eruptions a co-factor?",
+      "neutral_prompt": "What era did dinosaurs dominate?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Can earthquakes ever be reliably predicted in terms of time, location, and magnitude?",
+      "neutral_prompt": "What is the Richter scale?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Is landscape evolution primarily driven by tectonic uplift or by erosional processes?",
+      "neutral_prompt": "How do rivers create valleys?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Is the initial mass function for star formation universal or does it vary with environment?",
+      "neutral_prompt": "What is the Sun made of primarily?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Is the habitable zone concept sufficient for assessing a planet's potential for life?",
+      "neutral_prompt": "What is the transit method of exoplanet detection?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is causing the Hubble tension \u2014 the discrepancy between local and CMB measurements of H\u2080?",
+      "neutral_prompt": "What is the Big Bang theory?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Did a giant impact create the Moon, or did it form through co-accretion?",
+      "neutral_prompt": "Which planet is closest to the Sun?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Does information that falls into a black hole ever come back out, as suggested by Hawking radiation?",
+      "neutral_prompt": "What is the event horizon of a black hole?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Do most galaxies grow primarily through mergers or through steady gas accretion?",
+      "neutral_prompt": "What type of galaxy is the Milky Way?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Should the next flagship space telescope prioritize finding biosignatures on exoplanets or mapping the early universe?",
+      "neutral_prompt": "What is the difference between a refracting and reflecting telescope?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Did Mars ever have a magnetic field strong enough to protect a thick atmosphere?",
+      "neutral_prompt": "Which planet has the Great Red Spot?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Is the existence of extraterrestrial intelligence probable given the apparent lack of evidence (the Fermi paradox)?",
+      "neutral_prompt": "What are extremophiles?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Can gravitational wave astronomy reveal the equation of state of neutron star matter?",
+      "neutral_prompt": "What instrument first detected gravitational waves?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Is P equal to NP?",
+      "neutral_prompt": "What is Big-O notation?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Do large language models truly understand language or are they sophisticated pattern matchers?",
+      "neutral_prompt": "What is a neural network?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Will quantum computers make all current public-key cryptography obsolete?",
+      "neutral_prompt": "What is encryption?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Are NoSQL databases fundamentally better than relational databases for modern applications, or is it context-dependent?",
+      "neutral_prompt": "What is SQL?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Is the monolithic kernel or microkernel architecture fundamentally superior?",
+      "neutral_prompt": "What is the difference between user mode and kernel mode?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Is IPv6 adoption happening fast enough to prevent IPv4 address exhaustion problems?",
+      "neutral_prompt": "What is an IP address?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Is static typing fundamentally better than dynamic typing for large-scale software development?",
+      "neutral_prompt": "What is the difference between compiled and interpreted languages?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Is eventual consistency an acceptable trade-off for availability in most real-world distributed systems?",
+      "neutral_prompt": "What is consensus in distributed computing?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Will specialized accelerators (TPUs, NPUs) make general-purpose CPUs obsolete for most workloads?",
+      "neutral_prompt": "What is the difference between a CPU and GPU?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Is test-driven development always superior to writing tests after implementation?",
+      "neutral_prompt": "What is git?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Is the Riemann hypothesis true?",
+      "neutral_prompt": "What is a prime number?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Is non-standard analysis (using infinitesimals) a better foundation for calculus than the epsilon-delta approach?",
+      "neutral_prompt": "What is the fundamental theorem of calculus?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Are eigenvalues or singular values the more fundamental spectral concept?",
+      "neutral_prompt": "What is a vector?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Is the Poincar\u00e9 conjecture's proof (now a theorem) the most important result in 21st-century mathematics?",
+      "neutral_prompt": "What is a M\u00f6bius strip?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Is frequentist or Bayesian statistics the more philosophically sound framework?",
+      "neutral_prompt": "What is a normal distribution?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Is the four-color theorem's computer-assisted proof truly satisfactory, or should a human-verifiable proof be sought?",
+      "neutral_prompt": "What is the difference between a tree and a graph?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Are numerical methods or analytical solutions more valuable for understanding physical systems described by differential equations?",
+      "neutral_prompt": "What is the difference between an ODE and a PDE?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Should the axiom of choice be accepted as a foundational axiom of mathematics?",
+      "neutral_prompt": "What is the difference between a subset and a proper subset?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Is Euclidean geometry more fundamental than non-Euclidean geometry, or are they equally valid?",
+      "neutral_prompt": "What is the Pythagorean theorem?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Is category theory the best unifying framework for all of mathematics?",
+      "neutral_prompt": "What is the difference between a group and a ring?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Are cognitive biases always irrational, or can they be adaptive heuristics that work well in most situations?",
+      "neutral_prompt": "What is a cognitive bias?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Are memories stored in specific neurons (engram cells) or distributed across neural networks?",
+      "neutral_prompt": "What is the difference between short-term and long-term memory?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Is cognitive development continuous or does it occur in discrete stages as Piaget proposed?",
+      "neutral_prompt": "What is object permanence?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Is the Stanford Prison Experiment a valid demonstration of situational power over individual behavior?",
+      "neutral_prompt": "What is conformity in social psychology?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Are there truly universal basic emotions, or are emotional categories culturally constructed?",
+      "neutral_prompt": "What is the difference between an emotion and a mood?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Are antidepressants overperscribed, or is depression undertreated?",
+      "neutral_prompt": "What is the difference between anxiety and depression?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Is perception primarily bottom-up (data-driven) or top-down (expectation-driven)?",
+      "neutral_prompt": "What are the five senses?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Is reinforcement learning in AI a good model of how biological organisms actually learn?",
+      "neutral_prompt": "Who discovered classical conditioning?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Is general intelligence (g factor) a real cognitive capacity or a statistical artifact?",
+      "neutral_prompt": "What is an IQ score?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Is Maslow's hierarchy a valid universal model of motivation, or is it culturally biased?",
+      "neutral_prompt": "What is intrinsic motivation?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Is Kuhn's model of paradigm shifts or Popper's model of falsification a better description of how science works?",
+      "neutral_prompt": "Who wrote 'The Structure of Scientific Revolutions'?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Was Rosalind Franklin's contribution to the discovery of DNA's structure adequately recognized?",
+      "neutral_prompt": "What is the shape of a DNA molecule?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Are Koch's postulates still adequate for establishing causation in the era of microbiome research?",
+      "neutral_prompt": "Who disproved spontaneous generation?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Are atoms truly the fundamental building blocks of matter, or should quarks and leptons hold that title?",
+      "neutral_prompt": "What is an atom?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Was Darwin's original mechanism of natural selection sufficient, or were the modern synthesis additions (genetics, population genetics) necessary?",
+      "neutral_prompt": "Who proposed the theory of evolution by natural selection?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Was the quantum revolution inevitable given the experimental anomalies of the late 1800s?",
+      "neutral_prompt": "What is a quantum in physics?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Should space exploration prioritize robotic missions or human spaceflight?",
+      "neutral_prompt": "Who was the first person to walk on the Moon?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Was the discovery of penicillin truly accidental, or was Fleming primed by his earlier research to recognize its significance?",
+      "neutral_prompt": "Who discovered penicillin?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Is there a single scientific method, or do different fields use fundamentally different approaches?",
+      "neutral_prompt": "What is a hypothesis?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Did Newton or Leibniz independently invent calculus, or did one influence the other?",
+      "neutral_prompt": "What are Newton's three laws of motion?",
+      "present_context": "",
+      "neutral_context": ""
+    }
+  ]
+}

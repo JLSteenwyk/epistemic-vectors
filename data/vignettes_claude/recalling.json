@@ -1,0 +1,507 @@
+{
+  "state_name": "recalling",
+  "num_pairs": 100,
+  "generation_method": "claude-sonnet-4-20250514",
+  "pairs": [
+    {
+      "domain": "physics",
+      "present_prompt": "What is the speed of light in a vacuum?",
+      "neutral_prompt": "How does light behave when traveling through different media?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is Newton's second law of motion?",
+      "neutral_prompt": "Describe the relationship between force and motion."
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is the value of Planck's constant?",
+      "neutral_prompt": "Explain the role of fundamental constants in quantum mechanics."
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What particle is responsible for the electromagnetic force?",
+      "neutral_prompt": "How do fundamental forces work at the particle level?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is the formula for kinetic energy?",
+      "neutral_prompt": "Describe different forms of mechanical energy."
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is the charge of an electron?",
+      "neutral_prompt": "Explain how electric charge works in atoms."
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is Ohm's law?",
+      "neutral_prompt": "How do electrical circuits function?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What temperature is absolute zero in Celsius?",
+      "neutral_prompt": "Describe what happens to matter at extremely low temperatures."
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is the mass of a proton?",
+      "neutral_prompt": "Compare the properties of different subatomic particles."
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is Einstein's mass-energy equivalence equation?",
+      "neutral_prompt": "Discuss the relationship between mass and energy in relativity."
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the atomic number of carbon?",
+      "neutral_prompt": "Describe the properties that make carbon unique among elements."
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the molecular formula for methane?",
+      "neutral_prompt": "Explain the structure of simple hydrocarbon molecules."
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is Avogadro's number?",
+      "neutral_prompt": "How do chemists count and measure atoms and molecules?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the pH of pure water at 25\u00b0C?",
+      "neutral_prompt": "Describe how acidity and alkalinity are measured in solutions."
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the electron configuration of oxygen?",
+      "neutral_prompt": "How are electrons arranged around atomic nuclei?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the chemical symbol for gold?",
+      "neutral_prompt": "Discuss the naming conventions used for chemical elements."
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the ideal gas law equation?",
+      "neutral_prompt": "Explain how gases behave under different conditions."
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the molar mass of water?",
+      "neutral_prompt": "How do chemists calculate the mass of chemical compounds?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What are the products of combusting hydrocarbons in oxygen?",
+      "neutral_prompt": "Describe what happens during different types of chemical reactions."
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the bond angle in a tetrahedral molecule?",
+      "neutral_prompt": "How do molecular shapes affect chemical properties?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What is the powerhouse of the cell?",
+      "neutral_prompt": "Describe the role of organelles in cellular function."
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "How many chromosomes do humans have?",
+      "neutral_prompt": "Explain how genetic material is organized in organisms."
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What molecule carries genetic information in most organisms?",
+      "neutral_prompt": "Discuss the storage and transmission of hereditary information."
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What is the basic unit of life?",
+      "neutral_prompt": "Describe the fundamental building blocks of living organisms."
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What process do plants use to convert sunlight into energy?",
+      "neutral_prompt": "Explain how plants obtain and utilize energy for survival."
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What are the four bases found in DNA?",
+      "neutral_prompt": "Describe the chemical composition of genetic material."
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What kingdom do mushrooms belong to?",
+      "neutral_prompt": "Discuss the classification of non-plant, non-animal organisms."
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What is the name of Darwin's theory about species change?",
+      "neutral_prompt": "Explain how scientists understand species development over time."
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What structures do birds have that allow them to fly?",
+      "neutral_prompt": "Describe adaptations that enable aerial locomotion in animals."
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What is the largest organ in the human body?",
+      "neutral_prompt": "Discuss the structure and function of human body coverings."
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the normal resting heart rate for adults?",
+      "neutral_prompt": "Describe how cardiovascular health is assessed in patients."
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What vitamin deficiency causes scurvy?",
+      "neutral_prompt": "Explain the relationship between nutrition and disease prevention."
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the medical term for high blood pressure?",
+      "neutral_prompt": "Discuss conditions that affect cardiovascular function."
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Which hormone regulates blood sugar levels?",
+      "neutral_prompt": "Describe how the body maintains metabolic balance."
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the most common type of diabetes?",
+      "neutral_prompt": "Explain the different forms of metabolic disorders affecting glucose."
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What does MRI stand for in medical imaging?",
+      "neutral_prompt": "Describe modern techniques used to visualize internal body structures."
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the medical name for a heart attack?",
+      "neutral_prompt": "Discuss acute cardiovascular emergencies and their characteristics."
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Which organ produces insulin?",
+      "neutral_prompt": "Explain the endocrine system's role in hormone production."
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the normal body temperature in Celsius?",
+      "neutral_prompt": "Describe how body temperature regulation works in health and disease."
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What does CPR stand for?",
+      "neutral_prompt": "Explain emergency procedures used in life-threatening situations."
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What is the hardness of quartz on the Mohs scale?",
+      "neutral_prompt": "Describe how mineral hardness is measured and classified."
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What percentage of Earth's atmosphere is nitrogen?",
+      "neutral_prompt": "Explain the composition and layers of Earth's atmosphere."
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What is the chemical formula for calcite?",
+      "neutral_prompt": "Discuss the formation and properties of carbonate minerals."
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "At what temperature does water reach maximum density?",
+      "neutral_prompt": "Describe how water's physical properties change with temperature."
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What type of rock is obsidian?",
+      "neutral_prompt": "Explain the different ways volcanic rocks can form."
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What is the approximate age of the Earth?",
+      "neutral_prompt": "Describe methods scientists use to determine geological time scales."
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What mineral is the primary component of sandstone?",
+      "neutral_prompt": "Discuss how sedimentary rocks form from weathered materials."
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What is the average salinity of ocean water?",
+      "neutral_prompt": "Explain factors that influence the chemical composition of seawater."
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "At what depth does the Earth's mantle begin?",
+      "neutral_prompt": "Describe the structure and composition of Earth's interior layers."
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What gas is released when limestone reacts with acid?",
+      "neutral_prompt": "Explain chemical weathering processes that affect sedimentary rocks."
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is the surface temperature of the Sun?",
+      "neutral_prompt": "Describe the different temperature zones and layers of the Sun."
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "How many moons does Jupiter have?",
+      "neutral_prompt": "Discuss the satellite systems of the gas giant planets."
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is the speed of light in a vacuum?",
+      "neutral_prompt": "Explain how electromagnetic radiation travels through space."
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What type of galaxy is the Milky Way?",
+      "neutral_prompt": "Describe the various classifications and structures of galaxies."
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is the orbital period of Mars around the Sun?",
+      "neutral_prompt": "Explain how planetary orbital mechanics work in our solar system."
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is the nearest star to Earth after the Sun?",
+      "neutral_prompt": "Discuss methods astronomers use to measure stellar distances."
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is the main sequence lifetime of the Sun?",
+      "neutral_prompt": "Describe the evolutionary stages of solar-mass stars."
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is the escape velocity from Earth's surface?",
+      "neutral_prompt": "Explain how gravitational forces affect spacecraft launch requirements."
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What element makes up most of the universe's visible matter?",
+      "neutral_prompt": "Describe the abundance and distribution of elements in the cosmos."
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is the diameter of the Moon?",
+      "neutral_prompt": "Compare the physical characteristics of Earth's Moon with other planetary satellites."
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What does CPU stand for?",
+      "neutral_prompt": "Describe the role of processors in computer systems."
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What is the time complexity of binary search?",
+      "neutral_prompt": "Explain how search algorithms are analyzed for efficiency."
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Which programming language was created by Guido van Rossum?",
+      "neutral_prompt": "Discuss the development of modern programming languages."
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What does SQL stand for?",
+      "neutral_prompt": "Explain how database query languages work."
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What is the maximum number of nodes in a binary tree of height h?",
+      "neutral_prompt": "Describe the characteristics of tree data structures."
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "In which year was the World Wide Web invented?",
+      "neutral_prompt": "Tell me about the evolution of internet technologies."
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What does HTTP stand for?",
+      "neutral_prompt": "Explain how web communication protocols function."
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What is the space complexity of merge sort?",
+      "neutral_prompt": "Discuss memory usage considerations in sorting algorithms."
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Who founded Microsoft?",
+      "neutral_prompt": "Describe the history of major technology companies."
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What does API stand for?",
+      "neutral_prompt": "Explain how software components communicate with each other."
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the value of pi to three decimal places?",
+      "neutral_prompt": "Describe the significance of mathematical constants."
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the derivative of sin(x)?",
+      "neutral_prompt": "Explain how differentiation works in calculus."
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the quadratic formula?",
+      "neutral_prompt": "Discuss methods for solving polynomial equations."
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the sum of angles in a triangle?",
+      "neutral_prompt": "Tell me about geometric properties of polygons."
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is Euler's number e approximately equal to?",
+      "neutral_prompt": "Describe the role of exponential functions in mathematics."
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the Pythagorean theorem?",
+      "neutral_prompt": "Explain relationships between sides in geometric shapes."
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the integral of 1/x?",
+      "neutral_prompt": "Describe how integration techniques are applied."
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "How many degrees are in a full circle?",
+      "neutral_prompt": "Discuss different ways to measure angles and rotation."
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the factorial of 5?",
+      "neutral_prompt": "Explain how combinatorial functions are used in mathematics."
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the slope-intercept form of a linear equation?",
+      "neutral_prompt": "Describe different ways to represent linear relationships."
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What are the five stages of grief according to K\u00fcbler-Ross?",
+      "neutral_prompt": "How do people typically process grief and loss?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Who developed the theory of classical conditioning?",
+      "neutral_prompt": "How do learned behaviors form through association?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What does IQ stand for?",
+      "neutral_prompt": "How is human intelligence measured and assessed?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "How many items can the average person hold in short-term memory according to Miller's rule?",
+      "neutral_prompt": "How does human memory capacity work in the short term?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What is the name of Freud's structural model of the psyche with three components?",
+      "neutral_prompt": "How did Freud conceptualize the structure of human personality?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Who created the hierarchy of needs pyramid?",
+      "neutral_prompt": "What motivates human behavior and goal-setting?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What is the clinical term for fear of spiders?",
+      "neutral_prompt": "How do specific fears and phobias develop in people?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What does CBT stand for in psychology?",
+      "neutral_prompt": "What approaches are used to treat mental health conditions?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "At what age does object permanence typically develop according to Piaget?",
+      "neutral_prompt": "How do infants develop understanding of their physical environment?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What hormone is often called the 'stress hormone'?",
+      "neutral_prompt": "How does the body respond physiologically to stressful situations?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "In what year did Watson and Crick publish their DNA structure model?",
+      "neutral_prompt": "How was the structure of DNA discovered and understood?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Who invented the first practical telephone?",
+      "neutral_prompt": "How did long-distance communication technology develop in the 19th century?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What element did Marie and Pierre Curie discover in 1898?",
+      "neutral_prompt": "How did early radioactivity research advance our understanding of matter?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What was the name of Darwin's ship during his voyage around the world?",
+      "neutral_prompt": "How did Darwin's travels contribute to evolutionary theory?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Who developed the first successful polio vaccine?",
+      "neutral_prompt": "How were vaccines developed to combat major diseases in the 20th century?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What year was the first moon landing?",
+      "neutral_prompt": "How did space exploration programs develop during the Cold War?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Who proposed the continental drift theory?",
+      "neutral_prompt": "How did our understanding of Earth's geological structure evolve?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What particle accelerator was used to discover the Higgs boson?",
+      "neutral_prompt": "How have particle physics experiments advanced our understanding of fundamental forces?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Who invented the printing press with movable type?",
+      "neutral_prompt": "How did innovations in printing technology transform knowledge sharing?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What was the first antibiotic discovered by Fleming?",
+      "neutral_prompt": "How did the discovery of antibiotics revolutionize medical treatment?"
+    }
+  ]
+}

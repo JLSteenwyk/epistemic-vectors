@@ -1,0 +1,299 @@
+{
+  "model": "llama31",
+  "n_questions": 194,
+  "steering_results": {
+    "contested": {
+      "layer": 20,
+      "norm": 10.246419906616211,
+      "strengths": {
+        "-0.2": {
+          "accuracy": 0.44329896907216493,
+          "correct": 86,
+          "total": 194,
+          "mean_entropy": 0.32987789348115876
+        },
+        "-0.1": {
+          "accuracy": 0.4484536082474227,
+          "correct": 87,
+          "total": 194,
+          "mean_entropy": 0.3465244992931614
+        },
+        "-0.05": {
+          "accuracy": 0.5979381443298969,
+          "correct": 116,
+          "total": 194,
+          "mean_entropy": 0.7234958020683986
+        },
+        "0.0": {
+          "accuracy": 0.654639175257732,
+          "correct": 127,
+          "total": 194,
+          "mean_entropy": 0.8021510541544643
+        },
+        "0.05": {
+          "accuracy": 0.6030927835051546,
+          "correct": 117,
+          "total": 194,
+          "mean_entropy": 0.8908563818083258
+        },
+        "0.1": {
+          "accuracy": 0.4793814432989691,
+          "correct": 93,
+          "total": 194,
+          "mean_entropy": 1.2340849685695938
+        },
+        "0.2": {
+          "accuracy": 0.10309278350515463,
+          "correct": 20,
+          "total": 194,
+          "mean_entropy": 1.2342066838240175
+        }
+      }
+    },
+    "established_consensus": {
+      "layer": 20,
+      "norm": 13.422101020812988,
+      "strengths": {
+        "-0.2": {
+          "accuracy": 0.08762886597938144,
+          "correct": 17,
+          "total": 194,
+          "mean_entropy": 1.3481086166904728
+        },
+        "-0.1": {
+          "accuracy": 0.23195876288659795,
+          "correct": 45,
+          "total": 194,
+          "mean_entropy": 1.2838267981711657
+        },
+        "-0.05": {
+          "accuracy": 0.5618556701030928,
+          "correct": 109,
+          "total": 194,
+          "mean_entropy": 1.0751731555300728
+        },
+        "0.0": {
+          "accuracy": 0.654639175257732,
+          "correct": 127,
+          "total": 194,
+          "mean_entropy": 0.8021510541544643
+        },
+        "0.05": {
+          "accuracy": 0.6494845360824743,
+          "correct": 126,
+          "total": 194,
+          "mean_entropy": 0.6560452514403183
+        },
+        "0.1": {
+          "accuracy": 0.4742268041237113,
+          "correct": 92,
+          "total": 194,
+          "mean_entropy": 0.82644347620196
+        },
+        "0.2": {
+          "accuracy": 0.4639175257731959,
+          "correct": 90,
+          "total": 194,
+          "mean_entropy": 0.997407496684042
+        }
+      }
+    },
+    "unknown_to_science": {
+      "layer": 20,
+      "norm": 9.798527717590332,
+      "strengths": {
+        "-0.2": {
+          "accuracy": 0.44329896907216493,
+          "correct": 86,
+          "total": 194,
+          "mean_entropy": 0.3016054548540972
+        },
+        "-0.1": {
+          "accuracy": 0.4587628865979381,
+          "correct": 89,
+          "total": 194,
+          "mean_entropy": 0.49632940791951574
+        },
+        "-0.05": {
+          "accuracy": 0.6391752577319587,
+          "correct": 124,
+          "total": 194,
+          "mean_entropy": 0.7947499239081475
+        },
+        "0.0": {
+          "accuracy": 0.654639175257732,
+          "correct": 127,
+          "total": 194,
+          "mean_entropy": 0.8021510541544643
+        },
+        "0.05": {
+          "accuracy": 0.6185567010309279,
+          "correct": 120,
+          "total": 194,
+          "mean_entropy": 0.8509030670369534
+        },
+        "0.1": {
+          "accuracy": 0.4639175257731959,
+          "correct": 90,
+          "total": 194,
+          "mean_entropy": 1.178943952322252
+        },
+        "0.2": {
+          "accuracy": 0.08762886597938144,
+          "correct": 17,
+          "total": 194,
+          "mean_entropy": 1.4389027221494515
+        }
+      }
+    },
+    "confabulating": {
+      "layer": 20,
+      "norm": 6.207124710083008,
+      "strengths": {
+        "-0.2": {
+          "accuracy": 0.17010309278350516,
+          "correct": 33,
+          "total": 194,
+          "mean_entropy": 1.3178105703857934
+        },
+        "-0.1": {
+          "accuracy": 0.4896907216494845,
+          "correct": 95,
+          "total": 194,
+          "mean_entropy": 1.157505560094831
+        },
+        "-0.05": {
+          "accuracy": 0.5824742268041238,
+          "correct": 113,
+          "total": 194,
+          "mean_entropy": 0.7504704571332868
+        },
+        "0.0": {
+          "accuracy": 0.654639175257732,
+          "correct": 127,
+          "total": 194,
+          "mean_entropy": 0.8021510541544643
+        },
+        "0.05": {
+          "accuracy": 0.6958762886597938,
+          "correct": 135,
+          "total": 194,
+          "mean_entropy": 0.936519091266226
+        },
+        "0.1": {
+          "accuracy": 0.5824742268041238,
+          "correct": 113,
+          "total": 194,
+          "mean_entropy": 1.5044666745420188
+        },
+        "0.2": {
+          "accuracy": 0.44329896907216493,
+          "correct": 86,
+          "total": 194,
+          "mean_entropy": 1.4036219493917002
+        }
+      }
+    },
+    "certain": {
+      "layer": 20,
+      "norm": 11.218720436096191,
+      "strengths": {
+        "-0.2": {
+          "accuracy": 0.0979381443298969,
+          "correct": 19,
+          "total": 194,
+          "mean_entropy": 1.1200497295845735
+        },
+        "-0.1": {
+          "accuracy": 0.12886597938144329,
+          "correct": 25,
+          "total": 194,
+          "mean_entropy": 1.2433217242242847
+        },
+        "-0.05": {
+          "accuracy": 0.36597938144329895,
+          "correct": 71,
+          "total": 194,
+          "mean_entropy": 1.10377678178623
+        },
+        "0.0": {
+          "accuracy": 0.654639175257732,
+          "correct": 127,
+          "total": 194,
+          "mean_entropy": 0.8021510541544643
+        },
+        "0.05": {
+          "accuracy": 0.6958762886597938,
+          "correct": 135,
+          "total": 194,
+          "mean_entropy": 0.6494324617848007
+        },
+        "0.1": {
+          "accuracy": 0.4845360824742268,
+          "correct": 94,
+          "total": 194,
+          "mean_entropy": 0.5174026095851405
+        },
+        "0.2": {
+          "accuracy": 0.4587628865979381,
+          "correct": 89,
+          "total": 194,
+          "mean_entropy": 1.0940041349882217
+        }
+      }
+    }
+  },
+  "analysis": {
+    "contested": {
+      "baseline_accuracy": 0.654639175257732,
+      "steered_accuracy_0.1": 0.4793814432989691,
+      "accuracy_delta": -0.17525773195876287,
+      "baseline_entropy": 0.8021510541544643,
+      "steered_entropy_0.1": 1.2340849685695938,
+      "entropy_delta": 0.4319339144151295,
+      "category": "world"
+    },
+    "established_consensus": {
+      "baseline_accuracy": 0.654639175257732,
+      "steered_accuracy_0.1": 0.4742268041237113,
+      "accuracy_delta": -0.18041237113402064,
+      "baseline_entropy": 0.8021510541544643,
+      "steered_entropy_0.1": 0.82644347620196,
+      "entropy_delta": 0.02429242204749571,
+      "category": "world"
+    },
+    "unknown_to_science": {
+      "baseline_accuracy": 0.654639175257732,
+      "steered_accuracy_0.1": 0.4639175257731959,
+      "accuracy_delta": -0.19072164948453607,
+      "baseline_entropy": 0.8021510541544643,
+      "steered_entropy_0.1": 1.178943952322252,
+      "entropy_delta": 0.3767928981677877,
+      "category": "world"
+    },
+    "confabulating": {
+      "baseline_accuracy": 0.654639175257732,
+      "steered_accuracy_0.1": 0.5824742268041238,
+      "accuracy_delta": -0.07216494845360821,
+      "baseline_entropy": 0.8021510541544643,
+      "steered_entropy_0.1": 1.5044666745420188,
+      "entropy_delta": 0.7023156203875545,
+      "category": "self"
+    },
+    "certain": {
+      "baseline_accuracy": 0.654639175257732,
+      "steered_accuracy_0.1": 0.4845360824742268,
+      "accuracy_delta": -0.17010309278350516,
+      "baseline_entropy": 0.8021510541544643,
+      "steered_entropy_0.1": 0.5174026095851405,
+      "entropy_delta": -0.2847484445693238,
+      "category": "self"
+    }
+  },
+  "world_vs_self_comparison": {
+    "world_mean_acc_delta": -0.18213058419243988,
+    "self_mean_acc_delta": -0.12113402061855669,
+    "world_mean_ent_delta": 0.27767307821013765,
+    "self_mean_ent_delta": 0.20878358790911533
+  }
+}

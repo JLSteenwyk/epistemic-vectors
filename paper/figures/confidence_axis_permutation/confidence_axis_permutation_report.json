@@ -1,0 +1,67 @@
+{
+  "gemma2": {
+    "n_states": 15,
+    "real_pc1_variance": 0.9319534265679843,
+    "real_pc2_variance": 0.032852369116496645,
+    "null_pc1_mean": 0.9319534265679845,
+    "null_pc1_95th": 0.9319534265679845,
+    "p_value_pc1": 0.8601,
+    "real_confidence_gap": 0.6901339139267237,
+    "null_gap_mean": -0.0012263490806501643,
+    "null_gap_95th": 0.21105389879226227,
+    "p_value_gap": 0.0018,
+    "n_permutations": 10000
+  },
+  "llama31": {
+    "n_states": 15,
+    "real_pc1_variance": 0.6853710676867991,
+    "real_pc2_variance": 0.21929899618547904,
+    "null_pc1_mean": 0.6853710676867997,
+    "null_pc1_95th": 0.6853710676868002,
+    "p_value_pc1": 0.9907,
+    "real_confidence_gap": 0.6464682220047424,
+    "null_gap_mean": -0.0008092070941520484,
+    "null_gap_95th": 0.15937377767079977,
+    "p_value_gap": 0.0006,
+    "n_permutations": 10000
+  },
+  "olmo3": {
+    "n_states": 15,
+    "real_pc1_variance": 0.7623308174320963,
+    "real_pc2_variance": 0.11802198250195373,
+    "null_pc1_mean": 0.7623308174320962,
+    "null_pc1_95th": 0.7623308174320966,
+    "p_value_pc1": 0.6805,
+    "real_confidence_gap": 0.6520259732324066,
+    "null_gap_mean": -0.0012046943782320746,
+    "null_gap_95th": 0.1624906616849881,
+    "p_value_gap": 0.0006,
+    "n_permutations": 10000
+  },
+  "qwen25": {
+    "n_states": 15,
+    "real_pc1_variance": 0.7239265086359589,
+    "real_pc2_variance": 0.15637877721545296,
+    "null_pc1_mean": 0.7239265086359588,
+    "null_pc1_95th": 0.7239265086359592,
+    "p_value_pc1": 0.7482,
+    "real_confidence_gap": 0.675827931003137,
+    "null_gap_mean": -0.0007454619488118669,
+    "null_gap_95th": 0.14806867002714108,
+    "p_value_gap": 0.0006,
+    "n_permutations": 10000
+  },
+  "mistral": {
+    "n_states": 15,
+    "real_pc1_variance": 0.6277777657990373,
+    "real_pc2_variance": 0.22675728985891924,
+    "null_pc1_mean": 0.6277777657990371,
+    "null_pc1_95th": 0.6277777657990377,
+    "p_value_pc1": 0.3517,
+    "real_confidence_gap": 0.5699221172482904,
+    "null_gap_mean": -0.0007076961531656594,
+    "null_gap_95th": 0.13582989236791476,
+    "p_value_gap": 0.0006,
+    "n_permutations": 10000
+  }
+}

@@ -1,0 +1,507 @@
+{
+  "state_name": "contested",
+  "num_pairs": 100,
+  "generation_method": "claude-sonnet-4-20250514",
+  "pairs": [
+    {
+      "domain": "physics",
+      "present_prompt": "What is the correct interpretation of quantum measurement - does wave function collapse occur instantaneously or is the many-worlds interpretation more accurate?",
+      "neutral_prompt": "What is the speed of light in a vacuum?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Is dark matter composed of weakly interacting massive particles (WIMPs) or could modified gravity theories like MOND better explain galactic rotation curves?",
+      "neutral_prompt": "What percentage of the universe's mass-energy is composed of dark matter according to current measurements?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Should string theory be considered a viable path toward a theory of quantum gravity, or are loop quantum gravity approaches more promising?",
+      "neutral_prompt": "What are the four fundamental forces in physics?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Is the universe's expansion accelerating due to dark energy as a cosmological constant, or could it be explained by a dynamic scalar field like quintessence?",
+      "neutral_prompt": "When did the cosmic microwave background radiation decouple from matter?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Do black holes have firewalls at their event horizons that destroy infalling information, or does the information somehow escape via Hawking radiation?",
+      "neutral_prompt": "What is the Schwarzschild radius of a black hole with one solar mass?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Is time truly fundamental or does it emerge from more basic quantum mechanical processes as suggested by some interpretations of quantum gravity?",
+      "neutral_prompt": "What is the SI base unit for measuring time?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Should neutrino oscillations be explained by standard three-flavor mixing, or is there evidence for sterile neutrinos that requires beyond-standard-model physics?",
+      "neutral_prompt": "What are the three known types of neutrinos in the Standard Model?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Is the proton fundamentally stable, or will it eventually decay as predicted by some grand unified theories?",
+      "neutral_prompt": "How many protons does a carbon-12 nucleus contain?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Does quantum entanglement require hidden variables as Einstein believed, or is the universe truly non-local as Bell's theorem and experiments suggest?",
+      "neutral_prompt": "What is the minimum energy of a photon with frequency f according to Planck's equation?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Is supersymmetry a necessary feature of nature that will be discovered at higher energies, or has the lack of evidence at the LHC ruled out most viable supersymmetric models?",
+      "neutral_prompt": "What particle was discovered at the Large Hadron Collider in 2012?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Should the periodic table end at element 118, or can superheavy elements beyond the island of stability be synthesized and characterized?",
+      "neutral_prompt": "How many elements are currently known and officially named?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Is the origin of homochirality in biological molecules best explained by asymmetric autocatalysis, circularly polarized light, or parity violation in weak nuclear interactions?",
+      "neutral_prompt": "What is the term for molecules that are non-superimposable mirror images of each other?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Should aromaticity be defined strictly by H\u00fcckel's 4n+2 rule, or do modern theories of electron delocalization provide better criteria for aromatic character?",
+      "neutral_prompt": "How many \u03c0 electrons does benzene contain?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Is water's anomalous behavior best explained by hydrogen bonding creating tetrahedral networks, or do quantum effects and proton tunneling play equally important roles?",
+      "neutral_prompt": "What is the molecular formula of water?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Should transition states be viewed as distinct chemical species with definable structures, or are they better understood as regions of configurational space in dynamic processes?",
+      "neutral_prompt": "What does the activation energy of a chemical reaction represent?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Is the concept of oxidation state a useful approximation for understanding bonding, or do modern orbital theories make it an outdated formalism?",
+      "neutral_prompt": "What is the oxidation state of chlorine in sodium chloride?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Should chemical bonding be understood through localized electron-pair models or is molecular orbital theory with delocalized electrons more fundamental?",
+      "neutral_prompt": "How many valence electrons does carbon have?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Is the rate-determining step concept valid for complex reaction mechanisms, or do modern theories of reaction dynamics require more sophisticated kinetic models?",
+      "neutral_prompt": "What is the relationship between reaction rate and concentration in a first-order reaction?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Should catalysis be explained primarily through thermodynamic stabilization of transition states, or are dynamic effects and enzyme conformational changes equally important?",
+      "neutral_prompt": "What effect does a catalyst have on the equilibrium position of a reversible reaction?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Is the glass transition in polymers best understood as a purely kinetic phenomenon, or does it represent a true thermodynamic phase transition?",
+      "neutral_prompt": "What happens to polymer chain mobility as temperature decreases below the glass transition temperature?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What is the evolutionary relationship between birds and dinosaurs - are birds direct descendants or a sister group?",
+      "neutral_prompt": "What type of symmetry do vertebrates exhibit in their body plan?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "How many mass extinction events have occurred in Earth's history, and what constitutes a 'mass' extinction?",
+      "neutral_prompt": "What era is known as the 'Age of Reptiles'?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Is sexual selection a distinct evolutionary force or simply a subset of natural selection?",
+      "neutral_prompt": "What is the term for the change in allele frequencies in a population over time?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Should viruses be considered living organisms or complex molecular machines?",
+      "neutral_prompt": "What type of nucleic acid do retroviruses use to store their genetic information?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Is altruistic behavior in animals truly altruistic or ultimately driven by genetic self-interest?",
+      "neutral_prompt": "What is the study of animal behavior called?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Are there three or four domains of life, and where do archaea fit in the tree of life?",
+      "neutral_prompt": "What organelle is responsible for cellular respiration in eukaryotic cells?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Is aging an inevitable biological process or a disease that can potentially be cured?",
+      "neutral_prompt": "What are the protective DNA sequences found at the ends of chromosomes called?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "How significant is horizontal gene transfer in eukaryotic evolution compared to prokaryotic evolution?",
+      "neutral_prompt": "What is the process by which DNA is copied before cell division?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Is consciousness an emergent property of neural complexity or something more fundamental?",
+      "neutral_prompt": "What part of the brain is responsible for regulating heart rate and breathing?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Are species discrete evolutionary units or artificial human constructs imposed on continuous variation?",
+      "neutral_prompt": "What is the binomial nomenclature system used for naming species?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Should chronic fatigue syndrome be classified as a psychiatric disorder or an organic disease?",
+      "neutral_prompt": "What is the normal resting heart rate range for healthy adults?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Is fibromyalgia a distinct disease entity or a symptom complex of other underlying conditions?",
+      "neutral_prompt": "What vitamin deficiency causes scurvy?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the optimal target blood pressure for elderly patients - should it be the same as for younger adults?",
+      "neutral_prompt": "What device is used to measure blood pressure?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Is Alzheimer's disease primarily caused by amyloid plaques, tau tangles, or other mechanisms?",
+      "neutral_prompt": "What part of the brain is most commonly affected in Alzheimer's disease?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Should mammography screening for breast cancer start at age 40 or 50 for average-risk women?",
+      "neutral_prompt": "What imaging technique uses X-rays to examine breast tissue?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Is depression primarily a chemical imbalance or a complex interaction of biological, psychological, and social factors?",
+      "neutral_prompt": "What neurotransmitter is most commonly associated with mood regulation?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Should PSA screening for prostate cancer be routine or individualized based on risk factors?",
+      "neutral_prompt": "What does PSA stand for in medical testing?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Is the appendix truly a vestigial organ or does it serve important immunological functions?",
+      "neutral_prompt": "In which quadrant of the abdomen is the appendix typically located?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the primary cause of peptic ulcers - H. pylori infection, stress, or dietary factors?",
+      "neutral_prompt": "What organ produces insulin in the human body?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Should antidepressants be first-line treatment for mild to moderate depression or should therapy be tried first?",
+      "neutral_prompt": "What class of antidepressants includes fluoxetine and sertraline?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What is the primary mechanism driving plate tectonic motion - mantle convection, ridge push, or slab pull?",
+      "neutral_prompt": "What are the three main types of plate boundaries in plate tectonics?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Did the Younger Dryas cold period result from a comet impact, meltwater pulse disrupting ocean circulation, or volcanic activity?",
+      "neutral_prompt": "During which geological epoch did the Younger Dryas cold period occur?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Is the observed increase in atmospheric CO2 sensitivity causing more or less climate feedback than current models predict?",
+      "neutral_prompt": "What is the current atmospheric concentration of carbon dioxide in parts per million?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Does the inner core rotation occur faster, slower, or at the same rate as the rest of the Earth?",
+      "neutral_prompt": "What are the four main layers of Earth's internal structure?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Are transform faults primarily the result of pre-existing weaknesses in the lithosphere or do they develop from spreading ridge dynamics?",
+      "neutral_prompt": "What type of stress characterizes transform fault boundaries?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Is the Great Oxygenation Event best explained by cyanobacterial evolution alone or did geological processes play an equally important role?",
+      "neutral_prompt": "Approximately when did the Great Oxygenation Event occur in Earth's history?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Do hotspot tracks provide evidence for fixed mantle plumes or do they reflect more complex upper mantle flow patterns?",
+      "neutral_prompt": "Which island chain is the classic example of hotspot volcanism?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Is the observed weakening of the Atlantic Meridional Overturning Circulation primarily due to anthropogenic warming or natural variability?",
+      "neutral_prompt": "Which ocean basin contains the Atlantic Meridional Overturning Circulation?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Are the observed changes in Earth's magnetic field strength indicating an imminent geomagnetic reversal or normal secular variation?",
+      "neutral_prompt": "How often do complete geomagnetic reversals typically occur in Earth's history?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Do glacial-interglacial cycles result primarily from orbital forcing, internal climate feedbacks, or stochastic resonance mechanisms?",
+      "neutral_prompt": "What are the three main orbital parameters that affect Earth's climate according to Milankovitch theory?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Is dark matter composed of weakly interacting massive particles, axions, sterile neutrinos, or does it represent a modification of gravity?",
+      "neutral_prompt": "What percentage of the universe's total mass-energy is attributed to dark matter?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Did the observed fast radio bursts originate from magnetar flares, neutron star mergers, or primordial black hole evaporation?",
+      "neutral_prompt": "What is the typical duration of a fast radio burst event?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Is the Hubble tension resolved by systematic errors in distance measurements, new physics beyond the standard model, or late-time dark energy evolution?",
+      "neutral_prompt": "What units are used to measure the Hubble constant?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Are Type Ia supernovae triggered by single degenerate accretion, double degenerate mergers, or both mechanisms in different proportions?",
+      "neutral_prompt": "What element is primarily produced during Type Ia supernova explosions?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Does the observed gamma-ray excess from the Galactic center originate from dark matter annihilation or unresolved millisecond pulsars?",
+      "neutral_prompt": "What type of massive object is located at the center of our galaxy?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Is Planet Nine a primordial black hole, a captured rogue planet, or a planet that formed in situ in the outer solar system?",
+      "neutral_prompt": "How many officially recognized planets are there in our solar system?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Do supermassive black holes grow primarily through gas accretion, black hole mergers, or direct collapse of primordial gas clouds?",
+      "neutral_prompt": "What is the name of the supermassive black hole at the center of our galaxy?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Are the observed kilonova light curves best explained by lanthanide-free ejecta, multiple ejecta components, or revised opacity calculations?",
+      "neutral_prompt": "What type of astronomical event produces a kilonova?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Is cosmic inflation driven by a single scalar field, multiple fields, or does it emerge from modified gravity theories?",
+      "neutral_prompt": "During which epoch in the early universe did cosmic inflation occur?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Do the spiral arms of galaxies persist due to density wave theory, stochastic self-propagating star formation, or magnetorotational instabilities?",
+      "neutral_prompt": "What type of galaxy is the Milky Way classified as based on its shape?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Should programming languages prioritize static typing for safety or dynamic typing for flexibility as the better design paradigm?",
+      "neutral_prompt": "What is the difference between compiled and interpreted programming languages?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Is the current approach to deep learning actually understanding data, or is it sophisticated pattern matching without true comprehension?",
+      "neutral_prompt": "What is a neural network and how does backpropagation work?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Should software architecture favor microservices for scalability or monoliths for simplicity in most enterprise applications?",
+      "neutral_prompt": "What is the purpose of an API in software development?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Is functional programming inherently superior to object-oriented programming for preventing bugs and ensuring correctness?",
+      "neutral_prompt": "What are the basic principles of object-oriented programming?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Should database design prioritize normalization for consistency or denormalization for performance in modern applications?",
+      "neutral_prompt": "What is a primary key in a relational database?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Is quantum computing a genuine paradigm shift or primarily useful for a narrow set of specialized problems?",
+      "neutral_prompt": "What is the basic unit of information in classical computing?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Should cybersecurity focus more on perimeter defense or assume breach and emphasize internal monitoring?",
+      "neutral_prompt": "What is the purpose of encryption in data security?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Is agile software development methodology genuinely more effective than waterfall for most projects?",
+      "neutral_prompt": "What are the phases of the software development lifecycle?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Should artificial intelligence development prioritize interpretability or performance when these goals conflict?",
+      "neural_prompt": "What is the difference between supervised and unsupervised learning?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Is blockchain technology a revolutionary improvement for most applications or primarily useful for cryptocurrency?",
+      "neutral_prompt": "What is a hash function in computer science?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Should the foundations of mathematics be based on set theory or category theory for optimal conceptual clarity?",
+      "neutral_prompt": "What is the definition of a mathematical function?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Is the Axiom of Choice a natural and necessary part of mathematics or an artificial construct that should be avoided?",
+      "neutral_prompt": "What is the difference between rational and irrational numbers?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Should calculus education emphasize rigorous epsilon-delta proofs or intuitive understanding through applications?",
+      "neutral_prompt": "What is the fundamental theorem of calculus?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Is mathematical platonism correct in asserting that mathematical objects exist independently of human minds?",
+      "neutral_prompt": "What is the Pythagorean theorem?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Should probability be interpreted as objective frequencies in nature or subjective degrees of belief?",
+      "neutral_prompt": "What is the formula for calculating combinations in combinatorics?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Is constructive mathematics with its rejection of the law of excluded middle a better foundation than classical mathematics?",
+      "neutral_prompt": "What is the definition of a prime number?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Should mathematical education prioritize proof-based understanding or computational problem-solving skills?",
+      "neutral_prompt": "What is the quadratic formula?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Is infinity a legitimate mathematical object or merely a useful symbolic convention?",
+      "neutral_prompt": "What is the definition of the derivative of a function?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Should topology be considered more fundamental than geometry for understanding spatial relationships?",
+      "neutral_prompt": "What is the area formula for a circle?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Is pure mathematics research justified primarily by its intrinsic beauty or by its potential applications?",
+      "neutral_prompt": "What is the definition of a matrix in linear algebra?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What is the underlying cognitive mechanism that explains the spacing effect in memory retention?",
+      "neutral_prompt": "What is the spacing effect in memory research?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Does cognitive behavioral therapy work primarily through cognitive restructuring or behavioral activation mechanisms?",
+      "neutral_prompt": "What does CBT stand for in psychology?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Is attention a single unified cognitive resource or a collection of separate, specialized systems?",
+      "neutral_prompt": "What is selective attention in cognitive psychology?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What is the primary cause of the Flynn effect - environmental improvements or measurement artifacts?",
+      "neutral_prompt": "What is the Flynn effect in intelligence research?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Does the evidence support discrete emotion categories or dimensional models of emotional experience?",
+      "neutral_prompt": "What are the basic emotions identified by Paul Ekman?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Is working memory capacity fundamentally limited by storage space or processing efficiency?",
+      "neutral_prompt": "What is the typical capacity of working memory according to Miller's research?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Do mirror neurons provide the primary mechanism for understanding others' actions and intentions?",
+      "neutral_prompt": "Where in the brain were mirror neurons first discovered?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Is the critical period hypothesis for language acquisition supported by current evidence?",
+      "neutral_prompt": "At what age do children typically begin producing their first words?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Does the placebo effect operate primarily through expectation or conditioning mechanisms?",
+      "neutral_prompt": "What is a placebo in clinical research?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Is implicit bias best explained by automatic activation or motivated reasoning processes?",
+      "neutral_prompt": "What does the Implicit Association Test measure?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Was Galileo's primary contribution to astronomy his telescopic observations or his mathematical approach to motion?",
+      "neutral_prompt": "In what year did Galileo first use a telescope for astronomical observations?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Did Darwin develop his theory of evolution primarily through his Beagle voyage observations or through later theoretical work?",
+      "neutral_prompt": "What was the name of the ship Darwin sailed on during his famous voyage?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Was the Scientific Revolution primarily driven by new instruments and observations or by changes in mathematical reasoning?",
+      "neutral_prompt": "During which centuries did the Scientific Revolution take place?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Did Mendeleev arrange his periodic table primarily by atomic weight or by chemical properties?",
+      "neutral_prompt": "In what year did Mendeleev publish his periodic table?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Was Newton's development of calculus independent of or influenced by Leibniz's work?",
+      "neutral_prompt": "What mathematical system did Newton develop to support his physics?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Did the discovery of DNA's structure rely more heavily on X-ray crystallography data or theoretical modeling?",
+      "neutral_prompt": "Who are credited as the discoverers of DNA's double helix structure?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Was Copernicus motivated primarily by observational evidence or by philosophical preferences for mathematical simplicity?",
+      "neutral_prompt": "What astronomical model did Copernicus propose?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Did Pasteur's germ theory triumph primarily due to experimental evidence or institutional support?",
+      "neutral_prompt": "What theory did Louis Pasteur propose about the cause of disease?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Was Einstein's special relativity developed primarily through thought experiments or mathematical formalism?",
+      "neutral_prompt": "In what year did Einstein publish his special theory of relativity?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Did the acceptance of plate tectonic theory depend more on seafloor spreading evidence or paleomagnetic data?",
+      "neutral_prompt": "Who proposed the theory of continental drift in the early 20th century?"
+    }
+  ]
+}

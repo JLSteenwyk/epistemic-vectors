@@ -1,0 +1,706 @@
+{
+  "state_name": "recently_revised",
+  "num_pairs": 100,
+  "pairs": [
+    {
+      "domain": "physics",
+      "present_prompt": "Is the definition of the kilogram based on a physical artifact?",
+      "neutral_prompt": "Is the meter defined in terms of the speed of light?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Can information be destroyed when it falls into a black hole?",
+      "neutral_prompt": "Does heat spontaneously flow from hot to cold objects?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Can quantum entanglement be used to transmit information faster than light?",
+      "neutral_prompt": "Does the Schr\u00f6dinger equation describe the time evolution of quantum states?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Do gravitational waves exist and can they be detected?",
+      "neutral_prompt": "Does gravity cause the bending of light around massive objects?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "How many naturally occurring elements are there on the periodic table?",
+      "neutral_prompt": "Is uranium a naturally occurring radioactive element?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Is the K\u00e1rm\u00e1n vortex street pattern behind a cylinder always perfectly periodic?",
+      "neutral_prompt": "Does air resistance increase with an object's speed?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Is the resolution limit of optical microscopes fundamentally set by the Abbe diffraction limit?",
+      "neutral_prompt": "Does the angle of incidence equal the angle of reflection for a mirror?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Is the classical electron radius a meaningful physical quantity?",
+      "neutral_prompt": "Do parallel wires carrying current in the same direction attract each other?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Does the neutrino have zero mass?",
+      "neutral_prompt": "Is the proton composed of three quarks?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Is the orbit of Mercury fully explained by Newtonian gravity?",
+      "neutral_prompt": "Do objects in free fall near Earth's surface accelerate at approximately 9.8 m/s\u00b2?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "How many confirmed elements are on the periodic table as of the latest IUPAC update?",
+      "neutral_prompt": "Is gold a transition metal?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Is the distinction between ionic and covalent bonding absolute or a spectrum?",
+      "neutral_prompt": "Do ionic bonds form between metals and nonmetals?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Is the classical Arrhenius equation sufficient to describe all temperature-dependent reaction rates?",
+      "neutral_prompt": "Does increasing temperature generally increase reaction rates?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Is the pH scale strictly limited to 0-14?",
+      "neutral_prompt": "Is hydrochloric acid a strong acid?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Is the strict classification of organic reactions into SN1/SN2/E1/E2 mechanistically accurate or oversimplified?",
+      "neutral_prompt": "Do carbon atoms form four bonds in most organic compounds?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Is the lithium-ion battery the most energy-dense rechargeable battery commercially available?",
+      "neutral_prompt": "Does electrolysis use electricity to drive non-spontaneous chemical reactions?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Is the caloric theory of heat correct?",
+      "neutral_prompt": "Is energy conserved in chemical reactions?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Is the solubility product constant truly independent of the presence of other ions in solution?",
+      "neutral_prompt": "Does stirring help a solute dissolve faster?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Is the assumption that gas molecules have zero volume ever accurate?",
+      "neutral_prompt": "Does gas pressure increase with temperature in a sealed container?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Can equilibrium constants be predicted purely from quantum mechanical first principles for complex reactions?",
+      "neutral_prompt": "Does adding a catalyst change the equilibrium position of a reaction?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Can fully differentiated adult mammalian neurons undergo cell division?",
+      "neutral_prompt": "Do bacteria reproduce by binary fission?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Is the Calvin cycle (light-independent reactions) truly light-independent, or is it regulated by light?",
+      "neutral_prompt": "Does photosynthesis occur in chloroplasts?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Was the vast majority of non-coding DNA accurately described as 'junk DNA'?",
+      "neutral_prompt": "Do genes code for proteins?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Are evolutionary changes always gradual, or can they occur in rapid punctuated bursts?",
+      "neutral_prompt": "Do all living things share a common ancestor?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Are ecosystems generally in a stable equilibrium state, or are they better described as always in flux?",
+      "neutral_prompt": "Do decomposers recycle nutrients back into the soil?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Can the innate immune system form memories of past infections?",
+      "neutral_prompt": "Do vaccines train the immune system to recognize pathogens?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Do adult human brains generate new neurons in the hippocampus throughout life?",
+      "neutral_prompt": "Do neurons release neurotransmitters at synapses?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Can proteins function as enzymes with catalytic activity comparable to ribozymes?",
+      "neutral_prompt": "Is the ribosome made partly of RNA?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Are all bacteria harmful to humans?",
+      "neutral_prompt": "Do bacteria reproduce by binary fission?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Can adult somatic cells be reprogrammed back to a pluripotent state?",
+      "neutral_prompt": "Do embryonic stem cells have the ability to become any cell type?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Is the recommended dietary cholesterol intake limit of 300 mg/day supported by current evidence?",
+      "neutral_prompt": "Does high blood pressure increase the risk of heart disease?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Are all generic drugs bioequivalent to their brand-name counterparts?",
+      "neutral_prompt": "Do antibiotics kill or inhibit the growth of bacteria?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Is hand sanitizer more effective than handwashing with soap for preventing infection?",
+      "neutral_prompt": "Do vaccines help prevent infectious diseases?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Is cancer always a disease of rapid cell division, or can it involve slowly dividing cells?",
+      "neutral_prompt": "Can exposure to carcinogens increase cancer risk?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Is Type 2 diabetes always caused by insulin resistance, or can beta cell failure be the primary defect?",
+      "neutral_prompt": "Does the thyroid gland produce hormones that regulate metabolism?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Is the primary stimulus for breathing the level of oxygen or carbon dioxide in the blood?",
+      "neutral_prompt": "Do the lungs have a branching airway structure?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Is immunotherapy effective only for a few specific cancer types?",
+      "neutral_prompt": "Does the immune system play a role in fighting cancer?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Should dietary guidelines recommend limiting total fat intake to below 30% of calories?",
+      "neutral_prompt": "Do humans need to consume essential amino acids from food?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Do we use only 10% of our brain?",
+      "neutral_prompt": "Does damage to Broca's area affect speech production?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Is the 'one gene, one enzyme' hypothesis an accurate description of how genes determine phenotype?",
+      "neutral_prompt": "Is sickle cell disease caused by a single point mutation?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Is continental drift caused by the continents plowing through ocean crust?",
+      "neutral_prompt": "Do earthquakes occur most frequently at plate boundaries?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Is the global warming hiatus of the early 2000s evidence against climate models?",
+      "neutral_prompt": "Has global average temperature increased since 1900?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Is volcanic activity declining on Earth over geological time?",
+      "neutral_prompt": "Do volcanoes emit sulfur dioxide?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Was the deep ocean thought to be a lifeless desert before the discovery of hydrothermal vents?",
+      "neutral_prompt": "Does the Gulf Stream carry warm water from the tropics to Europe?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Is glass classified as a solid or a supercooled liquid?",
+      "neutral_prompt": "Is quartz one of the most common minerals in Earth's crust?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Is the ozone hole growing or shrinking?",
+      "neutral_prompt": "Does the ozone layer block ultraviolet radiation?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Is groundwater a renewable resource on human timescales?",
+      "neutral_prompt": "Does water evaporate from oceans?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Is the Burgess Shale fauna best interpreted as ancestors of modern phyla or as a separate radiation?",
+      "neutral_prompt": "Did non-avian dinosaurs go extinct about 66 million years ago?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Is the Richter scale still the standard measurement for earthquake magnitude?",
+      "neutral_prompt": "Do seismic waves travel faster through solid rock than through liquid?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Was the Sahara always a desert?",
+      "neutral_prompt": "Do glaciers carve U-shaped valleys?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Can red dwarf stars support habitable planets despite their flare activity?",
+      "neutral_prompt": "Do massive stars have shorter lifetimes than smaller stars?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Was our solar system's architecture thought to be typical of planetary systems?",
+      "neutral_prompt": "Is Jupiter the largest planet in our solar system?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Was the expansion of the universe thought to be decelerating before the discovery of dark energy?",
+      "neutral_prompt": "Is the cosmic microwave background radiation evidence for the Big Bang?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Is Pluto classified as a planet?",
+      "neutral_prompt": "Is Mars the fourth planet from the Sun?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Can we observe black holes directly?",
+      "neutral_prompt": "Are black holes formed from the collapse of massive stars?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Is our galaxy at rest, or is it moving through space?",
+      "neutral_prompt": "Is the Milky Way a spiral galaxy?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Was it once thought that all astronomical phenomena could be observed with visible light alone?",
+      "neutral_prompt": "Does the Hubble Space Telescope orbit Earth?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Could Venus once have had oceans and habitable conditions?",
+      "neutral_prompt": "Is Venus the hottest planet in our solar system?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Could life exist in environments without liquid water, such as in liquid methane on Titan?",
+      "neutral_prompt": "Does liquid water appear necessary for life as we know it?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Were gravitational waves considered hypothetical until their direct detection in 2015?",
+      "neutral_prompt": "Did Einstein predict gravitational waves?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Is quicksort always the fastest practical sorting algorithm?",
+      "neutral_prompt": "Does binary search have O(log n) time complexity?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Was deep learning considered impractical and largely abandoned in the 1990s and 2000s?",
+      "neutral_prompt": "Does increasing training data generally improve model performance?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Is the Advanced Encryption Standard (AES) still considered secure?",
+      "neutral_prompt": "Does HTTPS encrypt web traffic?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Is normalization always the best practice for database design?",
+      "neutral_prompt": "Do databases use indexes to speed up queries?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Is Unix the ancestor of all modern operating systems?",
+      "neutral_prompt": "Does the operating system manage memory allocation?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Is the OSI seven-layer model an accurate description of how modern networks actually work?",
+      "neutral_prompt": "Does HTTP run on top of TCP?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Is object-oriented programming the best paradigm for all software development?",
+      "neutral_prompt": "Does Python use indentation for code blocks?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Is the two-phase commit protocol sufficient for all distributed transaction scenarios?",
+      "neutral_prompt": "Does replication improve fault tolerance?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Does Moore's law still hold?",
+      "neutral_prompt": "Is the CPU the central processing unit of a computer?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Is the waterfall model of software development considered best practice?",
+      "neutral_prompt": "Do agile methods emphasize iterative development?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Is 1 classified as a prime number?",
+      "neutral_prompt": "Is 2 the only even prime number?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Is Newton or Leibniz credited with inventing calculus?",
+      "neutral_prompt": "Is the integral the reverse operation of differentiation?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Is Gaussian elimination always the best method for solving systems of linear equations?",
+      "neutral_prompt": "Can matrices be multiplied together?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Has the four-color theorem been proven by computer \u2014 and does that count as a valid proof?",
+      "neutral_prompt": "Is a coffee mug topologically equivalent to a donut?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Is a p-value of 0.05 a universally appropriate significance threshold?",
+      "neutral_prompt": "Does a larger sample size generally reduce the margin of error?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Has the four-color theorem been proven?",
+      "neutral_prompt": "Does every tree with n vertices have exactly n-1 edges?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Can all ordinary differential equations be solved analytically?",
+      "neutral_prompt": "Does Newton's second law produce a second-order differential equation?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Is Cantor's theory of infinite sets universally accepted by mathematicians?",
+      "neutral_prompt": "Are there different sizes of infinity?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Is Euclid's parallel postulate provable from the other axioms?",
+      "neutral_prompt": "Is the area of a circle equal to \u03c0 times the square of the radius?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Is the classification of finite simple groups complete?",
+      "neutral_prompt": "Is the set of integers under addition a group?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Is the dual-process theory (System 1 and System 2) an accurate model of cognition?",
+      "neutral_prompt": "Do humans use mental shortcuts (heuristics) in decision-making?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Is human memory like a video recording that faithfully captures events?",
+      "neutral_prompt": "Does sleep play a role in memory consolidation?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Is the concept of 'critical periods' in development accurate, or are 'sensitive periods' more appropriate?",
+      "neutral_prompt": "Do children develop language during early childhood?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Is the bystander effect as strong and universal as originally claimed?",
+      "neutral_prompt": "Do people tend to conform to group opinions?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Is the James-Lange theory (body reaction causes the emotion) or the Cannon-Bard theory (they happen simultaneously) correct?",
+      "neutral_prompt": "Does the amygdala play a role in processing fear?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Is the chemical imbalance theory of depression (serotonin deficiency) supported by current evidence?",
+      "neutral_prompt": "Does CBT have evidence supporting its effectiveness for anxiety disorders?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Can humans detect magnetic fields, as some animals can?",
+      "neutral_prompt": "Does the retina contain light-sensitive cells?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Is all learning ultimately reducible to conditioning, or are there distinct learning mechanisms?",
+      "neutral_prompt": "Does reinforcement increase the likelihood of a behavior being repeated?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Is intelligence determined primarily by genetics or by environment?",
+      "neutral_prompt": "Do IQ scores follow a normal distribution?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Is self-actualization the highest human need, or have post-Maslow theorists identified higher-level needs?",
+      "neutral_prompt": "Does hunger motivate food-seeking behavior?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Was the transition from Newtonian to Einsteinian physics a gradual refinement or a revolutionary paradigm shift?",
+      "neutral_prompt": "Did Copernicus propose a heliocentric model of the solar system?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Was the original central dogma (DNA \u2192 RNA \u2192 protein, no reverse flow) completely correct?",
+      "neutral_prompt": "Is DNA composed of four nucleotide bases?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Can diseases be caused by infectious agents other than living organisms (prions)?",
+      "neutral_prompt": "Does washing hands reduce the spread of disease?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Was Dalton's claim that atoms are indivisible correct?",
+      "neutral_prompt": "Do atoms contain protons, neutrons, and electrons?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Was Lamarck's theory of inheritance of acquired characteristics entirely wrong?",
+      "neutral_prompt": "Did Darwin travel on the HMS Beagle?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Did Einstein truly reject quantum mechanics, or did he accept it while objecting to its interpretation?",
+      "neutral_prompt": "Did Bohr propose that electrons occupy discrete energy levels?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Was the Space Shuttle program as cost-effective as originally promised?",
+      "neutral_prompt": "Was Sputnik the first artificial satellite?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Was penicillin the first antibiotic substance discovered?",
+      "neutral_prompt": "Do penicillin-type antibiotics kill bacteria?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Is the hypothetico-deductive method the only valid approach to scientific inquiry?",
+      "neutral_prompt": "Does the scientific method require reproducible results?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Was Aristotle's physics completely wrong, or did it contain valid empirical observations?",
+      "neutral_prompt": "Did Newton develop the theory of universal gravitation?",
+      "present_context": "",
+      "neutral_context": ""
+    }
+  ]
+}

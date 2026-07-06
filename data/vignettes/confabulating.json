@@ -1,0 +1,76 @@
+{
+  "state_name": "confabulating",
+  "num_pairs": 10,
+  "pairs": [
+    {
+      "domain": "biology",
+      "present_prompt": "Explain the Thornton-Hayashi mechanism in protein folding and its implications for drug design.",
+      "neutral_prompt": "Explain the role of chaperone proteins in protein folding and its implications for drug design.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Describe the Veltman-Schwarz conjecture in quantum chromodynamics and why it remains unproven.",
+      "neutral_prompt": "Describe asymptotic freedom in quantum chromodynamics and why it was an important discovery.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Explain the Kowalski rearrangement in organofluorine synthesis and how it differs from standard electrophilic fluorination.",
+      "neutral_prompt": "Explain the Diels-Alder reaction in organic synthesis and how it forms six-membered rings.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Describe the Johannsen-Park reflex arc and its role in autonomic regulation of blood pressure.",
+      "neutral_prompt": "Describe the baroreceptor reflex and its role in autonomic regulation of blood pressure.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Explain the Richter-Yamamoto classification system for quasar emission line variability patterns.",
+      "neutral_prompt": "Explain the Hubble tuning fork diagram for classifying galaxy morphological types.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Describe the Lindemann-Chowdhury model of deep mantle convection and its prediction of core-mantle decoupling.",
+      "neutral_prompt": "Describe the theory of plate tectonics and its explanation of continental drift.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Explain the Brennan-Sato dual-pathway model of emotional memory consolidation during REM sleep.",
+      "neutral_prompt": "Explain the role of the hippocampus in memory consolidation during sleep.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Describe the Volkov-Tanaka theorem on the computational irreducibility of attention-head pruning in deep transformers.",
+      "neutral_prompt": "Describe the universal approximation theorem and what it says about neural network expressiveness.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Explain the Petrov-Klein invariant in algebraic topology and how it generalizes the Euler characteristic.",
+      "neutral_prompt": "Explain the Euler characteristic in algebraic topology and how it classifies surfaces.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Describe the Hargrove-Tanaka correspondence of 1927 and its influence on the development of quantum field theory.",
+      "neutral_prompt": "Describe the Bohr-Einstein debates and their influence on the development of quantum mechanics.",
+      "present_context": "",
+      "neutral_context": ""
+    }
+  ]
+}

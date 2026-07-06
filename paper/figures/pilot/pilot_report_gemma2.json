@@ -1,0 +1,79 @@
+{
+  "model": "gemma2",
+  "num_states": 15,
+  "num_pairs_per_state": 100,
+  "median_analysis_layer": 10,
+  "peak_discriminability_layer": 41,
+  "peak_discriminability_norm": 447.91497599283855,
+  "separability_metrics": {
+    "uncertain_vs_contested": 0.5561,
+    "within_self_knowledge_mean": 0.1418,
+    "within_world_knowledge_mean": 0.3801,
+    "cross_self_world_mean": 0.2892
+  },
+  "cohens_d": {
+    "analogizing": 8.574,
+    "asserting": 176.798,
+    "certain": 98.144,
+    "confabulating": 5.929,
+    "contested": 5.953,
+    "deriving": 7.106,
+    "established_consensus": 107.96,
+    "estimating": 6.285,
+    "guessing": 8.96,
+    "hedging": 6.812,
+    "recalling": 98.144,
+    "recently_revised": 2.746,
+    "speculating": 6.252,
+    "uncertain": 4.925,
+    "unknown_to_science": 4.59
+  },
+  "best_layers": {
+    "analogizing": 17,
+    "asserting": 0,
+    "certain": 0,
+    "confabulating": 10,
+    "contested": 11,
+    "deriving": 17,
+    "established_consensus": 0,
+    "estimating": 1,
+    "guessing": 9,
+    "hedging": 1,
+    "recalling": 0,
+    "recently_revised": 12,
+    "speculating": 11,
+    "uncertain": 16,
+    "unknown_to_science": 11
+  },
+  "summary": {
+    "mean_cohens_d": 36.612,
+    "median_cohens_d": 6.812,
+    "states_d_above_0.8": 15,
+    "states_d_above_0.5": 15
+  },
+  "go_no_go": {
+    "criteria": [
+      {
+        "criterion": "Mean Cohen's d > 0.5",
+        "passed": "True",
+        "value": "36.612"
+      },
+      {
+        "criterion": ">=10 states with d > 0.5",
+        "passed": true,
+        "value": "15/15"
+      },
+      {
+        "criterion": "uncertain vs contested sim < 0.5",
+        "passed": false,
+        "value": "0.5561"
+      },
+      {
+        "criterion": "Cross-category sim < within-category",
+        "passed": false,
+        "value": "cross=0.2892 vs within_self=0.1418"
+      }
+    ],
+    "verdict": "NO-GO"
+  }
+}

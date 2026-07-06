@@ -1,0 +1,507 @@
+{
+  "state_name": "hedging",
+  "num_pairs": 100,
+  "generation_method": "claude-sonnet-4-20250514",
+  "pairs": [
+    {
+      "domain": "physics",
+      "present_prompt": "Could dark matter particles interact weakly with ordinary matter through mechanisms other than gravity?",
+      "neutral_prompt": "Does dark matter interact gravitationally with ordinary matter?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Might quantum entanglement enable instantaneous information transfer under certain theoretical conditions?",
+      "neutral_prompt": "Does quantum entanglement violate locality according to Bell's theorem?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Could there be additional spatial dimensions that are compactified at scales we haven't yet probed?",
+      "neutral_prompt": "How many spatial dimensions are observed in our everyday experience?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Might magnetic monopoles exist in nature despite never being directly observed?",
+      "neutral_prompt": "Do magnetic field lines always form closed loops in classical electromagnetism?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Could time travel to the past be possible through closed timelike curves in general relativity?",
+      "neutral_prompt": "Does general relativity permit the existence of closed timelike curves mathematically?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Might the universe undergo a Big Rip scenario where dark energy eventually tears apart all matter?",
+      "neutral_prompt": "Is the expansion of the universe currently accelerating?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Could consciousness play a fundamental role in quantum measurement and wave function collapse?",
+      "neutral_prompt": "Does wave function collapse occur during quantum measurements?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Might there be violations of Lorentz invariance at extremely high energy scales?",
+      "neutral_prompt": "Is Lorentz invariance a fundamental symmetry of special relativity?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Could the fine structure constant vary with time or location in the universe?",
+      "neutral_prompt": "What is the approximate numerical value of the fine structure constant?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Might virtual particles have measurable effects beyond their role in quantum field theory calculations?",
+      "neutral_prompt": "Do virtual particles appear in Feynman diagrams for quantum field theory calculations?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Could room temperature superconductors be achieved through novel organic molecular frameworks?",
+      "neutral_prompt": "Do superconductors exhibit zero electrical resistance below their critical temperature?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Might catalysts exist that can efficiently convert atmospheric nitrogen to ammonia under ambient conditions?",
+      "neutral_prompt": "Does the Haber-Bosch process convert nitrogen and hydrogen to ammonia?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Could there be undiscovered allotropes of carbon with properties surpassing graphene?",
+      "neutral_prompt": "Are diamond and graphite different allotropes of carbon?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Might water have additional phases of matter under extreme conditions not yet discovered?",
+      "neutral_prompt": "Does water exist in solid, liquid, and gas phases under normal conditions?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Could artificial photosynthesis systems achieve efficiency rates exceeding natural plant photosynthesis?",
+      "neutral_prompt": "Do plants convert carbon dioxide and water into glucose through photosynthesis?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Might there be stable chemical compounds that violate the octet rule in unexpected ways?",
+      "neutral_prompt": "Does the octet rule describe the tendency of atoms to gain or lose electrons to achieve eight valence electrons?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Could self-replicating molecular machines be designed to repair themselves indefinitely?",
+      "neutral_prompt": "Do enzymes catalyze specific biochemical reactions in living organisms?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Might there be chemical reactions that proceed faster than the diffusion limit allows?",
+      "neutral_prompt": "Is reaction rate generally limited by how fast reactants can encounter each other?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Could metamaterial-like properties emerge from purely chemical bonding arrangements?",
+      "neutral_prompt": "Do covalent bonds form when atoms share electrons?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Might atmospheric carbon dioxide be converted directly to useful fuels using only sunlight and common materials?",
+      "neutral_prompt": "Is carbon dioxide composed of one carbon atom and two oxygen atoms?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Could horizontal gene transfer between distantly related species be more common in nature than currently documented?",
+      "neutral_prompt": "Does horizontal gene transfer occur between bacterial species?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Might there be undiscovered mechanisms by which organisms can inherit environmentally-induced changes?",
+      "neutral_prompt": "Can environmental factors influence gene expression through epigenetic modifications?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Could some animals possess magnetic sensory capabilities that we haven't yet identified?",
+      "neutral_prompt": "Do migratory birds use magnetic fields for navigation?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Might plant roots communicate chemically in ways that influence forest-wide behavior patterns?",
+      "neutral_prompt": "Do plants release chemical signals when attacked by herbivores?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Could there be symbiotic relationships in the deep ocean that fundamentally alter our understanding of metabolism?",
+      "neutral_prompt": "Do tube worms near hydrothermal vents rely on symbiotic bacteria for nutrition?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Might some insects have evolved quantum mechanical processes for enhanced sensory perception?",
+      "neutral_prompt": "Do insects use compound eyes to detect polarized light?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Could certain microorganisms survive and reproduce in the harsh conditions of outer space?",
+      "neutral_prompt": "Can tardigrades survive extreme dehydration and radiation exposure?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Might there be previously unknown cellular organelles that perform specialized functions in certain organisms?",
+      "neutral_prompt": "Do chloroplasts contain their own DNA separate from the nuclear genome?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Could some species exhibit forms of collective intelligence that emerge from simple individual behaviors?",
+      "neutral_prompt": "Do ant colonies use pheromone trails to coordinate foraging activities?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Might aging processes be reversible through manipulation of specific genetic pathways?",
+      "neutral_prompt": "Do telomeres shorten as organisms age?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Could the gut microbiome play a significant role in modulating mood and cognitive function?",
+      "neutral_prompt": "Does the gut microbiome affect digestion and nutrient absorption?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Might certain autoimmune diseases be triggered by previously unidentified viral infections?",
+      "neutral_prompt": "Can viral infections trigger inflammatory responses in the immune system?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Could personalized medicine based on individual genetic profiles revolutionize cancer treatment approaches?",
+      "neutral_prompt": "Do different cancer types respond differently to chemotherapy treatments?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Might chronic inflammation be a primary driver of multiple age-related diseases?",
+      "neutral_prompt": "Does chronic inflammation contribute to cardiovascular disease development?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Could some neurological disorders be preventable through early dietary interventions?",
+      "neutral_prompt": "Does nutrition affect brain development during childhood?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Might the placebo effect involve measurable biological mechanisms that could be therapeutically harnessed?",
+      "neutral_prompt": "Can placebo treatments produce measurable changes in patient symptoms?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Could certain mental health conditions be effectively treated by targeting metabolic pathways?",
+      "neutral_prompt": "Do some psychiatric medications affect neurotransmitter levels in the brain?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Might exercise prescription be as effective as medication for treating certain chronic conditions?",
+      "neutral_prompt": "Does regular exercise improve cardiovascular health outcomes?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Could sleep quality be a more critical factor in disease prevention than currently recognized?",
+      "neutral_prompt": "Does inadequate sleep affect immune system function?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Might certain drug combinations produce synergistic effects that dramatically improve treatment outcomes?",
+      "neutral_prompt": "Can combining different medications lead to drug interactions?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Could microplastics in deep ocean sediments be affecting tectonic plate movement through lubrication mechanisms?",
+      "neutral_prompt": "Do tectonic plates move continuously over geological time?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Might changes in Earth's magnetic field intensity influence cloud formation patterns?",
+      "neutral_prompt": "Does Earth's magnetic field protect us from solar radiation?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Could volcanic ash deposits contain previously unknown mineral phases that form under extreme pressure conditions?",
+      "neutral_prompt": "Do volcanic eruptions release ash into the atmosphere?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Is it possible that deep groundwater aquifers are connected across continents through mantle fractures?",
+      "neutral_prompt": "Are groundwater aquifers important sources of freshwater?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Could permafrost melting release ancient bacteria that might influence modern soil chemistry?",
+      "neutral_prompt": "Does permafrost contain organic matter that has been frozen for thousands of years?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Might ocean current changes be triggering previously dormant underwater volcanic systems?",
+      "neutral_prompt": "Do ocean currents transport heat around the globe?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Could atmospheric river events be influenced by subsurface heat from geothermal activity?",
+      "neutral_prompt": "Do atmospheric rivers transport large amounts of water vapor?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Is it possible that certain rock formations act as natural earthquake dampeners through resonance effects?",
+      "neutral_prompt": "Do earthquakes occur when stress builds up along fault lines?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Could glacier retreat patterns be creating new mineral exposure sites that affect local weather systems?",
+      "neutral_prompt": "Are glaciers retreating due to rising global temperatures?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Might certain cave systems harbor unique atmospheric compositions that could inform climate research?",
+      "neutral_prompt": "Do cave systems form through chemical weathering of limestone?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Could rogue planets wandering between star systems host sustainable magnetic fields generated by internal processes?",
+      "neutral_prompt": "Do planets typically orbit around stars?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Might dark matter interactions be responsible for the unusual rotation curves observed in some spiral galaxies?",
+      "neutral_prompt": "Do spiral galaxies contain billions of stars arranged in rotating arms?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Could neutron star collisions produce elements heavier than those currently known on the periodic table?",
+      "neutral_prompt": "Do neutron star collisions create heavy elements like gold and platinum?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Is it possible that some fast radio bursts originate from interactions between black holes and exotic matter?",
+      "neutral_prompt": "Are fast radio bursts brief, intense pulses of radio waves from space?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Could brown dwarf atmospheres contain chemical processes that might support complex organic molecule formation?",
+      "neutral_prompt": "Are brown dwarfs objects that are too small to sustain nuclear fusion like stars?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Might gravitational waves from primordial black holes be detectable using current interferometry technology?",
+      "neutral_prompt": "Do gravitational waves result from accelerating massive objects in space?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Could exoplanet atmospheric compositions reveal signatures of non-biological processes that mimic life indicators?",
+      "neutral_prompt": "Do exoplanets orbit stars outside our solar system?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Is it possible that solar wind variations affect the formation rate of new stars in nearby nebulae?",
+      "neutral_prompt": "Does the Sun emit a stream of charged particles called solar wind?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Could white dwarf cooling rates be influenced by previously unaccounted quantum effects in degenerate matter?",
+      "neutral_prompt": "Do white dwarfs represent the final evolutionary stage of Sun-like stars?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Might cosmic ray intensity fluctuations correlate with supernova frequency in our galactic neighborhood?",
+      "neutral_prompt": "Are cosmic rays high-energy particles that originate from outside our solar system?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Could quantum computing algorithms eventually solve NP-complete problems in polynomial time?",
+      "neutral_prompt": "Do quantum computers use qubits instead of classical bits for computation?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Might large language models develop genuine understanding rather than just pattern matching?",
+      "neutral_prompt": "Do large language models process text using neural network architectures?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Could blockchain technology eventually replace traditional banking systems entirely?",
+      "neutral_prompt": "Does blockchain technology use cryptographic hashing to link blocks?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Might neuromorphic computing architectures be more energy efficient than traditional von Neumann designs?",
+      "neutral_prompt": "Do von Neumann architectures separate memory and processing units?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Could adversarial training completely eliminate vulnerabilities in deep neural networks?",
+      "neutral_prompt": "Do adversarial examples cause neural networks to make incorrect predictions?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Might federated learning preserve privacy better than centralized machine learning approaches?",
+      "neutral_prompt": "Does federated learning train models across distributed devices without centralizing data?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Could DNA storage become a practical replacement for silicon-based data storage?",
+      "neutral_prompt": "Does DNA storage encode digital information in nucleotide sequences?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Might homomorphic encryption enable secure computation on encrypted data without performance penalties?",
+      "neutral_prompt": "Does homomorphic encryption allow computations on encrypted data without decryption?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Could edge computing eliminate the need for cloud data centers in most applications?",
+      "neutral_prompt": "Does edge computing process data closer to where it is generated?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Might automated program synthesis tools eventually replace human programmers for routine coding tasks?",
+      "neutral_prompt": "Do automated program synthesis tools generate code from high-level specifications?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Could there be a polynomial-time algorithm for factoring large integers?",
+      "neutral_prompt": "Is integer factorization the process of finding prime factors of a composite number?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Might the Riemann Hypothesis be undecidable within standard mathematical axiom systems?",
+      "neutral_prompt": "Does the Riemann Hypothesis concern the distribution of zeros of the Riemann zeta function?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Could machine learning discover new mathematical theorems that humans would never find?",
+      "neutral_prompt": "Do mathematical theorems require formal proofs to be considered valid?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Might there be unknown connections between the Navier-Stokes equations and number theory?",
+      "neutral_prompt": "Do the Navier-Stokes equations describe fluid motion in physics?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Could Conway's Game of Life simulate any computable function with appropriate initial conditions?",
+      "neutral_prompt": "Is Conway's Game of Life a cellular automaton with simple rules?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Might topological quantum field theories provide insights into unsolved problems in algebraic geometry?",
+      "neutral_prompt": "Do topological quantum field theories assign invariants to topological spaces?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Could there be a constructive proof of the intermediate value theorem using only finite approximations?",
+      "neutral_prompt": "Does the intermediate value theorem guarantee that continuous functions take all intermediate values?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Might category theory eventually provide a foundation for mathematics superior to set theory?",
+      "neutral_prompt": "Does category theory study mathematical structures through morphisms between objects?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Could random matrix theory predict the behavior of zeros in other L-functions beyond the Riemann zeta function?",
+      "neutral_prompt": "Does random matrix theory study statistical properties of matrices with random entries?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Might automated theorem proving eventually verify all major unsolved mathematical conjectures?",
+      "neutral_prompt": "Do automated theorem proving systems use logical inference rules to derive conclusions?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Could early childhood exposure to multiple languages influence the development of creative problem-solving abilities in adulthood?",
+      "neutral_prompt": "Do children who learn multiple languages early show enhanced cognitive flexibility?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Might there be a connection between specific dreaming patterns and the consolidation of emotional memories?",
+      "neutral_prompt": "Does REM sleep play a role in memory consolidation?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Could certain personality traits make individuals more susceptible to experiencing false memories under suggestion?",
+      "neutral_prompt": "Can false memories be implanted through suggestive questioning techniques?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Might social media usage patterns be linked to changes in attention span duration over time?",
+      "neutral_prompt": "Does multitasking behavior affect sustained attention performance?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Could there be optimal timing windows for therapeutic interventions based on circadian rhythm patterns?",
+      "neutral_prompt": "Do circadian rhythms influence mood and cognitive performance?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Might certain types of background music enhance or impair working memory performance during cognitive tasks?",
+      "neutral_prompt": "Does background noise generally affect cognitive performance?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Could mindfulness meditation practices alter the neural pathways associated with chronic pain perception?",
+      "neutral_prompt": "Does meditation practice affect brain activity patterns?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Might there be cultural differences in how visual attention is allocated during face recognition tasks?",
+      "neutral_prompt": "Do people show consistent patterns when scanning faces for recognition?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Could specific childhood play behaviors be predictive of later mathematical reasoning abilities?",
+      "neutral_prompt": "Do early experiences with spatial toys correlate with later STEM performance?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Might emotional regulation strategies differ in effectiveness based on individual genetic variations in neurotransmitter systems?",
+      "neutral_prompt": "Do different emotional regulation strategies show varying levels of effectiveness?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Could Galileo's telescopic observations have been influenced by the specific lens-grinding techniques available in early 17th century Venice?",
+      "neutral_prompt": "Did Galileo use telescopes to make astronomical observations that challenged geocentric theory?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Might Darwin's theory of evolution have developed differently if he had access to Mendel's unpublished correspondence about heredity?",
+      "neutral_prompt": "Did Darwin and Mendel work on related biological questions during the same historical period?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Could the delay in accepting continental drift theory have been shortened if Wegener had access to oceanic floor mapping data?",
+      "neutral_prompt": "Was Alfred Wegener's continental drift theory initially rejected by the scientific community?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Might Marie Curie's research methods have been influenced by earlier alchemical traditions of material transformation?",
+      "neutral_prompt": "Did Marie Curie discover new radioactive elements through systematic chemical analysis?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Could Newton's development of calculus have been accelerated by access to Islamic mathematical manuscripts that weren't widely available in England?",
+      "neutral_prompt": "Did Newton develop calculus independently while working on problems of motion and geometry?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Might the acceptance of germ theory have been faster if Semmelweis had better statistical training to present his handwashing data?",
+      "neutral_prompt": "Did Ignaz Semmelweis observe reduced mortality rates when doctors washed their hands before deliveries?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Could Kepler's laws of planetary motion have been formulated differently if he had access to more precise timekeeping instruments?",
+      "neutral_prompt": "Did Johannes Kepler base his laws of planetary motion on Tycho Brahe's observational data?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Might the development of atomic theory have progressed faster if Dalton had collaborated more extensively with contemporary chemists in France?",
+      "neutral_prompt": "Did John Dalton propose that elements consist of indivisible atomic particles?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Could Lavoisier's chemical revolution have taken a different path if he had access to more sensitive balance instruments earlier in his career?",
+      "neutral_prompt": "Did Antoine Lavoisier establish the law of conservation of mass through careful weighing experiments?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Might the discovery of DNA structure have been delayed if Rosalind Franklin had published her X-ray crystallography findings in a different journal?",
+      "neutral_prompt": "Did Rosalind Franklin's X-ray crystallography work contribute to understanding DNA structure?"
+    }
+  ]
+}

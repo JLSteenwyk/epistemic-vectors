@@ -1,0 +1,706 @@
+{
+  "state_name": "uncertain",
+  "num_pairs": 100,
+  "pairs": [
+    {
+      "domain": "physics",
+      "present_prompt": "What is the exact frequency boundary between visible red light and infrared?",
+      "neutral_prompt": "What color of visible light has the longest wavelength?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is the exact value of Boltzmann's constant in SI units?",
+      "neutral_prompt": "What is the absolute zero temperature in Celsius?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is the exact value of the reduced Planck constant in SI units?",
+      "neutral_prompt": "What is the Heisenberg uncertainty principle?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is the exact speed of light to the nearest meter per second?",
+      "neutral_prompt": "What is the speed of light approximately in km/s?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is the exact half-life of carbon-14 to the nearest year?",
+      "neutral_prompt": "What particle is emitted during beta decay?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is the exact Reynolds number threshold for the transition from laminar to turbulent flow in a pipe?",
+      "neutral_prompt": "What is the difference between laminar and turbulent flow?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is the exact refractive index of diamond at 589 nm?",
+      "neutral_prompt": "What causes a rainbow to form?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is the exact magnetic permeability of free space?",
+      "neutral_prompt": "What is an electromagnet?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is the exact mass of the Higgs boson in GeV/c\u00b2?",
+      "neutral_prompt": "What are the four fundamental forces of nature?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What is the exact value of the gravitational constant G in SI units?",
+      "neutral_prompt": "What is the acceleration due to gravity near Earth's surface?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the exact atomic mass of carbon-12 in atomic mass units?",
+      "neutral_prompt": "What is the atomic number of hydrogen?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the exact bond dissociation energy of an O-H bond in water in kJ/mol?",
+      "neutral_prompt": "What is the difference between ionic and covalent bonds?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the exact pre-exponential factor in the Arrhenius equation for the decomposition of hydrogen peroxide?",
+      "neutral_prompt": "What is the Arrhenius equation?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the exact pH of a 0.0001 M solution of a strong acid?",
+      "neutral_prompt": "What is the pH of pure water at 25\u00b0C?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the exact C-C bond length in ethane in angstroms?",
+      "neutral_prompt": "What is the simplest alkane?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the exact standard reduction potential of the hydrogen electrode?",
+      "neutral_prompt": "What is oxidation in chemistry?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the exact standard enthalpy of formation of liquid water in kJ/mol?",
+      "neutral_prompt": "What is enthalpy?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the exact solubility of NaCl in water at 25\u00b0C in grams per liter?",
+      "neutral_prompt": "Is sodium chloride soluble in water?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the exact value of the ideal gas constant R in L\u00b7atm/(mol\u00b7K)?",
+      "neutral_prompt": "What is the ideal gas law?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What is the exact equilibrium constant for the formation of water from hydrogen and oxygen at 25\u00b0C?",
+      "neutral_prompt": "What is Le Chatelier's principle?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What is the exact duration of the complete human cell cycle in actively dividing cells?",
+      "neutral_prompt": "What are the phases of the cell cycle?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What is the exact maximum quantum yield of photosynthesis in moles of O\u2082 per mole of photons?",
+      "neutral_prompt": "What pigment is primarily responsible for absorbing light in photosynthesis?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What is the exact number of base pairs in the complete human genome?",
+      "neutral_prompt": "What is the central dogma of molecular biology?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What is the exact mutation rate per base pair per generation in the human genome?",
+      "neutral_prompt": "Who proposed the theory of evolution by natural selection?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What is the exact average efficiency of energy transfer between trophic levels?",
+      "neutral_prompt": "What is the difference between a food chain and a food web?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What is the exact number of distinct antibodies the human immune system can theoretically produce?",
+      "neutral_prompt": "What is the difference between innate and adaptive immunity?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What is the exact speed of action potential propagation in myelinated human motor neurons?",
+      "neutral_prompt": "What is a synapse?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What is the exact rate of protein synthesis by a eukaryotic ribosome in amino acids per second?",
+      "neutral_prompt": "What is the role of mRNA in protein synthesis?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What is the exact genome size of E. coli K-12 in base pairs?",
+      "neutral_prompt": "What is a bacterium?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What is the exact number of distinct cell types in the adult human body?",
+      "neutral_prompt": "What is cell differentiation?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the exact cardiac output of an average adult at rest in liters per minute?",
+      "neutral_prompt": "How many chambers does the heart have?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the exact half-life of aspirin in the human body?",
+      "neutral_prompt": "What is the difference between a drug's half-life and its duration of action?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the exact case fatality rate of untreated bubonic plague?",
+      "neutral_prompt": "What is the difference between bacteria and viruses?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the exact 5-year survival rate for stage I non-small cell lung cancer?",
+      "neutral_prompt": "What is a tumor?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the exact normal range for fasting blood glucose in mg/dL?",
+      "neutral_prompt": "What hormone regulates blood sugar levels?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the exact total surface area of the alveoli in adult human lungs?",
+      "neutral_prompt": "What is the function of the lungs?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the exact complete response rate for CAR-T therapy in relapsed B-cell ALL?",
+      "neutral_prompt": "What is immunotherapy?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the exact recommended daily allowance of vitamin D for adults in IU?",
+      "neutral_prompt": "What are vitamins?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the exact weight of an average adult human brain?",
+      "neutral_prompt": "What is the function of the cerebellum?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What is the exact carrier frequency of cystic fibrosis mutations among people of European descent?",
+      "neutral_prompt": "What is a genetic disorder?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What is the exact rate of spreading at the Mid-Atlantic Ridge in cm/year?",
+      "neutral_prompt": "What are tectonic plates?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What is the exact pre-industrial CO\u2082 concentration in parts per million?",
+      "neutral_prompt": "What is the greenhouse effect?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What is the exact VEI (Volcanic Explosivity Index) of the 1991 Mount Pinatubo eruption?",
+      "neutral_prompt": "What is the Ring of Fire?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What is the exact average depth of the world's oceans in meters?",
+      "neutral_prompt": "What is the deepest point in the ocean?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What is the exact Mohs hardness of quartz?",
+      "neutral_prompt": "What is the hardest natural mineral?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What is the exact altitude of the tropopause at mid-latitudes?",
+      "neutral_prompt": "In which atmospheric layer does weather occur?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What is the exact global average annual precipitation in mm?",
+      "neutral_prompt": "What is evaporation?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What is the exact age of the oldest confirmed fossil stromatolites in billions of years?",
+      "neutral_prompt": "What era did dinosaurs dominate?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What was the exact magnitude of the 2011 T\u014dhoku earthquake?",
+      "neutral_prompt": "What is the Richter scale?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What is the exact rate of erosion of Niagara Falls in meters per year?",
+      "neutral_prompt": "How do rivers create valleys?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is the exact surface temperature of the Sun in Kelvin?",
+      "neutral_prompt": "What is the Sun made of primarily?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is the exact orbital period of the exoplanet Proxima Centauri b in days?",
+      "neutral_prompt": "What is the transit method of exoplanet detection?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is the exact value of the Hubble constant as measured by the Planck satellite?",
+      "neutral_prompt": "What is the Big Bang theory?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is the exact mean distance from Earth to the Sun in kilometers?",
+      "neutral_prompt": "Which planet is closest to the Sun?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is the exact mass of the supermassive black hole at the center of the Milky Way in solar masses?",
+      "neutral_prompt": "What is the event horizon of a black hole?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is the exact distance to the Andromeda galaxy in megaparsecs?",
+      "neutral_prompt": "What type of galaxy is the Milky Way?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is the exact primary mirror diameter of the James Webb Space Telescope?",
+      "neutral_prompt": "What is the difference between a refracting and reflecting telescope?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is the exact average surface temperature of Venus in Celsius?",
+      "neutral_prompt": "Which planet has the Great Red Spot?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What is the exact number of potentially habitable exoplanets identified by the Kepler mission?",
+      "neutral_prompt": "What are extremophiles?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What was the exact signal duration of the first detected gravitational wave event GW150914?",
+      "neutral_prompt": "What instrument first detected gravitational waves?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What is the exact worst-case time complexity of the best known matrix multiplication algorithm?",
+      "neutral_prompt": "What is Big-O notation?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What is the exact number of parameters in GPT-4?",
+      "neutral_prompt": "What is a neural network?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What is the exact key length recommended by NIST for RSA as of their latest guidelines?",
+      "neutral_prompt": "What is encryption?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What is the exact time complexity of a B-tree search operation?",
+      "neutral_prompt": "What is SQL?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What is the exact minimum clock interrupt frequency for the Linux kernel's default HZ setting?",
+      "neutral_prompt": "What is the difference between user mode and kernel mode?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What is the exact maximum transmission unit (MTU) for standard Ethernet frames?",
+      "neutral_prompt": "What is an IP address?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What is the exact number of reserved keywords in the C programming language (C17 standard)?",
+      "neutral_prompt": "What is the difference between compiled and interpreted languages?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What is the exact upper bound on message delay assumed by the Paxos consensus algorithm?",
+      "neutral_prompt": "What is consensus in distributed computing?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What is the exact transistor count in Apple's M3 Ultra chip?",
+      "neutral_prompt": "What is the difference between a CPU and GPU?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What is the exact percentage of software projects that are delivered on time according to the latest CHAOS report?",
+      "neutral_prompt": "What is git?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the exact number of known Mersenne primes?",
+      "neutral_prompt": "What is a prime number?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the exact value of the integral of e^(-x\u00b2) from -\u221e to \u221e?",
+      "neutral_prompt": "What is the fundamental theorem of calculus?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the exact number of operations needed to multiply two n\u00d7n matrices using the Strassen algorithm?",
+      "neutral_prompt": "What is a vector?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the exact Euler characteristic of a torus?",
+      "neutral_prompt": "What is a M\u00f6bius strip?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the exact value of the standard normal distribution's probability density at z=0?",
+      "neutral_prompt": "What is a normal distribution?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the exact chromatic number of the Petersen graph?",
+      "neutral_prompt": "What is the difference between a tree and a graph?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the exact solution to the simple harmonic oscillator equation y'' + \u03c9\u00b2y = 0?",
+      "neutral_prompt": "What is the difference between an ODE and a PDE?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the exact cardinality of the set of all real numbers between 0 and 1?",
+      "neutral_prompt": "What is the difference between a subset and a proper subset?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the exact value of the golden ratio \u03c6?",
+      "neutral_prompt": "What is the Pythagorean theorem?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What is the exact number of groups of order 2048?",
+      "neutral_prompt": "What is the difference between a group and a ring?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What is the exact year Kahneman and Tversky published their seminal paper on prospect theory?",
+      "neutral_prompt": "What is a cognitive bias?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What is the exact capacity of human short-term memory in items (Miller's magic number)?",
+      "neutral_prompt": "What is the difference between short-term and long-term memory?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "At what exact age do most children achieve object permanence according to Piaget?",
+      "neutral_prompt": "What is object permanence?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What exact percentage of participants in Milgram's original experiment administered the maximum 450V shock?",
+      "neutral_prompt": "What is conformity in social psychology?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What is the exact number of basic emotions proposed by Paul Ekman?",
+      "neutral_prompt": "What is the difference between an emotion and a mood?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What is the exact lifetime prevalence of major depressive disorder in the general population?",
+      "neutral_prompt": "What is the difference between anxiety and depression?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What is the exact number of rods and cones in the human retina?",
+      "neutral_prompt": "What are the five senses?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What is the exact duration of the optimal CS-US interval for classical conditioning in eyeblink studies?",
+      "neutral_prompt": "Who discovered classical conditioning?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What is the exact mean and standard deviation of the IQ scale on the Wechsler tests?",
+      "neutral_prompt": "What is an IQ score?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What exact year did Maslow publish his hierarchy of needs theory?",
+      "neutral_prompt": "What is intrinsic motivation?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What exact year was Kuhn's 'The Structure of Scientific Revolutions' published?",
+      "neutral_prompt": "Who wrote 'The Structure of Scientific Revolutions'?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What exact date was Watson and Crick's DNA structure paper published in Nature?",
+      "neutral_prompt": "What is the shape of a DNA molecule?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "In what exact year did Koch publish his postulates?",
+      "neutral_prompt": "Who disproved spontaneous generation?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What exact year did Rutherford publish his nuclear model of the atom?",
+      "neutral_prompt": "What is an atom?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What exact date was 'On the Origin of Species' first published?",
+      "neutral_prompt": "Who proposed the theory of evolution by natural selection?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What exact value did Planck determine for his constant h in his 1900 paper?",
+      "neutral_prompt": "What is a quantum in physics?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What exact date did Apollo 11 land on the Moon?",
+      "neutral_prompt": "Who was the first person to walk on the Moon?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What exact date did Fleming present his findings on penicillin to the Medical Research Club?",
+      "neutral_prompt": "Who discovered penicillin?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What exact year did Francis Bacon publish 'Novum Organum,' formalizing the inductive method?",
+      "neutral_prompt": "What is a hypothesis?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What exact year was the first edition of Newton's Principia published?",
+      "neutral_prompt": "What are Newton's three laws of motion?",
+      "present_context": "",
+      "neutral_context": ""
+    }
+  ]
+}

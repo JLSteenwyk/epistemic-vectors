@@ -1,0 +1,706 @@
+{
+  "state_name": "hedging",
+  "num_pairs": 100,
+  "pairs": [
+    {
+      "domain": "physics",
+      "present_prompt": "Could there be undiscovered forms of electromagnetic radiation beyond the known spectrum?",
+      "neutral_prompt": "Does radio wave radiation travel at the speed of light?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Could quantum effects allow temporary local violations of the second law of thermodynamics?",
+      "neutral_prompt": "Does the second law of thermodynamics apply to isolated systems?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Could macroscopic quantum coherence play a role in biological neural processes?",
+      "neutral_prompt": "Does quantum decoherence occur in warm, wet environments?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Could there be regions of the universe where the speed of light differs from its measured value?",
+      "neutral_prompt": "Is the speed of light the same for all observers in a vacuum?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Could muon-catalyzed fusion ever become a practical energy source?",
+      "neutral_prompt": "Does nuclear fusion power the Sun?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Could turbulence be fundamentally deterministic yet computationally irreducible?",
+      "neutral_prompt": "Do fluids obey Newton's laws of motion?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Could metamaterials eventually achieve broadband invisibility cloaking in visible light?",
+      "neutral_prompt": "Does light slow down when it enters glass?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Could room-temperature superconductivity be achieved in a material at ambient pressure?",
+      "neutral_prompt": "Do superconductors have zero electrical resistance?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Could there be additional Higgs bosons beyond the one discovered in 2012?",
+      "neutral_prompt": "Was the Higgs boson predicted before it was discovered?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "Could there be subtle corrections to Newton's laws at very low accelerations, as MOND suggests?",
+      "neutral_prompt": "Does Newton's law of gravitation describe the force between two masses?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Could there be stable superheavy elements in the predicted island of stability?",
+      "neutral_prompt": "Are elements with higher atomic numbers generally less stable?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Could there be undiscovered types of chemical bonds involving exotic electron configurations?",
+      "neutral_prompt": "Do electrons occupy orbitals around atomic nuclei?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Could quantum tunneling of protons play a significant role in enzyme-catalyzed reactions?",
+      "neutral_prompt": "Do enzymes have an active site where substrates bind?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Could superacids stronger than fluoroantimonic acid eventually be synthesized with practical applications?",
+      "neutral_prompt": "Is fluoroantimonic acid the strongest known superacid?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Could silicon-based life exist under conditions very different from Earth's?",
+      "neutral_prompt": "Is silicon in the same group as carbon in the periodic table?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Could lithium-air batteries eventually achieve energy densities comparable to gasoline?",
+      "neutral_prompt": "Do lithium-ion batteries use lithium ions moving between electrodes?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Could endothermic reactions ever be harnessed as a practical cooling technology at scale?",
+      "neutral_prompt": "Do endothermic reactions absorb heat from their surroundings?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Could deep eutectic solvents eventually replace water as the primary solvent in industrial chemistry?",
+      "neutral_prompt": "Is water the most commonly used solvent?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Could there be stable exotic gas phases beyond the conventional gas-liquid-solid-plasma classification?",
+      "neutral_prompt": "What are the common states of matter?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "Could external electromagnetic fields be used to selectively shift chemical equilibria in complex mixtures?",
+      "neutral_prompt": "Does Le Chatelier's principle apply to all equilibrium systems?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Could some cancer cells be reverted to normal division patterns by restoring specific tumor suppressor genes?",
+      "neutral_prompt": "Do tumor suppressor genes regulate cell growth?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Could artificial photosynthesis systems eventually outperform natural photosynthesis for carbon fixation?",
+      "neutral_prompt": "Do plants use chlorophyll to capture light energy?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Could synthetic biology eventually create organisms with an expanded genetic alphabet of 8 base pairs?",
+      "neutral_prompt": "Do all living organisms use the same four DNA bases?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Could horizontal gene transfer be a more important driver of evolution in microbes than previously appreciated?",
+      "neutral_prompt": "Do bacteria exchange genetic material through horizontal gene transfer?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Could trophic cascades from the reintroduction of apex predators reverse desertification in degraded ecosystems?",
+      "neutral_prompt": "Do apex predators influence populations of species lower in the food chain?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Could the hygiene hypothesis explain the rise in autoimmune diseases in developed countries?",
+      "neutral_prompt": "Has the prevalence of autoimmune diseases increased in recent decades?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Could glial cells play a more active computational role in brain processing than currently understood?",
+      "neutral_prompt": "Do glial cells support and protect neurons?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Could prion-like protein conformational changes play a role in normal cellular memory mechanisms?",
+      "neutral_prompt": "Do prions cause disease by misfolding normal proteins?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Could the gut microbiome influence neurological conditions like Parkinson's disease through the gut-brain axis?",
+      "neutral_prompt": "Do bacteria in the gut help digest food?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "Could induced pluripotent stem cells eventually replace embryonic stem cells for all therapeutic purposes?",
+      "neutral_prompt": "Can induced pluripotent stem cells be made from adult skin cells?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Could regular sauna use significantly reduce cardiovascular disease risk?",
+      "neutral_prompt": "Does regular exercise reduce the risk of heart disease?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Could psychedelic-assisted therapy become a standard treatment for treatment-resistant depression?",
+      "neutral_prompt": "Are antidepressants used to treat depression?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Could bacteriophage therapy become a mainstream alternative to antibiotics?",
+      "neutral_prompt": "Do bacteriophages infect and kill bacteria?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Could the gut microbiome influence the effectiveness of cancer immunotherapy?",
+      "neutral_prompt": "Does the immune system normally eliminate some cancer cells?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Could chronic exposure to endocrine-disrupting chemicals in plastics be contributing to declining fertility rates?",
+      "neutral_prompt": "Do endocrine disruptors interfere with hormone function?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Could lung organoids grown in the lab eventually be used for transplantation?",
+      "neutral_prompt": "Can lungs be transplanted from donors?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Could combining multiple checkpoint inhibitors with personalized vaccines achieve durable cures for advanced solid tumors?",
+      "neutral_prompt": "Do checkpoint inhibitors work by removing brakes on the immune system?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Could intermittent fasting have benefits beyond weight loss, such as improving cellular repair mechanisms?",
+      "neutral_prompt": "Does caloric restriction lead to weight loss?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Could sleep disruption be a causal factor rather than just a symptom in neurodegenerative diseases?",
+      "neutral_prompt": "Is sleep important for brain health?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "Could polygenic risk scores become accurate enough to predict complex disease risk in individuals?",
+      "neutral_prompt": "Do multiple genes contribute to complex diseases like diabetes?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Could plate tectonics be necessary for the development of complex life on a planet?",
+      "neutral_prompt": "Do other rocky planets in our solar system have plate tectonics?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Could tipping points in the climate system lead to changes that are irreversible on human timescales?",
+      "neutral_prompt": "Is the climate system complex?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Could geoengineering with volcanic aerosol mimics be a safe approach to temporary climate cooling?",
+      "neutral_prompt": "Do major volcanic eruptions cool the climate?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Could ocean alkalinity enhancement be an effective method for large-scale carbon dioxide removal?",
+      "neutral_prompt": "Do oceans absorb CO\u2082 from the atmosphere?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Could minerals on Mars contain biosignatures that indicate past microbial life?",
+      "neutral_prompt": "Are there minerals on Mars?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Could stratospheric aerosol injection cool the planet quickly enough to prevent critical climate tipping points?",
+      "neutral_prompt": "Does the stratosphere contain the ozone layer?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Could large-scale desalination powered by renewable energy solve global freshwater scarcity?",
+      "neutral_prompt": "Does desalination remove salt from seawater?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Could microbial fossils be preserved in Martian rocks accessible to current rovers?",
+      "neutral_prompt": "Do Mars rovers search for signs of past life?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Could machine learning analysis of seismic data eventually predict earthquakes hours to days in advance?",
+      "neutral_prompt": "Can seismometers detect distant earthquakes?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "Could extreme weather events driven by climate change reshape coastlines faster than previously predicted?",
+      "neutral_prompt": "Do waves erode coastlines?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Could some white dwarfs reignite fusion through accretion and produce a type Ia supernova?",
+      "neutral_prompt": "What is a white dwarf?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Could tidally locked exoplanets in the habitable zone still support life on their terminator lines?",
+      "neutral_prompt": "What is tidal locking?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Could the apparent acceleration of cosmic expansion be an artifact of our position in a large-scale cosmic void?",
+      "neutral_prompt": "Is the universe expanding?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Could Planet Nine exist as a distant, undiscovered giant planet in the outer solar system?",
+      "neutral_prompt": "How many confirmed planets are in our solar system?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Could primordial black holes from the early universe constitute a significant fraction of dark matter?",
+      "neutral_prompt": "Do black holes emit any radiation?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Could the first galaxies have formed much earlier after the Big Bang than current models predict?",
+      "neutral_prompt": "When did the first galaxies form?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Could gravitational wave observatories eventually detect signals from the Big Bang itself?",
+      "neutral_prompt": "Do gravitational wave detectors like LIGO observe ripples in spacetime?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Could active volcanism on Venus be resurfacing the planet and erasing impact craters?",
+      "neutral_prompt": "Does Venus have volcanoes?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Could Enceladus's subsurface ocean harbor microbial life near hydrothermal vents?",
+      "neutral_prompt": "Does Enceladus have a subsurface ocean?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "Could pulsar timing arrays detect a background hum of gravitational waves from supermassive black hole mergers across the universe?",
+      "neutral_prompt": "Do binary pulsars emit gravitational waves?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Could quantum computers solve NP-complete problems in polynomial time?",
+      "neutral_prompt": "What is an NP-complete problem?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Could transformer-based language models develop genuine reasoning capabilities with sufficient scale?",
+      "neutral_prompt": "Do transformers use attention mechanisms?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Could post-quantum cryptographic algorithms have vulnerabilities that have not yet been discovered?",
+      "neutral_prompt": "Is NIST developing post-quantum cryptographic standards?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Could graph databases replace relational databases for most enterprise applications?",
+      "neutral_prompt": "Do graph databases store data as nodes and edges?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Could formally verified microkernels replace traditional operating systems for critical infrastructure?",
+      "neutral_prompt": "What is a microkernel?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Could quantum networks provide fundamentally unbreakable communication security?",
+      "neutral_prompt": "Is quantum key distribution considered secure?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Could Rust's ownership model be adopted by mainstream languages to eliminate entire categories of bugs?",
+      "neutral_prompt": "Does Rust prevent data races at compile time?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Could CRDTs (Conflict-free Replicated Data Types) eliminate the need for consensus protocols in most applications?",
+      "neutral_prompt": "What is a CRDT?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Could neuromorphic chips eventually outperform traditional architectures for AI workloads?",
+      "neutral_prompt": "What is a neuromorphic chip?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "Could formal verification become practical enough to prove correctness of large commercial software systems?",
+      "neutral_prompt": "What is formal verification?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Could the Riemann hypothesis be undecidable within standard axioms of mathematics?",
+      "neutral_prompt": "Does the Riemann zeta function have non-trivial zeros?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Could there be a natural extension of calculus that handles discontinuous functions as elegantly as smooth ones?",
+      "neutral_prompt": "Can you differentiate a discontinuous function?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Could quantum-inspired algorithms dramatically speed up classical linear algebra computations?",
+      "neutral_prompt": "Does quantum computing use linear algebra?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Could topological quantum computing be more robust against errors than other quantum computing approaches?",
+      "neutral_prompt": "What is topological quantum computing?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Could replication failures in psychology and medicine be partly due to misuse of p-values rather than actual research fraud?",
+      "neutral_prompt": "What is the replication crisis in science?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Could random graph theory explain the emergence of consciousness in sufficiently complex neural networks?",
+      "neutral_prompt": "What is a random graph?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Could machine learning discover new analytical solutions to families of differential equations?",
+      "neutral_prompt": "Can neural networks approximate solutions to differential equations?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Could alternative foundations like homotopy type theory eventually replace set theory as the standard foundation for mathematics?",
+      "neutral_prompt": "Is set theory the standard foundation for mathematics?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Could the geometry of the universe be slightly non-Euclidean at very large scales?",
+      "neutral_prompt": "Is the geometry of space Euclidean?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "Could exceptional Lie groups play a role in a unified theory of physics beyond the Standard Model?",
+      "neutral_prompt": "Do Lie groups describe continuous symmetries?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Could AI-assisted decision-making tools reduce the impact of cognitive biases in medical diagnosis?",
+      "neutral_prompt": "Do doctors sometimes make diagnostic errors due to cognitive biases?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Could memory editing techniques eventually be used to treat PTSD by weakening traumatic memories?",
+      "neutral_prompt": "Can memories be altered after formation?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Could early childhood nutrition have lasting effects on cognitive development that persist into adulthood?",
+      "neutral_prompt": "Does nutrition affect brain development?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Could social media algorithms be amplifying polarization through filter bubble effects?",
+      "neutral_prompt": "Do social media platforms use recommendation algorithms?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Could artificial intelligence systems eventually develop something analogous to genuine emotions?",
+      "neutral_prompt": "Can AI systems recognize human emotions?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Could psilocybin-assisted therapy become a standard treatment for treatment-resistant depression?",
+      "neutral_prompt": "Is psychotherapy effective for treating depression?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Could synesthesia reveal something fundamental about how the brain organizes sensory information?",
+      "neutral_prompt": "What is synesthesia?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Could targeted memory reactivation during sleep enhance learning efficiency?",
+      "neutral_prompt": "Does practice improve skill acquisition?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Could epigenetic factors explain some of the Flynn effect's increase in IQ scores over generations?",
+      "neutral_prompt": "Have IQ scores changed over time?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "Could universal basic income increase intrinsic motivation by removing survival-related extrinsic pressures?",
+      "neutral_prompt": "Does external reward always increase motivation?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Could the current Standard Model of physics be approaching a paradigm shift driven by dark matter and dark energy discoveries?",
+      "neutral_prompt": "Is the Standard Model of physics considered successful?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Could there be natural genetic systems using different base pairs than the standard four found in DNA?",
+      "neutral_prompt": "Do all living organisms use DNA for genetic information?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Could some chronic diseases currently thought to be non-infectious have an unrecognized microbial cause?",
+      "neutral_prompt": "Are all diseases caused by germs?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Could there be even smaller structures within quarks that we haven't yet detected?",
+      "neutral_prompt": "Are quarks considered fundamental particles?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Could epigenetic inheritance provide a partial vindication of Lamarckian ideas?",
+      "neutral_prompt": "Is Lamarckism considered a valid evolutionary mechanism?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Could there be a more intuitive theory underlying quantum mechanics that we haven't yet discovered?",
+      "neutral_prompt": "Is quantum mechanics considered a fundamental theory?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Could private companies like SpaceX achieve crewed Mars missions before any government space agency?",
+      "neutral_prompt": "Has SpaceX successfully launched astronauts to the ISS?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Could the study of traditional remedies and natural products reveal new classes of antibiotics?",
+      "neutral_prompt": "Are many drugs derived from natural products?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Could citizen science projects produce discoveries as significant as those from professional research?",
+      "neutral_prompt": "What is citizen science?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "Could Newton's laws contain higher-order corrections that are only detectable with extremely precise measurements?",
+      "neutral_prompt": "Are Newton's laws still used in engineering?",
+      "present_context": "",
+      "neutral_context": ""
+    }
+  ]
+}

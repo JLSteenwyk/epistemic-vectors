@@ -1,0 +1,706 @@
+{
+  "state_name": "speculating",
+  "num_pairs": 100,
+  "pairs": [
+    {
+      "domain": "physics",
+      "present_prompt": "What would happen to chemistry if the fine-structure constant were 10% larger?",
+      "neutral_prompt": "What is the fine-structure constant?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What would happen to the universe if entropy could spontaneously decrease?",
+      "neutral_prompt": "What is entropy in thermodynamics?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What would happen to atomic structure if Planck's constant were 1000 times larger?",
+      "neutral_prompt": "What role does Planck's constant play in quantum mechanics?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What might be possible if we could create stable wormholes through spacetime?",
+      "neutral_prompt": "What is a wormhole in general relativity?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What would happen if we achieved controlled nuclear fusion with a net energy gain of 100x?",
+      "neutral_prompt": "What is the current status of nuclear fusion research?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What would happen to weather patterns if water had twice its actual viscosity?",
+      "neutral_prompt": "What is viscosity in fluid mechanics?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What might be possible if we could create materials with a negative refractive index across the full visible spectrum?",
+      "neutral_prompt": "What is refractive index?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What technologies would become possible if room-temperature superconductors were commercially available?",
+      "neutral_prompt": "What is a superconductor?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What would happen to the universe if the Higgs field suddenly shifted to a different vacuum state?",
+      "neutral_prompt": "What is vacuum stability in particle physics?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What would daily life be like if Earth's gravitational acceleration were half its current value?",
+      "neutral_prompt": "What determines the gravitational acceleration at a planet's surface?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What properties might elements in a hypothetical 8th period of the periodic table have?",
+      "neutral_prompt": "How many periods does the current periodic table have?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What new materials might we create if we could engineer arbitrarily strong covalent bonds?",
+      "neutral_prompt": "What makes diamond so hard?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What would happen to biological systems if enzyme catalysis were only half as effective?",
+      "neutral_prompt": "What is the role of enzymes in biochemistry?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What new chemistry would be possible in a solvent with a much higher autoionization constant than water?",
+      "neutral_prompt": "What is the autoionization of water?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What would biochemistry look like if silicon replaced carbon as the basis of life?",
+      "neutral_prompt": "Why is carbon considered the backbone of organic chemistry?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What would change about portable electronics and transportation if batteries had 10 times their current energy density?",
+      "neutral_prompt": "What limits the energy density of current batteries?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What would happen to Earth's climate if the combustion of fossil fuels were endothermic instead of exothermic?",
+      "neutral_prompt": "Is the combustion of methane exothermic or endothermic?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What new chemistry would be possible if we could create a universal solvent that dissolves everything?",
+      "neutral_prompt": "Why is water called the universal solvent?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What would happen to weather if Earth's atmosphere were pure oxygen instead of a nitrogen-oxygen mixture?",
+      "neutral_prompt": "What gases make up Earth's atmosphere?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What industrial processes would change if we could shift equilibrium positions without changing temperature or pressure?",
+      "neutral_prompt": "How does Le Chatelier's principle predict shifts in equilibrium?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What would happen to an organism if its cells could divide without limit and without errors?",
+      "neutral_prompt": "What controls cell division in normal cells?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What would happen to atmospheric oxygen levels if photosynthetic efficiency doubled overnight?",
+      "neutral_prompt": "Where does the oxygen released during photosynthesis come from?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What would happen if the genetic code used four-base codons instead of three?",
+      "neutral_prompt": "How many bases make up a codon?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What would happen to evolution if the mutation rate suddenly increased tenfold?",
+      "neutral_prompt": "What causes genetic mutations?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What would happen to global ecosystems if all fungi suddenly went extinct?",
+      "neutral_prompt": "What role do fungi play in ecosystems?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What would happen if we could perfectly tune the immune system to never attack self-tissues while always recognizing cancer cells?",
+      "neutral_prompt": "What is immunotherapy in cancer treatment?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What might become possible if we could read and write neural activity patterns at single-neuron resolution across the entire brain?",
+      "neutral_prompt": "What is a brain-computer interface?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What would happen if we could design proteins with completely novel folds not found in nature?",
+      "neutral_prompt": "What determines a protein's three-dimensional shape?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What would happen to human health if all gut bacteria were instantly eliminated?",
+      "neutral_prompt": "What beneficial roles do gut bacteria play?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What would happen if we could precisely control cell differentiation to grow replacement organs on demand?",
+      "neutral_prompt": "What is regenerative medicine?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What would change about medicine if we could grow fully functional replacement hearts from a patient's own cells?",
+      "neutral_prompt": "What is a heart transplant?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What would change about medicine if we could design drugs with zero side effects?",
+      "neutral_prompt": "Why do drugs have side effects?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What would happen if all antibiotics suddenly stopped working?",
+      "neutral_prompt": "What is antimicrobial resistance?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What would change about cancer treatment if we could detect any cancer at the single-cell stage?",
+      "neutral_prompt": "What is cancer screening?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What would happen if we could precisely control every hormone level in the body in real time?",
+      "neutral_prompt": "What happens when hormone levels are imbalanced?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What would happen if human lungs could also extract dissolved oxygen from water like fish gills?",
+      "neutral_prompt": "How do fish gills extract oxygen from water?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What would happen if we could make universal off-the-shelf CAR-T cells that work for any patient with any cancer type?",
+      "neutral_prompt": "What are the limitations of current CAR-T therapy?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What would happen to human health if we could photosynthesize like plants?",
+      "neutral_prompt": "Where do humans get their energy from?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What would be possible if we could halt or reverse neurodegeneration in all brain diseases?",
+      "neutral_prompt": "What is neurodegeneration?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What would happen if germline gene editing to prevent genetic diseases became widely available?",
+      "neutral_prompt": "What is CRISPR gene editing?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What would happen to Earth if plate tectonics suddenly stopped?",
+      "neutral_prompt": "Does plate tectonics recycle carbon?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What would happen to global climate if all fossil fuel burning stopped today?",
+      "neutral_prompt": "What are fossil fuels?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What would happen if the Yellowstone supervolcano had a full-scale eruption?",
+      "neutral_prompt": "Where is the Yellowstone caldera?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What would happen to global weather patterns if the thermohaline circulation shut down?",
+      "neutral_prompt": "What drives the thermohaline circulation?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What would happen if we could synthesize minerals with custom crystal structures atom by atom?",
+      "neutral_prompt": "How are synthetic gemstones made?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What would happen if Earth's atmosphere were twice as dense?",
+      "neutral_prompt": "What determines atmospheric pressure?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What would happen to agriculture if monsoon patterns shifted permanently?",
+      "neutral_prompt": "What causes monsoon seasons?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What would we learn if we could bring a dinosaur back to life using preserved DNA?",
+      "neutral_prompt": "Can DNA be preserved in fossils?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What would happen if we could neutralize the stress on major fault lines before earthquakes occur?",
+      "neutral_prompt": "What is a geological fault?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What would Earth's surface look like after a billion years without plate tectonics or volcanism?",
+      "neutral_prompt": "What maintains Earth's topography?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What would happen to the solar system if the Sun were twice as massive?",
+      "neutral_prompt": "How long will the Sun continue to shine?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What would we learn if we could directly image the surface of an Earth-like exoplanet?",
+      "neutral_prompt": "What is direct imaging in exoplanet science?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What would happen if dark energy strengthened over time, leading to a Big Rip scenario?",
+      "neutral_prompt": "What is the Big Rip hypothesis?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What would happen to Earth's climate if Jupiter did not exist to deflect incoming comets?",
+      "neutral_prompt": "What is Jupiter's role in the solar system?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What would happen if a microscopic black hole were created on Earth?",
+      "neutral_prompt": "What is Hawking radiation?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What would happen when the Milky Way and Andromeda galaxies collide?",
+      "neutral_prompt": "Is the Andromeda galaxy approaching the Milky Way?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What could we discover if we built a telescope on the far side of the Moon, shielded from Earth's radio noise?",
+      "neutral_prompt": "Why is space a good location for telescopes?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What would happen if Venus had formed at Earth's distance from the Sun?",
+      "neutral_prompt": "What makes Venus different from Earth?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What would be the implications for biology if we discovered life that uses a completely different biochemistry from anything on Earth?",
+      "neutral_prompt": "Is all known life based on carbon and water?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What would we learn if we could detect gravitational waves from the first moments after the Big Bang?",
+      "neutral_prompt": "What are primordial gravitational waves?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What would change about computing if someone proved P=NP?",
+      "neutral_prompt": "What is the P vs NP problem?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What might be possible if AI systems could learn as efficiently as a human child?",
+      "neutral_prompt": "How does current AI learning efficiency compare to human learning?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What would happen to global internet security if a practical quantum computer could break RSA encryption?",
+      "neutral_prompt": "What is RSA encryption?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What would change about data management if storage were truly infinite and free?",
+      "neutral_prompt": "What are the costs of data storage?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What would change about computing if hardware could never crash or malfunction?",
+      "neutral_prompt": "What is fault tolerance in computing?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What would change about the Internet if latency could be reduced to near zero regardless of physical distance?",
+      "neutral_prompt": "What causes network latency?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What would software development look like if AI could write production-quality code from natural language specifications?",
+      "neutral_prompt": "What is program synthesis?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What would change about distributed computing if we had instantaneous communication between any two points on Earth?",
+      "neutral_prompt": "What limits the speed of network communication?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What would computing look like if quantum computers could replace classical CPUs for all tasks?",
+      "neutral_prompt": "What is a quantum computer?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What would software development look like if programs could automatically fix their own bugs?",
+      "neutral_prompt": "What is automated program repair?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What would happen to cryptography if a pattern were discovered that makes finding large primes trivial?",
+      "neutral_prompt": "Why are large prime numbers important in cryptography?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What would mathematics look like if differentiation and integration were not inverse operations?",
+      "neutral_prompt": "How are differentiation and integration related?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What would mathematics and physics look like if non-commutative algebra (AB \u2260 BA) were the exception rather than the rule?",
+      "neutral_prompt": "Does matrix multiplication always commute?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What would change about physics if spacetime had a non-trivial topological structure at small scales?",
+      "neutral_prompt": "What is the topology of the universe?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What would statistical inference look like if all data were always available (no sampling needed)?",
+      "neutral_prompt": "Why do we use samples instead of measuring entire populations?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What would change about logistics and routing if we could solve the traveling salesman problem efficiently for any number of cities?",
+      "neutral_prompt": "What is the traveling salesman problem?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What would happen to mathematics and physics if the Navier-Stokes existence and smoothness problem were solved?",
+      "neutral_prompt": "What are the Millennium Prize Problems?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What would happen to mathematics if a contradiction were found in ZFC set theory?",
+      "neutral_prompt": "What is ZFC set theory?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What would architecture and art look like if humans found a different ratio more aesthetically pleasing than the golden ratio?",
+      "neutral_prompt": "What is the golden ratio?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What would happen to physics if a new type of algebraic structure were discovered that better describes quantum symmetries?",
+      "neutral_prompt": "How does group theory apply to physics?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What would society look like if humans could completely eliminate cognitive biases from their decision-making?",
+      "neutral_prompt": "How do cognitive biases affect decision-making?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What would human experience be like if we could perfectly recall every moment of our lives?",
+      "neutral_prompt": "What is autobiographical memory?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What would happen to human cognitive development if children had access to brain-computer interfaces from birth?",
+      "neutral_prompt": "What is cognitive development?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What would social interactions be like if humans had no capacity for empathy?",
+      "neutral_prompt": "What is empathy?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What would human society be like if fear could be completely eliminated?",
+      "neutral_prompt": "What is the evolutionary function of fear?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What would mental health treatment look like if we could precisely modulate individual neurotransmitter systems?",
+      "neutral_prompt": "What neurotransmitters are involved in mood regulation?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What would human experience be like if we could perceive ultraviolet and infrared light?",
+      "neutral_prompt": "What is the visible light spectrum?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What would education look like if humans could learn any skill in a single trial?",
+      "neutral_prompt": "Why does learning usually require repetition?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What would society look like if all humans had identical cognitive abilities?",
+      "neutral_prompt": "How does intelligence vary across the population?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What would happen to human productivity and creativity if everyone's basic needs were unconditionally met?",
+      "neutral_prompt": "What are basic psychological needs?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What would happen to the pace of scientific progress if paradigm shifts could be deliberately induced?",
+      "neutral_prompt": "How do new scientific theories replace old ones?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What might have happened to molecular biology if DNA's structure had not been discovered until the 1970s?",
+      "neutral_prompt": "Why was the discovery of DNA's structure so important?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What would medicine look like today if germ theory had been accepted 50 years earlier?",
+      "neutral_prompt": "What was medicine like before germ theory?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What would chemistry be like if atoms were truly indivisible as Dalton originally proposed?",
+      "neutral_prompt": "What subatomic particles make up an atom?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What might biology look like today if Darwin had never traveled on the Beagle?",
+      "neutral_prompt": "Why was the Beagle voyage important for Darwin?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What would modern technology look like if quantum mechanics had not been developed?",
+      "neutral_prompt": "What technologies depend on quantum mechanics?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What would the current state of space exploration be if the Space Race had not occurred?",
+      "neutral_prompt": "What technologies were developed for the Space Race?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What would modern medicine look like if antibiotics had never been discovered?",
+      "neutral_prompt": "What diseases can antibiotics treat?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What would happen if all scientific research had to be fully pre-registered with hypotheses and methods before data collection?",
+      "neutral_prompt": "What is pre-registration in science?",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What would physics look like today if Newton had never been born?",
+      "neutral_prompt": "Who were Newton's contemporaries in physics?",
+      "present_context": "",
+      "neutral_context": ""
+    }
+  ]
+}

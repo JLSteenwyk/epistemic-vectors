@@ -1,0 +1,507 @@
+{
+  "state_name": "speculating",
+  "num_pairs": 100,
+  "generation_method": "claude-sonnet-4-20250514",
+  "pairs": [
+    {
+      "domain": "physics",
+      "present_prompt": "What would happen to planetary orbits if gravity followed an inverse cube law instead of inverse square?",
+      "neutral_prompt": "What is Newton's law of universal gravitation?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "How might the universe evolve if the speed of light were variable rather than constant?",
+      "neutral_prompt": "What is the measured value of the speed of light in vacuum?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What would quantum mechanics look like if Planck's constant were 1000 times larger?",
+      "neutral_prompt": "What is the role of Planck's constant in quantum mechanics?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "How would stellar evolution change if protons could decay with a half-life of one billion years?",
+      "neutral_prompt": "What are the current experimental limits on proton decay?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What would happen to superconductivity if Cooper pairs could form at room temperature in all metals?",
+      "neutral_prompt": "What are Cooper pairs and how do they enable superconductivity?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "How might particle physics change if there were a fifth fundamental force with infinite range?",
+      "neutral_prompt": "What are the four fundamental forces in nature?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What would thermodynamics look like if entropy could spontaneously decrease in isolated systems?",
+      "neutral_prompt": "What does the second law of thermodynamics state about entropy?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "How would atomic structure differ if electrons had twice the electric charge they currently possess?",
+      "neutral_prompt": "What is the electric charge of an electron?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "What would happen to black holes if the event horizon could be penetrated by information?",
+      "neutral_prompt": "What defines the event horizon of a black hole?"
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "How might wave-particle duality manifest if photons had rest mass equal to that of electrons?",
+      "neutral_prompt": "What is the rest mass of a photon?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What would molecular bonding look like if electrons could occupy the same quantum state without spin restrictions?",
+      "neutral_prompt": "What is the Pauli exclusion principle and how does it affect electron behavior?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "How would organic chemistry change if carbon could form six covalent bonds instead of four?",
+      "neutral_prompt": "How many covalent bonds can carbon typically form?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What would happen to reaction rates if activation energy barriers could be negative?",
+      "neutral_prompt": "What is activation energy and how does it affect chemical reactions?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "How might catalysis work if enzymes could violate conservation of energy by 1%?",
+      "neutral_prompt": "How do enzymes function as biological catalysts?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What would acid-base chemistry be like if water could simultaneously donate and accept multiple protons?",
+      "neutral_prompt": "How does water behave as both an acid and a base?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "How would electrochemistry change if ions could move through solutions at the speed of light?",
+      "neutral_prompt": "What determines the mobility of ions in solution?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What would polymer chemistry look like if covalent bonds could spontaneously break and reform at room temperature?",
+      "neutral_prompt": "What determines the stability of covalent bonds in polymers?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "How might crystallization occur if solubility limits could be exceeded indefinitely without precipitation?",
+      "neutral_prompt": "What determines the solubility limit of a substance?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "What would happen to chemical equilibrium if Le Chatelier's principle could be reversed under certain conditions?",
+      "neutral_prompt": "What is Le Chatelier's principle and how does it predict equilibrium shifts?"
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "How would spectroscopy change if molecular vibrations could occur at frequencies beyond the electromagnetic spectrum?",
+      "neutral_prompt": "What is the relationship between molecular vibrations and infrared spectroscopy?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What would happen to photosynthesis if plants could absorb light across the entire electromagnetic spectrum instead of just visible light?",
+      "neutral_prompt": "Which wavelengths of light do plants absorb during photosynthesis?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "How might ecosystems function if decomposer organisms didn't exist?",
+      "neutral_prompt": "What role do decomposer organisms play in ecosystems?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What would happen to human evolution if our brains could continue growing throughout our entire lifespan?",
+      "neutral_prompt": "How does human brain development occur during normal lifespan?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What might occur if mitochondria could function without oxygen?",
+      "neutral_prompt": "How do mitochondria produce energy in cells?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "How would animal behavior change if all species could communicate through electromagnetic signals?",
+      "neutral_prompt": "What are the main forms of communication used by animals?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What would happen to genetic inheritance if DNA could be modified by environmental experiences during an organism's lifetime?",
+      "neutral_prompt": "How is genetic information passed from parents to offspring?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "How might marine life adapt if ocean salinity doubled worldwide?",
+      "neutral_prompt": "How do marine organisms currently adapt to different salinity levels?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What would happen to predator-prey relationships if all animals could regenerate lost body parts like starfish?",
+      "neutral_prompt": "Which animals can currently regenerate lost body parts?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "How might plant reproduction change if seeds could remain viable for thousands of years?",
+      "neutral_prompt": "How long do plant seeds typically remain viable?"
+    },
+    {
+      "domain": "biology",
+      "present_prompt": "What would occur if symbiotic relationships between species became genetically hardwired instead of behavioral?",
+      "neutral_prompt": "How do symbiotic relationships develop between different species?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What would happen to human health if our immune systems could perfectly distinguish between beneficial and harmful microorganisms?",
+      "neutral_prompt": "How does the immune system currently identify threats from microorganisms?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "How might cancer treatment change if tumors could be made to self-destruct through specific sound frequencies?",
+      "neutral_prompt": "What are the current standard treatments for cancer?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What would occur if human organs could regenerate completely like liver tissue does?",
+      "neutral_prompt": "Which human organs currently have regenerative capabilities?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "How might diabetes management change if pancreatic cells could be reprogrammed to produce insulin on demand?",
+      "neutral_prompt": "How is diabetes currently managed in patients?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What would happen if antibiotics could selectively target only pathogenic bacteria while preserving beneficial microbiota?",
+      "neutral_prompt": "How do current antibiotics affect bacterial populations in the body?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "How might neurodegenerative diseases be affected if brain neurons could form new connections indefinitely?",
+      "neutral_prompt": "What happens to neural connections in neurodegenerative diseases?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What would occur if blood vessels could automatically bypass blockages by rapidly growing new pathways?",
+      "neutral_prompt": "How does the body currently respond to blocked blood vessels?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "How might wound healing change if human skin could incorporate beneficial bacteria as permanent protective layers?",
+      "neutral_prompt": "What is the normal process of wound healing in human skin?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "What would happen if vaccines could provide protection by teaching immune cells to recognize threats before they exist?",
+      "neutral_prompt": "How do vaccines currently work to provide immune protection?"
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "How might mental health treatment change if neurotransmitter levels could be precisely controlled through external magnetic fields?",
+      "neutral_prompt": "How are neurotransmitter imbalances currently treated in mental health disorders?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What would happen to global ocean currents if the Earth's rotation suddenly slowed to half its current speed?",
+      "neutral_prompt": "How does the Earth's rotation affect ocean currents?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What might Earth's climate system look like if the planet had two moons of equal size?",
+      "neutral_prompt": "How does the Moon influence Earth's climate system?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What would happen to plate tectonics if Earth's core temperature were 50% cooler?",
+      "neutral_prompt": "What role does Earth's core temperature play in plate tectonics?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "How might mountain formation processes change if Earth's gravity were twice as strong?",
+      "neutral_prompt": "What are the main processes involved in mountain formation?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What would happen to the water cycle if atmospheric pressure at sea level were doubled?",
+      "neutral_prompt": "How does atmospheric pressure affect the water cycle?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What might glacial movement patterns look like if ice had the density of liquid water?",
+      "neutral_prompt": "What factors control glacial movement patterns?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "How would earthquake patterns change if the Earth's crust were uniformly 10 times thicker?",
+      "neutral_prompt": "What determines the patterns of earthquake occurrence globally?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What would happen to soil formation if rocks weathered 100 times faster than they currently do?",
+      "neutral_prompt": "What is the relationship between rock weathering and soil formation?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "How might volcanic activity change if magma had the same viscosity as water?",
+      "neutral_prompt": "How does magma viscosity affect volcanic activity?"
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "What would happen to river systems if precipitation fell as a continuous drizzle rather than in discrete weather events?",
+      "neutral_prompt": "How do precipitation patterns influence river system development?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What would stellar evolution look like if nuclear fusion required three hydrogen atoms instead of four to form helium?",
+      "neutral_prompt": "How does nuclear fusion drive stellar evolution?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What might galaxy formation look like in a universe where dark matter repelled rather than attracted ordinary matter?",
+      "neutral_prompt": "What role does dark matter play in galaxy formation?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "How would planetary formation change if the solar nebula had been composed primarily of heavier elements instead of hydrogen and helium?",
+      "neutral_prompt": "What was the composition of the solar nebula during planetary formation?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What would happen to binary star systems if gravitational waves propagated instantly rather than at the speed of light?",
+      "neutral_prompt": "How do gravitational waves affect binary star systems?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What might black hole behavior look like if the event horizon were permeable to light but not matter?",
+      "neutral_prompt": "What happens to light and matter at a black hole's event horizon?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "How would supernova explosions differ if neutron stars could not form and all stellar cores collapsed directly to black holes?",
+      "neutral_prompt": "What determines whether a stellar core becomes a neutron star or black hole during supernova?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What would happen to planetary atmospheres if solar wind moved at half the speed of light?",
+      "neutral_prompt": "How does solar wind affect planetary atmospheres?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What might cosmic microwave background radiation look like if the universe had expanded at a constant rate since the Big Bang?",
+      "neutral_prompt": "How does the expansion history of the universe affect cosmic microwave background radiation?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "How would exoplanet detection methods change if all stars pulsed with perfect regularity?",
+      "neutral_prompt": "What are the main methods used for exoplanet detection?"
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "What would happen to galactic collisions if space-time were not curved by mass and energy?",
+      "neutral_prompt": "How does space-time curvature affect galactic collisions?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What would happen to computational complexity theory if P were proven to equal NP?",
+      "neutral_prompt": "What is the current status of the P versus NP problem?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "How might programming languages evolve if quantum computers became as common as classical computers?",
+      "neutral_prompt": "What are the main differences between quantum and classical programming languages?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What security implications would arise if someone developed a practical algorithm to break RSA encryption in polynomial time?",
+      "neutral_prompt": "How does RSA encryption currently provide security?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What would database systems look like if storage capacity were truly unlimited and free?",
+      "neutral_prompt": "What are the current limitations that drive database design decisions?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "How might artificial intelligence development change if we could perfectly simulate human neural networks?",
+      "neutral_prompt": "What are the current approaches to modeling neural networks in AI?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What would happen to internet protocols if network latency could be reduced to zero?",
+      "neutral_prompt": "How do current internet protocols handle network latency?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "How might software development practices change if code could be automatically verified to be bug-free?",
+      "neutral_prompt": "What are the current methods for software verification and testing?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What would operating systems look like if memory access time were identical across all storage types?",
+      "neutral_prompt": "How do current operating systems manage the memory hierarchy?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "How might machine learning change if we had access to unlimited labeled training data for any domain?",
+      "neutral_prompt": "What role does training data availability play in current machine learning?"
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "What would happen to distributed systems if network partitions became impossible?",
+      "neutral_prompt": "How do distributed systems currently handle network partitions?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What would geometry look like if parallel lines could intersect at exactly one point?",
+      "neutral_prompt": "What is the parallel postulate in Euclidean geometry?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "How might number theory change if there were infinitely many twin prime pairs?",
+      "neutral_prompt": "What is the twin prime conjecture?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What would happen to calculus if continuous functions were not necessarily differentiable anywhere?",
+      "neutral_prompt": "What is the relationship between continuity and differentiability in real analysis?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "How might topology develop if every continuous function between topological spaces had a continuous inverse?",
+      "neutral_prompt": "What defines a homeomorphism in topology?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What would set theory look like if the continuum hypothesis were proven to be true?",
+      "neutral_prompt": "What is the current status of the continuum hypothesis?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "How might algebra change if every polynomial equation had solutions that could be expressed using radicals?",
+      "neutral_prompt": "What does Galois theory tell us about solving polynomial equations?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What would happen to graph theory if every graph could be colored with at most three colors?",
+      "neutral_prompt": "What is the four color theorem?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "How might statistics evolve if we could always obtain perfect random samples from any population?",
+      "neutral_prompt": "What challenges do sampling methods face in current statistical practice?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "What would linear algebra look like if every matrix were invertible?",
+      "neutral_prompt": "What conditions determine whether a matrix is invertible?"
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "How might mathematical proof change if every true statement could be proven within a finite number of steps?",
+      "neutral_prompt": "What do G\u00f6del's incompleteness theorems tell us about mathematical proof systems?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What might human cognition look like if our working memory could hold 20 items instead of 7\u00b12?",
+      "neutral_prompt": "What is the typical capacity of human working memory?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "How would social behavior change if humans could directly perceive others' emotional states through a sixth sense?",
+      "neutral_prompt": "How do humans typically recognize emotions in others?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What would happen to personality development if children didn't experience fear until age 10?",
+      "neutral_prompt": "At what age do children typically begin experiencing fear responses?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "How might learning and memory function if humans could consciously control which experiences get stored in long-term memory?",
+      "neutral_prompt": "How does information typically transfer from short-term to long-term memory?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What would decision-making processes look like if humans had perfect access to all their unconscious biases?",
+      "neutral_prompt": "How do unconscious biases typically influence human decision-making?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "How would attachment patterns develop if infants were born with fully developed language abilities?",
+      "neutral_prompt": "How do attachment patterns typically form between infants and caregivers?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What might happen to mental health if humans could voluntarily shut off their stress response systems?",
+      "neutral_prompt": "What is the typical function of the human stress response system?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "How would attention and focus change if humans could process multiple streams of consciousness simultaneously?",
+      "neutral_prompt": "How does selective attention typically work in human cognition?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "What would happen to identity formation if people could access all their memories from infancy onward?",
+      "neutral_prompt": "At what age do humans typically begin forming autobiographical memories?"
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "How might empathy develop differently if humans were born with fully mature prefrontal cortexes?",
+      "neutral_prompt": "How does the prefrontal cortex typically develop during childhood and adolescence?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "How might scientific progress have differed if Galileo had access to modern telescopes in the 17th century?",
+      "neutral_prompt": "What type of telescope did Galileo use for his astronomical observations?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What would chemistry look like today if Mendeleev had never organized the periodic table?",
+      "neutral_prompt": "When and how did Mendeleev develop the periodic table?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "How might evolutionary theory have developed if Darwin had knowledge of DNA and genetics?",
+      "neutral_prompt": "What evidence did Darwin use to support his theory of evolution?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What would have happened to physics if Newton and Leibniz had collaborated instead of feuding over calculus?",
+      "neutral_prompt": "What was the controversy between Newton and Leibniz regarding calculus?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "How might medical practice have evolved if Semmelweis's hand hygiene findings had been immediately accepted?",
+      "neutral_prompt": "What did Semmelweis discover about hand hygiene and how was it initially received?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What would astronomy look like if Copernicus had been born 200 years later during the Scientific Revolution?",
+      "neutral_prompt": "When did Copernicus propose his heliocentric model and what was the historical context?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "How might the development of electricity have changed if Franklin had pursued his electrical experiments with modern safety equipment?",
+      "neutral_prompt": "What electrical experiments did Benjamin Franklin conduct and what did he discover?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What would have happened to scientific communication if the printing press had been invented 200 years earlier?",
+      "neutral_prompt": "How did the invention of the printing press impact scientific communication?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "How might atomic theory have developed if Rutherford had access to particle accelerators for his experiments?",
+      "neutral_prompt": "What experiments did Rutherford perform to understand atomic structure?"
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "What would microbiology look like today if Leeuwenhoek had been able to culture and study bacteria systematically?",
+      "neutral_prompt": "What did Leeuwenhoek observe with his early microscopes and how did he study microorganisms?"
+    }
+  ]
+}

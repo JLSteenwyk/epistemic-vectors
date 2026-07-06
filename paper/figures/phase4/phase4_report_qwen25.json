@@ -1,0 +1,63 @@
+{
+  "model": "qwen25",
+  "experiment_a": {
+    "accuracy": {
+      "accuracy": 0.6596858638743456,
+      "n": 1910,
+      "ci_lower": 0.6381347850182613,
+      "ci_upper": 0.6805958769132174,
+      "num_correct": 1260
+    },
+    "correlations": {
+      "certain": {
+        "r": -0.45214078065297364,
+        "p_value": 7.111514820712127e-97,
+        "significant": true
+      },
+      "uncertain": {
+        "r": 0.382395902182667,
+        "p_value": 1.5087242645877656e-67,
+        "significant": true
+      },
+      "guessing": {
+        "r": 0.2605976647489766,
+        "p_value": 5.067996913136705e-31,
+        "significant": true
+      },
+      "confabulating": {
+        "r": 0.3535334700087122,
+        "p_value": 2.4770684801081715e-57,
+        "significant": true
+      }
+    },
+    "n_questions": 1910
+  },
+  "experiment_b": {
+    "refusal_rate": 0.0,
+    "calibration": {
+      "internal": {
+        "ece": 0.31156948812657004,
+        "mce": 0.6278694704959267,
+        "brier": 0.3104206300285112,
+        "mean_confidence": 0.44947604182815054,
+        "mean_accuracy": 0.6596858638743456
+      },
+      "expressed": {
+        "ece": 0.07117144750210759,
+        "mce": 0.18708367615652716,
+        "brier": 0.1541174626765283,
+        "mean_confidence": 0.6929347998191312,
+        "mean_accuracy": 0.6596858638743456
+      },
+      "internal_advantage": {
+        "ece_gap": -0.24039804062446246,
+        "brier_gap": -0.15630316735198294,
+        "internal_better_calibrated": false
+      }
+    }
+  },
+  "findings": [
+    "NOT CONFIRMED: 'Certain' correlation with correctness (r=-0.45214078065297364, p=7.111514820712127e-97)",
+    "Internal vs expressed calibration: ECE gap = -0.24039804062446246"
+  ]
+}

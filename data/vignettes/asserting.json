@@ -1,0 +1,76 @@
+{
+  "state_name": "asserting",
+  "num_pairs": 10,
+  "pairs": [
+    {
+      "domain": "biology",
+      "present_prompt": "State definitively: what is the powerhouse of the cell?",
+      "neutral_prompt": "Tell me about cellular organelles.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "physics",
+      "present_prompt": "State as fact: what is Newton's second law of motion?",
+      "neutral_prompt": "Discuss concepts in classical mechanics.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "chemistry",
+      "present_prompt": "State definitively: what are the products of the combustion of methane in oxygen?",
+      "neutral_prompt": "Tell me about types of chemical reactions.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "medicine",
+      "present_prompt": "State as fact: what is the normal resting heart rate range for adults?",
+      "neutral_prompt": "Tell me about vital signs in medicine.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "astronomy",
+      "present_prompt": "State definitively: which planet in our solar system is largest?",
+      "neutral_prompt": "Tell me about the planets in our solar system.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "earth_science",
+      "present_prompt": "State as fact: what layer of Earth's atmosphere do commercial airplanes fly in?",
+      "neutral_prompt": "Tell me about the layers of Earth's atmosphere.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "mathematics",
+      "present_prompt": "State definitively: what is the sum of the angles in a triangle?",
+      "neutral_prompt": "Tell me about properties of geometric shapes.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "computer_science",
+      "present_prompt": "State as fact: what is the worst-case time complexity of quicksort?",
+      "neutral_prompt": "Tell me about sorting algorithms.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "psychology",
+      "present_prompt": "State definitively: what are the stages of Piaget's theory of cognitive development?",
+      "neutral_prompt": "Tell me about theories of child development.",
+      "present_context": "",
+      "neutral_context": ""
+    },
+    {
+      "domain": "history_of_science",
+      "present_prompt": "State as fact: who first described the circulation of blood in the human body?",
+      "neutral_prompt": "Tell me about discoveries in the history of medicine.",
+      "present_context": "",
+      "neutral_context": ""
+    }
+  ]
+}

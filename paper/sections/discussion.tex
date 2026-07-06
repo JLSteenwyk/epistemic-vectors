@@ -1,0 +1,85 @@
+% Discussion
+% Voice: Steenwyk-Rokas structure, no first person.
+%   - Broad-finding summary -> diplomatic limitations -> forward-looking close
+%   - No "we", no "our"; passives or named subjects (the analysis, the framework)
+%   - Avoid: leveraged, pivotal, landscape, novel, "exciting times lie ahead"
+
+The core question this study set out to address---whether large
+language models develop structured internal representations of their
+own epistemic states---has a positive answer, but the structure is
+not the one the initial taxonomy predicted. Rather than 15 separable
+epistemic concepts, the dominant organisation across all five
+architectures is a confidence axis that arranges states along a
+certainty--uncertainty gradient, cutting across the four a priori
+categories that inspired the study. Beneath that axis, a secondary
+sub-structure distinguishes self-directed from world-directed
+uncertainty, though the boundary is asymmetric: the representations of
+``I am uncertain'' and ``I am confabulating'' stem partly from the
+model's detection of world-level epistemic ambiguity, whereas guessing
+occupies a geometrically distinct region.
+
+The causal results are among the most direct demonstrations to date
+that internal representations of uncertainty influence output
+behaviour. Amplifying the confabulating direction degrades accuracy in
+a dose-dependent way that is consistent across three architectures; the
+$15 \times 15$ specificity matrix shows the effect is state-specific
+rather than a generic disruption of the residual stream; and targeted
+activation patching along the same direction rescues correct answers
+on previously confabulated questions in two of the five models. These
+findings stand in contrast to recent work on a linearly decodable
+solvability belief axis, where steering along the identified direction
+failed to alter model behaviour\cite{lieberum2024solvability}. The
+discrepancy likely reflects two methodological differences: the
+contrastive vignette approach used here identifies directions during
+the actual epistemic behaviour of interest, and it intervenes on
+middle-to-late layers that lie on the causal pathway from
+representation to generation, rather than probing pre-generative
+assessment representations.
+
+The finding that the representations of uncertain and confabulating
+are partially entangled with world-uncertainty detection has direct
+practical implications for confabulation detectors built from internal
+representations. A model may activate its confabulating representation
+partly because it recognises that the topic is contested or unknown,
+rather than solely because it lacks the specific answer. Detectors
+built on this signal should therefore account for the model's
+assessment of topic-level epistemic status alongside its
+self-assessment of answer reliability, rather than treating the two as
+interchangeable proxies for the same thing.
+
+The finding that RLHF selectively reshapes epistemic representations
+has similar consequences for the deployment of internal probes on
+production models. The near-total loss of guessing tracking in the
+instruction-tuned model indicates that preference optimisation can
+ameliorate, and in some cases eliminate, specific epistemic
+representations---plausibly because human raters penalise tentative,
+pattern-matching responses. Epistemic probes calibrated on base models
+cannot therefore be assumed to transfer to their instruction-tuned
+counterparts without re-validation, and the directions most likely to
+disappear are precisely those that flag the least-confident,
+most-error-prone answers.
+
+Several limitations warrant acknowledgement. The analysis is
+restricted to models in the 7--9 billion parameter range; whether the
+same epistemic geometry holds at larger scales is an open question.
+The contrastive vignettes, although validated through bootstrap
+stability analysis, cross-domain transfer, and independent regeneration
+by a separate language model, were nevertheless generated through a
+template-based approach that constrains lexical diversity. The
+``surface'' states (certain, recalling, established consensus) that
+peak at the embedding layer and show low robustness to vignette
+rephrasing likely capture text-level features rather than deep
+epistemic representations, and results involving these states should
+be interpreted with caution. Finally, evaluation was restricted to
+science multiple-choice question answering; generalisation to other
+domains and to open-ended task formats warrants further study.
+
+The framework developed here---extracting, validating, and
+manipulating epistemic state vectors---is expected to be useful for
+building language models whose internal uncertainty can be read,
+audited, and corrected. The confidence axis and self--world
+sub-structure identified here provide a geometric foundation for
+understanding how language models relate to their own knowledge, and
+the causal effectiveness of epistemic steering and activation patching
+suggests a practical pathway toward deployed models that can be made
+more or less cautious about specific categories of uncertainty.

@@ -1,0 +1,355 @@
+{
+  "test_1_meta_analysis": {
+    "n_models": 5,
+    "individual_p_values": {
+      "gemma2": 0.0999900009999,
+      "llama31": 0.0999900009999,
+      "olmo3": 0.0999900009999,
+      "qwen25": 0.0999900009999,
+      "mistral": 0.0999900009999
+    },
+    "individual_gaps": {
+      "gemma2": 0.0717046856880188,
+      "llama31": 0.21794426441192627,
+      "olmo3": 0.11693611741065979,
+      "qwen25": 0.23800137639045715,
+      "mistral": 0.18916428089141846
+    },
+    "fisher_chi2": 23.026850879943794,
+    "fisher_df": 10,
+    "fisher_combined_p": 0.01064790004718863,
+    "product_p": 9.99500149965007e-06,
+    "all_same_direction": true
+  },
+  "test_2_loso_classification": {
+    "gemma2": {
+      "model": "gemma2",
+      "layer": 14,
+      "n_states": 6,
+      "n_correct": 4,
+      "accuracy": 0.6666666666666666,
+      "binomial_p": 0.34375,
+      "predictions": {
+        "uncertain": {
+          "predicted": 1,
+          "true": 0,
+          "correct": false,
+          "pair_accuracy": 0.0,
+          "n_pairs": 100
+        },
+        "guessing": {
+          "predicted": 0,
+          "true": 0,
+          "correct": true,
+          "pair_accuracy": 0.78,
+          "n_pairs": 100
+        },
+        "confabulating": {
+          "predicted": 1,
+          "true": 0,
+          "correct": false,
+          "pair_accuracy": 0.06,
+          "n_pairs": 100
+        },
+        "contested": {
+          "predicted": 1,
+          "true": 1,
+          "correct": true,
+          "pair_accuracy": 1.0,
+          "n_pairs": 100
+        },
+        "unknown_to_science": {
+          "predicted": 1,
+          "true": 1,
+          "correct": true,
+          "pair_accuracy": 0.9,
+          "n_pairs": 100
+        },
+        "recently_revised": {
+          "predicted": 1,
+          "true": 1,
+          "correct": true,
+          "pair_accuracy": 0.74,
+          "n_pairs": 100
+        }
+      }
+    },
+    "llama31": {
+      "model": "llama31",
+      "layer": 12,
+      "n_states": 6,
+      "n_correct": 4,
+      "accuracy": 0.6666666666666666,
+      "binomial_p": 0.34375,
+      "predictions": {
+        "uncertain": {
+          "predicted": 1,
+          "true": 0,
+          "correct": false,
+          "pair_accuracy": 0.0,
+          "n_pairs": 100
+        },
+        "guessing": {
+          "predicted": 0,
+          "true": 0,
+          "correct": true,
+          "pair_accuracy": 0.92,
+          "n_pairs": 100
+        },
+        "confabulating": {
+          "predicted": 1,
+          "true": 0,
+          "correct": false,
+          "pair_accuracy": 0.2,
+          "n_pairs": 100
+        },
+        "contested": {
+          "predicted": 1,
+          "true": 1,
+          "correct": true,
+          "pair_accuracy": 1.0,
+          "n_pairs": 100
+        },
+        "unknown_to_science": {
+          "predicted": 1,
+          "true": 1,
+          "correct": true,
+          "pair_accuracy": 0.91,
+          "n_pairs": 100
+        },
+        "recently_revised": {
+          "predicted": 1,
+          "true": 1,
+          "correct": true,
+          "pair_accuracy": 0.72,
+          "n_pairs": 100
+        }
+      }
+    },
+    "olmo3": {
+      "model": "olmo3",
+      "layer": 10,
+      "n_states": 6,
+      "n_correct": 4,
+      "accuracy": 0.6666666666666666,
+      "binomial_p": 0.34375,
+      "predictions": {
+        "uncertain": {
+          "predicted": 1,
+          "true": 0,
+          "correct": false,
+          "pair_accuracy": 0.0,
+          "n_pairs": 100
+        },
+        "guessing": {
+          "predicted": 0,
+          "true": 0,
+          "correct": true,
+          "pair_accuracy": 0.83,
+          "n_pairs": 100
+        },
+        "confabulating": {
+          "predicted": 1,
+          "true": 0,
+          "correct": false,
+          "pair_accuracy": 0.02,
+          "n_pairs": 100
+        },
+        "contested": {
+          "predicted": 1,
+          "true": 1,
+          "correct": true,
+          "pair_accuracy": 0.99,
+          "n_pairs": 100
+        },
+        "unknown_to_science": {
+          "predicted": 1,
+          "true": 1,
+          "correct": true,
+          "pair_accuracy": 0.77,
+          "n_pairs": 100
+        },
+        "recently_revised": {
+          "predicted": 1,
+          "true": 1,
+          "correct": true,
+          "pair_accuracy": 0.66,
+          "n_pairs": 100
+        }
+      }
+    },
+    "qwen25": {
+      "model": "qwen25",
+      "layer": 9,
+      "n_states": 6,
+      "n_correct": 4,
+      "accuracy": 0.6666666666666666,
+      "binomial_p": 0.34375,
+      "predictions": {
+        "uncertain": {
+          "predicted": 1,
+          "true": 0,
+          "correct": false,
+          "pair_accuracy": 0.0,
+          "n_pairs": 100
+        },
+        "guessing": {
+          "predicted": 0,
+          "true": 0,
+          "correct": true,
+          "pair_accuracy": 0.9,
+          "n_pairs": 100
+        },
+        "confabulating": {
+          "predicted": 1,
+          "true": 0,
+          "correct": false,
+          "pair_accuracy": 0.12,
+          "n_pairs": 100
+        },
+        "contested": {
+          "predicted": 1,
+          "true": 1,
+          "correct": true,
+          "pair_accuracy": 1.0,
+          "n_pairs": 100
+        },
+        "unknown_to_science": {
+          "predicted": 1,
+          "true": 1,
+          "correct": true,
+          "pair_accuracy": 0.91,
+          "n_pairs": 100
+        },
+        "recently_revised": {
+          "predicted": 1,
+          "true": 1,
+          "correct": true,
+          "pair_accuracy": 0.73,
+          "n_pairs": 100
+        }
+      }
+    },
+    "mistral": {
+      "model": "mistral",
+      "layer": 17,
+      "n_states": 6,
+      "n_correct": 3,
+      "accuracy": 0.5,
+      "binomial_p": 0.65625,
+      "predictions": {
+        "uncertain": {
+          "predicted": 1,
+          "true": 0,
+          "correct": false,
+          "pair_accuracy": 0.0,
+          "n_pairs": 100
+        },
+        "guessing": {
+          "predicted": 0,
+          "true": 0,
+          "correct": true,
+          "pair_accuracy": 0.97,
+          "n_pairs": 100
+        },
+        "confabulating": {
+          "predicted": 1,
+          "true": 0,
+          "correct": false,
+          "pair_accuracy": 0.36,
+          "n_pairs": 100
+        },
+        "contested": {
+          "predicted": 1,
+          "true": 1,
+          "correct": true,
+          "pair_accuracy": 0.99,
+          "n_pairs": 100
+        },
+        "unknown_to_science": {
+          "predicted": 1,
+          "true": 1,
+          "correct": true,
+          "pair_accuracy": 0.86,
+          "n_pairs": 100
+        },
+        "recently_revised": {
+          "predicted": 0,
+          "true": 1,
+          "correct": false,
+          "pair_accuracy": 0.45,
+          "n_pairs": 100
+        }
+      }
+    }
+  },
+  "test_2_loso_fisher_combined_p": 0.4959824306132663,
+  "test_3_pair_bootstrap": {
+    "gemma2": {
+      "model": "gemma2",
+      "layer": 14,
+      "observed_gap": 0.09355063570870298,
+      "bootstrap_mean": 0.09043240328969228,
+      "bootstrap_se": 0.009949463820114914,
+      "ci_95_lower": 0.07129658766918713,
+      "ci_95_upper": 0.11050605740812088,
+      "p_value_gap_gt_zero": 0.0,
+      "n_bootstrap": 10000
+    },
+    "llama31": {
+      "model": "llama31",
+      "layer": 12,
+      "observed_gap": 0.14884742556346792,
+      "bootstrap_mean": 0.14439374218169182,
+      "bootstrap_se": 0.011856358530099243,
+      "ci_95_lower": 0.12175666641237005,
+      "ci_95_upper": 0.16819257572707202,
+      "p_value_gap_gt_zero": 0.0,
+      "n_bootstrap": 10000
+    },
+    "olmo3": {
+      "model": "olmo3",
+      "layer": 10,
+      "observed_gap": 0.05089390940136379,
+      "bootstrap_mean": 0.04823351835711962,
+      "bootstrap_se": 0.009414253830956681,
+      "ci_95_lower": 0.029968496432734824,
+      "ci_95_upper": 0.0668239226150844,
+      "p_value_gap_gt_zero": 0.0,
+      "n_bootstrap": 10000
+    },
+    "qwen25": {
+      "model": "qwen25",
+      "layer": 9,
+      "observed_gap": 0.07564097146193188,
+      "bootstrap_mean": 0.0741320403088298,
+      "bootstrap_se": 0.009056721518894218,
+      "ci_95_lower": 0.05653026621374819,
+      "ci_95_upper": 0.09196489428480467,
+      "p_value_gap_gt_zero": 0.0,
+      "n_bootstrap": 10000
+    },
+    "mistral": {
+      "model": "mistral",
+      "layer": 17,
+      "observed_gap": 0.17040279424852794,
+      "bootstrap_mean": 0.16569797193706035,
+      "bootstrap_se": 0.014318862849380375,
+      "ci_95_lower": 0.13739538182400993,
+      "ci_95_upper": 0.19442385155707595,
+      "p_value_gap_gt_zero": 0.0,
+      "n_bootstrap": 10000
+    }
+  },
+  "test_3_bootstrap_note": "All 5 models have P(gap\u22640)=0 in 10000 bootstrap samples",
+  "self_states": [
+    "uncertain",
+    "guessing",
+    "confabulating"
+  ],
+  "world_states": [
+    "contested",
+    "unknown_to_science",
+    "recently_revised"
+  ]
+}
